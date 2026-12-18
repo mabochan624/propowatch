@@ -26,6 +26,11 @@ jobs:
           git add data/notices.json
           git diff --cached --quiet || git commit -m "data: $(date -u +%F)"
           git push
+      - name: 購読者へ新着メール（Secrets未設定なら何も送らない）
+        env:
+          SUBSCRIBERS_JSON: ${{ secrets.SUBSCRIBERS_JSON }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: python propo.py send
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
       - id: deploy

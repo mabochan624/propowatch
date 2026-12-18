@@ -470,11 +470,68 @@ def cmd_digest(a):
         print(f"■ {n['name']}\n  {n['org']}｜上限 {yen(n['budget'])}｜提出期限 {n['due'] or '原文確認'}{'｜地域要件あり' if n['local'] else ''}\n  {base}/n/{n['id']}.html\n")
 
 
+def match(n, sub):
+    """購読条件: cats(分野), prefs(都道府県), min_budget(円), no_local(地域要件なしのみ), keywords"""
+    if sub.get("cats") and not set(sub["cats"]) & set(n["cats"]):
+        return False
+    if sub.get("prefs") and n["pref"] not in sub["prefs"]:
+        return False
+    if sub.get("min_budget") and (n["budget"] or 0) < sub["min_budget"]:
+        return False
+    if sub.get("no_local") and n["local"]:
+        return False
+    if sub.get("keywords") and not any(k in n["name"] for k in sub["keywords"]):
+        return False
+    return True
+
+
+def digest_text(items, sub):
+    base = CONF["base_url"].rstrip("/")
+    today = dt.datetime.now(JST).date()
+    lines = [f"{sub.get('name', '')} 様" if sub.get("name") else "", f"本日（{today}）の新着プロポーザルのうち、ご登録の条件に合う案件は {len(items)}件 です。", ""]
+    for n in items[:25]:
+        req = "／".join(x for x in ["地域要件あり" if n["local"] else "", "実績要件あり" if n["track"] else ""] if x)
+        lines += [f"■ {n['name']}", f"  {n['org']}｜上限額 {yen(n['budget'])}｜提案書の期限 {n['due'] or '原文をご確認ください'}" + (f"｜{req}" if req else ""), f"  {base}/n/{n['id']}.html", ""]
+    lines += ["※上限額・期限・要件は自動抽出した参考情報です。応募の前に必ず発注機関の原文をご確認ください。",
+              "出典：官公需情報ポータルサイト https://www.kkj.go.jp/s/", "",
+              "―――", CONF.get("sender_block") or "", f"配信停止：このメールに「配信停止」とご返信ください。" ]
+    return "\n".join(l for l in lines if l is not None)
+
+
+def cmd_send(a):
+    """購読者ごとに当日初出の該当案件をメール送信。SUBSCRIBERS_JSON と RESEND_API_KEY は環境変数 (GitHub Secrets)。"""
+    subs = json.loads(os.environ.get("SUBSCRIBERS_JSON") or "[]")
+    key = os.environ.get("RESEND_API_KEY")
+    sender = CONF.get("mail_from")
+    db = load()
+    today = dt.datetime.now(JST).date().isoformat()
+    new = sorted((n for n in db.values() if n.get("first") == today and n["kind"] == "open"), key=lambda n: -(n["budget"] or 0))
+    sent = 0
+    for sub in subs:
+        items = [n for n in new if match(n, sub)]
+        if not items:
+            continue
+        body = digest_text(items, sub)
+        if a.dry or not key or not sender:
+            print(f"--- (dry) to={sub['email'][:3]}*** items={len(items)}\n{body}\n")
+            continue
+        req = urllib.request.Request("https://api.resend.com/emails", method="POST",
+            data=json.dumps({"from": sender, "to": [sub["email"]], "subject": f"【プロポレーダー】新着 {len(items)}件（{today}）", "text": body}).encode(),
+            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "propo-radar/0.1"})
+        try:
+            urllib.request.urlopen(req, timeout=30).read(); sent += 1
+        except Exception as ex:
+            print(f"send failed: {type(ex).__name__}", file=sys.stderr)
+        time.sleep(1)
+    print(f"subscribers={len(subs)} new={len(new)} sent={sent}")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
     f = sp.add_parser("fetch"); f.add_argument("--days", type=int, default=3); f.add_argument("--sleep", type=float, default=3.0); f.add_argument("--refresh", action="store_true")
     sp.add_parser("build")
     d = sp.add_parser("digest"); d.add_argument("--limit", type=int, default=30)
+    sd = sp.add_parser("send"); sd.add_argument("--dry", action="store_true")
     a = ap.parse_args()
-    {"fetch": cmd_fetch, "build": cmd_build, "digest": cmd_digest}[a.cmd](a)
+    {"fetch": cmd_fetch, "build": cmd_build, "digest": cmd_digest, "send": cmd_send}[a.cmd](a)
