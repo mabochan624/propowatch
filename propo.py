@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""プロポレーダー: 自治体・官公庁の公募型プロポーザル情報を取得・構造化・静的サイト化する。
+"""プロポウォッチ: 自治体・官公庁の公募型プロポーザル情報を取得・構造化・静的サイト化する。
 
 使い方:
   python3 propo.py fetch --days 3     # 直近N日分を官公需情報ポータルAPIから取得し data/notices.json を更新
@@ -45,7 +45,7 @@ def nfkc(s):
 # ---------- 取得 ----------
 def api_get(params):
     url = API + "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": "propo-radar/0.1 (daily batch; low volume)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "propowatch/0.1 (daily batch; low volume)"})
     with urllib.request.urlopen(req, timeout=120) as r:
         raw = r.read()
     text = raw.decode("utf-8", errors="replace")
@@ -377,7 +377,7 @@ document.querySelectorAll('#list .item').forEach(el=>{let ok=(!c||el.dataset.c.s
 <select id="fb"><option value="0">上限額 指定なし</option><option value="1000000">100万円以上</option><option value="5000000">500万円以上</option><option value="10000000">1,000万円以上</option><option value="30000000">3,000万円以上</option></select>
 <input id="fk" placeholder="キーワード" size="14"><label class="note" style="align-self:center"><input type="checkbox" id="fl"> 地域要件なしのみ</label></div>
 <div class="list">{listing}</div>{cta()}{js}"""
-    page("プロポレーダー｜自治体の公募型プロポーザル案件を上限額・参加要件つきで毎日更新", body, "index.html",
+    page("プロポウォッチ｜自治体の公募型プロポーザル案件を上限額・参加要件つきで毎日更新", body, "index.html",
          "全国の自治体・官公庁の公募型プロポーザル（企画提案）案件を毎日収集。提案上限額・提出期限・地域要件・実績要件を自動抽出して一覧化。Web制作・動画・システム・広報・調査の案件探しに。")
     # category pages
     idx = ""
@@ -392,9 +392,9 @@ document.querySelectorAll('#list .item').forEach(el=>{let ok=(!c||el.dataset.c.s
 <p>募集中とみられる案件は <b>{len(ns)}件</b>、提案上限額の中央値は <b>{med}</b> です（{e(today.isoformat())} 時点・上限額を抽出できた{len(bs)}件から算出）。</p>
 <div class="list">{''.join(item(n, '../../') for n in ns[:300])}</div>{cta('../../')}
 <h2>最近締め切られた案件</h2><div class="list">{''.join(item(n, '../../') for n in closed)}</div>"""
-        page(f"{CAT_NAME[s]}のプロポーザル案件一覧（{today.year}年{today.month}月）｜プロポレーダー", body, f"c/{s}/index.html",
+        page(f"{CAT_NAME[s]}のプロポーザル案件一覧（{today.year}年{today.month}月）｜プロポウォッチ", body, f"c/{s}/index.html",
              f"{CAT_NAME[s]}分野の自治体・官公庁の公募型プロポーザル案件。募集中{len(ns)}件、上限額の中央値{med}。上限額・提出期限・参加要件つき。")
-    page("分野別のプロポーザル案件｜プロポレーダー", f'<h1>分野から探す</h1><div class="chips">{idx}</div>', "c/index.html", "分野別の公募型プロポーザル案件一覧。")
+    page("分野別のプロポーザル案件｜プロポウォッチ", f'<h1>分野から探す</h1><div class="chips">{idx}</div>', "c/index.html", "分野別の公募型プロポーザル案件一覧。")
     # prefecture pages
     pidx = ""
     for i, p in enumerate(prefs):
@@ -404,9 +404,9 @@ document.querySelectorAll('#list .item').forEach(el=>{let ok=(!c||el.dataset.c.s
         body = f"""<p class="crumb"><a href="../../index.html">トップ</a> › <a href="../index.html">都道府県別</a> › {e(p)}</p>
 <h1>{e(p)}の公募型プロポーザル案件</h1><p>{e(p)}内の自治体・機関で募集中とみられる案件は <b>{len(ns)}件</b> です（{e(today.isoformat())} 時点）。</p>
 <div class="list">{''.join(item(n, '../../') for n in ns[:300])}</div>{cta('../../')}"""
-        page(f"{p}のプロポーザル案件一覧（{today.year}年{today.month}月）｜プロポレーダー", body, f"p/{slug}/index.html",
+        page(f"{p}のプロポーザル案件一覧（{today.year}年{today.month}月）｜プロポウォッチ", body, f"p/{slug}/index.html",
              f"{p}の自治体が公告する公募型プロポーザル案件。募集中{len(ns)}件。上限額・提出期限・参加要件つき。")
-    page("都道府県別のプロポーザル案件｜プロポレーダー", f'<h1>都道府県から探す</h1><div class="chips">{pidx}</div>', "p/index.html", "都道府県別の公募型プロポーザル案件一覧。")
+    page("都道府県別のプロポーザル案件｜プロポウォッチ", f'<h1>都道府県から探す</h1><div class="chips">{pidx}</div>', "p/index.html", "都道府県別の公募型プロポーザル案件一覧。")
     # notice pages
     kindname = {"open": "募集", "result": "結果公表", "qa": "質問回答", "cancel": "中止"}
     urls = ["index.html", "pricing.html", "about.html", "c/index.html", "p/index.html"] + [f"c/{s}/index.html" for s in FOCUS + ["other"]]
@@ -433,7 +433,7 @@ document.querySelectorAll('#list .item').forEach(el=>{let ok=(!c||el.dataset.c.s
 </table>
 <p class="note">上限額・期限・要件は実施要領の本文から自動抽出した参考情報です。誤りや抽出漏れがあり得るため、応募判断の前に必ず原文をご確認ください。</p>
 <div class="box"><b>公告の冒頭</b><p style="margin:8px 0 0;font-size:14px">{e(n['excerpt'])}…</p></div>{cta('../')}"""
-        page(f"{n['name'][:60]}｜{n['org']}のプロポーザル｜プロポレーダー", body, f"n/{n['id']}.html",
+        page(f"{n['name'][:60]}｜{n['org']}のプロポーザル｜プロポウォッチ", body, f"n/{n['id']}.html",
              f"{n['org']}の公募型プロポーザル「{n['name'][:50]}」。上限額{yen(n['budget'])}、提出期限{n['due'] or '原文確認'}。")
         urls.append(f"n/{n['id']}.html")
     # static pages
@@ -445,14 +445,14 @@ document.querySelectorAll('#list .item').forEach(el=>{let ok=(!c||el.dataset.c.s
 <div class="plan hl"><h3>アラート</h3><div class="price">{CONF['price_alert']:,}円<small> / 月（税込）</small></div><ul><li>毎朝の新着メール（条件3件まで保存）</li><li>「地域要件なし」「上限額◯円以上」で通知</li><li>締切7日前・3日前のリマインド</li><li>月次のCSVダウンロード</li></ul>{paybtn}</div>
 <div class="plan"><h3>チーム</h3><div class="price">{CONF['price_team']:,}円<small> / 月（税込）</small></div><ul><li>アラートの全機能（条件無制限・5アドレス）</li><li>選定結果（受託者）の通知</li><li>発注機関別の過去案件・上限額の傾向</li></ul><span class="note">提供準備中</span></div>
 </div><p class="note">いつでも解約できます。日割り返金はありませんが、解約後も当月末まで利用できます。</p>"""
-    page("料金｜プロポレーダー", body, "pricing.html", "プロポレーダーの料金。閲覧は無料、毎朝の新着メールは月額制。")
+    page("料金｜プロポウォッチ", body, "pricing.html", "プロポウォッチの料金。閲覧は無料、毎朝の新着メールは月額制。")
     body = f"""<h1>運営・出典・免責</h1>
-<h2>このサイトについて</h2><p>プロポレーダーは、全国の自治体・官公庁が公告する公募型プロポーザル（企画提案・企画競争）の情報を毎日収集し、応募検討に必要な項目を自動抽出して一覧にするサービスです。収集・抽出・サイト更新はプログラムとAIによって自動で行われています。</p>
+<h2>このサイトについて</h2><p>プロポウォッチは、全国の自治体・官公庁が公告する公募型プロポーザル（企画提案・企画競争）の情報を毎日収集し、応募検討に必要な項目を自動抽出して一覧にするサービスです。収集・抽出・サイト更新はプログラムとAIによって自動で行われています。</p>
 <h2>出典</h2><p>掲載情報は、中小企業庁が運営する<a href="https://www.kkj.go.jp/s/">官公需情報ポータルサイト</a>の検索APIと、政令指定都市・中核市・東京23区を中心とする自治体公式サイトの募集一覧ページ（robots.txtを守り、低頻度で巡回）から取得しています。各案件の原文は発注機関のWebサイトに掲載されたもので、当サイトは原文へのリンクと、応募検討のための要点のみを掲載しています。</p>
 <h2>免責</h2><p>上限額・期限・参加要件は機械的に抽出した参考情報であり、正確性・完全性・最新性を保証しません。官公需情報ポータルサイトへの登録は発注機関の公開からおおむね1日後であり、すべての案件が収録されるわけでもありません。応募にあたっては必ず発注機関の原文を確認してください。本サイトの利用により生じた損害について、運営者は責任を負いません。</p>
 <h2>掲載内容の訂正・削除</h2><p>掲載内容に誤りがある場合や削除を希望される発注機関の方は、{e(CONF.get('contact') or '（連絡先は公開準備中）')} までご連絡ください。</p>"""
-    page("運営・出典・免責｜プロポレーダー", body, "about.html", "プロポレーダーの運営方針、データの出典、免責事項。")
-    page("特定商取引法に基づく表記｜プロポレーダー", "<h1>特定商取引法に基づく表記</h1>" + (CONF.get("legal_html") or '<p class="note">有料プランの申込受付開始までに掲載します。</p>'), "legal.html", "特定商取引法に基づく表記。")
+    page("運営・出典・免責｜プロポウォッチ", body, "about.html", "プロポウォッチの運営方針、データの出典、免責事項。")
+    page("特定商取引法に基づく表記｜プロポウォッチ", "<h1>特定商取引法に基づく表記</h1>" + (CONF.get("legal_html") or '<p class="note">有料プランの申込受付開始までに掲載します。</p>'), "legal.html", "特定商取引法に基づく表記。")
     base = CONF["base_url"].rstrip("/")
     sm = "".join(f"<url><loc>{e(base + '/' + u.replace('index.html',''))}</loc></url>" for u in urls)
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
@@ -468,7 +468,7 @@ def cmd_digest(a):
     new = [n for n in db.values() if n.get("first") == today.isoformat() and n["kind"] == "open"]
     new.sort(key=lambda n: -(n["budget"] or 0))
     base = CONF["base_url"].rstrip("/")
-    print(f"【プロポレーダー】{today} の新着 {len(new)}件\n")
+    print(f"【プロポウォッチ】{today} の新着 {len(new)}件\n")
     for n in new[: a.limit]:
         print(f"■ {n['name']}\n  {n['org']}｜上限 {yen(n['budget'])}｜提出期限 {n['due'] or '原文確認'}{'｜地域要件あり' if n['local'] else ''}\n  {base}/n/{n['id']}.html\n")
 
@@ -519,8 +519,8 @@ def cmd_send(a):
             print(f"--- (dry) to={sub['email'][:3]}*** items={len(items)}\n{body}\n")
             continue
         req = urllib.request.Request("https://api.resend.com/emails", method="POST",
-            data=json.dumps({"from": sender, "to": [sub["email"]], "subject": f"【プロポレーダー】新着 {len(items)}件（{today}）", "text": body}).encode(),
-            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "propo-radar/0.1"})
+            data=json.dumps({"from": sender, "to": [sub["email"]], "subject": f"【プロポウォッチ】新着 {len(items)}件（{today}）", "text": body}).encode(),
+            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "propowatch/0.1"})
         try:
             urllib.request.urlopen(req, timeout=30).read(); sent += 1
         except Exception as ex:

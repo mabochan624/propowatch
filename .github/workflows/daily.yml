@@ -24,7 +24,7 @@ jobs:
       - run: python propo.py build
       - name: データを保存
         run: |
-          git config user.name "propo-radar-bot"
+          git config user.name "propowatch-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/notices.json data/crawl_seen.json
           git diff --cached --quiet || git commit -m "data: $(date -u +%F)"

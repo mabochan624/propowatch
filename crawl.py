@@ -12,7 +12,7 @@ import urllib.parse, urllib.request, urllib.robotparser
 from html.parser import HTMLParser
 import propo
 
-UA = "propo-radar-bot/0.1 (+https://github.com/mabochan624/propo-radar)"
+UA = "propowatch-bot/0.1 (+https://github.com/mabochan624/propowatch)"
 SEEDS = os.path.join(propo.ROOT, "seeds.json")
 SEEN = os.path.join(propo.ROOT, "data", "crawl_seen.json")
 MAX_NEW = 12
