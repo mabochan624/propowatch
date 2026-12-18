@@ -88,5 +88,405 @@
   "city": "札幌市",
   "pref": "北海道",
   "url": "https://www.city.sapporo.jp/240715.html"
+ },
+ {
+  "city": "千代田区",
+  "pref": "東京都",
+  "url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/index.html"
+ },
+ {
+  "city": "中央区",
+  "pref": "東京都",
+  "url": "https://www.city.chuo.lg.jp/kusei/keiyakunyusatsu/propo/index.html"
+ },
+ {
+  "city": "港区",
+  "pref": "東京都",
+  "url": "https://www.city.minato.tokyo.jp/sangyo/shinchaku/index.html"
+ },
+ {
+  "city": "新宿区",
+  "pref": "東京都",
+  "url": "https://www.city.shinjuku.lg.jp/jigyo/index02_pps.html"
+ },
+ {
+  "city": "文京区",
+  "pref": "東京都",
+  "url": "https://www.city.bunkyo.lg.jp/b003/p007435.html"
+ },
+ {
+  "city": "台東区",
+  "pref": "東京都",
+  "url": "https://www.city.taito.lg.jp/jigyosha/keiyaku/proposal/index.html"
+ },
+ {
+  "city": "墨田区",
+  "pref": "東京都",
+  "url": "https://www.city.sumida.lg.jp/sangyo_jigyosya/keiyaku_nyuusatu/proposal/proposal_bosyuu/index.html"
+ },
+ {
+  "city": "江東区",
+  "pref": "東京都",
+  "url": "https://www.city.koto.lg.jp/jigyosha.html"
+ },
+ {
+  "city": "品川区",
+  "pref": "東京都",
+  "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/index.html"
+ },
+ {
+  "city": "目黒区",
+  "pref": "東京都",
+  "url": "https://www.city.meguro.tokyo.jp/shigoto/shinchaku/index.html"
+ },
+ {
+  "city": "大田区",
+  "pref": "東京都",
+  "url": "https://www.city.ota.tokyo.jp/jigyousha/index.html"
+ },
+ {
+  "city": "世田谷区",
+  "pref": "東京都",
+  "url": "https://www.city.setagaya.lg.jp/jigyousha/index.html"
+ },
+ {
+  "city": "渋谷区",
+  "pref": "東京都",
+  "url": "https://www.city.shibuya.tokyo.jp/jigyosha/proposal/proposal/"
+ },
+ {
+  "city": "杉並区",
+  "pref": "東京都",
+  "url": "https://www.city.suginami.tokyo.jp/s056/30422.html"
+ },
+ {
+  "city": "豊島区",
+  "pref": "東京都",
+  "url": "https://www.city.toshima.lg.jp/kuse/nyusatsu/proposal/bosyuu/index.html"
+ },
+ {
+  "city": "北区",
+  "pref": "東京都",
+  "url": "https://www.city.kita.lg.jp/city-information/contract/1011617/1026012/index.html"
+ },
+ {
+  "city": "荒川区",
+  "pref": "東京都",
+  "url": "https://www.city.arakawa.tokyo.jp/jigyousha/nyusatsu/proposal/index.html"
+ },
+ {
+  "city": "板橋区",
+  "pref": "東京都",
+  "url": "https://www.city.itabashi.tokyo.jp/bunka/proposal/boshu/index.html"
+ },
+ {
+  "city": "練馬区",
+  "pref": "東京都",
+  "url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/index.html"
+ },
+ {
+  "city": "足立区",
+  "pref": "東京都",
+  "url": "https://www.city.adachi.tokyo.jp/shigoto/nyusatsu/jigyosha/proposal/index.html"
+ },
+ {
+  "city": "葛飾区",
+  "pref": "東京都",
+  "url": "https://www.city.katsushika.lg.jp/business/1000011/1000067/1005056/index.html"
+ },
+ {
+  "city": "江戸川区",
+  "pref": "東京都",
+  "url": "https://www.city.edogawa.tokyo.jp/shigotosangyo/proposal/kobo/index.html"
+ },
+ {
+  "city": "函館市",
+  "pref": "北海道",
+  "url": "https://www.city.hakodate.hokkaido.jp/tag/%E3%83%97%E3%83%AD%E3%83%9D%E3%83%BC%E3%82%B6%E3%83%AB"
+ },
+ {
+  "city": "旭川市",
+  "pref": "北海道",
+  "url": "https://www.city.asahikawa.hokkaido.jp/500/565/566/5681/index.html"
+ },
+ {
+  "city": "青森市",
+  "pref": "青森県",
+  "url": "https://www.city.aomori.aomori.jp/sangyo_koyou/jigyosha/index.html"
+ },
+ {
+  "city": "八戸市",
+  "pref": "青森県",
+  "url": "https://www.city.hachinohe.aomori.jp/jigyoshamuke/nyusatsu_keiyaku/kobojoho/index.html"
+ },
+ {
+  "city": "秋田市",
+  "pref": "秋田県",
+  "url": "https://www.city.akita.lg.jp/jigyosha/index.html"
+ },
+ {
+  "city": "山形市",
+  "pref": "山形県",
+  "url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/index.html"
+ },
+ {
+  "city": "福島市",
+  "pref": "福島県",
+  "url": "https://www.city.fukushima.fukushima.jp/shigoto-sangyo/nyusatsu-keiyaku/2/8456.html"
+ },
+ {
+  "city": "郡山市",
+  "pref": "福島県",
+  "url": "https://www.city.koriyama.lg.jp/site/keiyakuportal/index-2.html"
+ },
+ {
+  "city": "いわき市",
+  "pref": "福島県",
+  "url": "https://www.city.iwaki.lg.jp/www/genre/1000100000273/index.html"
+ },
+ {
+  "city": "水戸市",
+  "pref": "茨城県",
+  "url": "https://www.city.mito.lg.jp/soshiki/list8-1.html"
+ },
+ {
+  "city": "前橋市",
+  "pref": "群馬県",
+  "url": "https://www.city.maebashi.gunma.jp/sangyo_business/9/2/index.html"
+ },
+ {
+  "city": "高崎市",
+  "pref": "群馬県",
+  "url": "https://www.city.takasaki.gunma.jp/life/4/index-2.html"
+ },
+ {
+  "city": "川越市",
+  "pref": "埼玉県",
+  "url": "https://www.city.kawagoe.saitama.jp/sangyo/nyusatsu/1011749/1011776/index.html"
+ },
+ {
+  "city": "川口市",
+  "pref": "埼玉県",
+  "url": "https://www.city.kawaguchi.lg.jp/jigyoshamuke/nyusatsu_keiyakujoho/puropokikaku/index.html"
+ },
+ {
+  "city": "越谷市",
+  "pref": "埼玉県",
+  "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/proposal/index.html"
+ },
+ {
+  "city": "船橋市",
+  "pref": "千葉県",
+  "url": "https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/index.html"
+ },
+ {
+  "city": "柏市",
+  "pref": "千葉県",
+  "url": "https://www.city.kashiwa.lg.jp/jigyosha/tender_contract/proposal/boshuchu/index.html"
+ },
+ {
+  "city": "八王子市",
+  "pref": "東京都",
+  "url": "https://www.city.hachioji.tokyo.jp/shisei/001/011/002/002/index.html"
+ },
+ {
+  "city": "横須賀市",
+  "pref": "神奈川県",
+  "url": "https://www.city.yokosuka.kanagawa.jp/shisei/keiyaku/index.html"
+ },
+ {
+  "city": "富山市",
+  "pref": "富山県",
+  "url": "https://www.city.toyama.lg.jp/business/nyusatsu/1014598/1014599.html"
+ },
+ {
+  "city": "福井市",
+  "pref": "福井県",
+  "url": "https://www.city.fukui.lg.jp/sigoto/keiyaku/proposal/index.html"
+ },
+ {
+  "city": "長野市",
+  "pref": "長野県",
+  "url": "https://www.city.nagano.nagano.jp/menu/7/2/7/6/1/index.html"
+ },
+ {
+  "city": "松本市",
+  "pref": "長野県",
+  "url": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/list473-1677.html"
+ },
+ {
+  "city": "岐阜市",
+  "pref": "岐阜県",
+  "url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/index.html"
+ },
+ {
+  "city": "一宮市",
+  "pref": "愛知県",
+  "url": "https://www.city.ichinomiya.aichi.jp/shigoto/kikakuteian/index.html"
+ },
+ {
+  "city": "豊田市",
+  "pref": "愛知県",
+  "url": "https://www.city.toyota.aichi.jp/shisei/sonotajigyo/index.html"
+ },
+ {
+  "city": "大津市",
+  "pref": "滋賀県",
+  "url": "https://www.city.otsu.lg.jp/b/nk/pr/index.html"
+ },
+ {
+  "city": "豊中市",
+  "pref": "大阪府",
+  "url": "https://www.city.toyonaka.osaka.jp/jigyosya/proposal/jisshichu/index.html"
+ },
+ {
+  "city": "吹田市",
+  "pref": "大阪府",
+  "url": "https://www.city.suita.osaka.jp/sangyo/1017983/1018018/1042087/index.html"
+ },
+ {
+  "city": "高槻市",
+  "pref": "大阪府",
+  "url": "https://www.city.takatsuki.osaka.jp/site/nyusatsu-keiyaku/list43.html"
+ },
+ {
+  "city": "枚方市",
+  "pref": "大阪府",
+  "url": "https://www.city.hirakata.osaka.jp/0000008211.html"
+ },
+ {
+  "city": "八尾市",
+  "pref": "大阪府",
+  "url": "https://www.city.yao.osaka.jp/sangyou_business/nyuusatsu_keiyaku/1012821/index.html"
+ },
+ {
+  "city": "寝屋川市",
+  "pref": "大阪府",
+  "url": "https://www.city.neyagawa.osaka.jp/organization_list/somu/keiyaku/keiziban/index.html"
+ },
+ {
+  "city": "東大阪市",
+  "pref": "大阪府",
+  "url": "https://www.city.higashiosaka.lg.jp/category/19-16-0-0-0-0-0-0-0-0.html"
+ },
+ {
+  "city": "姫路市",
+  "pref": "兵庫県",
+  "url": "https://www.city.himeji.lg.jp/sangyo/category/4-3-2-1-3-3-2-0-0-0.html"
+ },
+ {
+  "city": "尼崎市",
+  "pref": "兵庫県",
+  "url": "https://www.city.amagasaki.hyogo.jp/sangyo/zigyousya/co_bosyu/index.html"
+ },
+ {
+  "city": "明石市",
+  "pref": "兵庫県",
+  "url": "https://www.city.akashi.lg.jp/seisaku/kouhou_ka/shise/nyusatsu/joho/nyusatsu/index.html"
+ },
+ {
+  "city": "西宮市",
+  "pref": "兵庫県",
+  "url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/index.html"
+ },
+ {
+  "city": "奈良市",
+  "pref": "奈良県",
+  "url": "https://www.city.nara.lg.jp/life/5/35/141/"
+ },
+ {
+  "city": "和歌山市",
+  "pref": "和歌山県",
+  "url": "https://www.city.wakayama.wakayama.jp/jigyou/1009212/index.html"
+ },
+ {
+  "city": "鳥取市",
+  "pref": "鳥取県",
+  "url": "https://www.city.tottori.lg.jp/life/4/30/144/"
+ },
+ {
+  "city": "松江市",
+  "pref": "島根県",
+  "url": "https://www.city.matsue.lg.jp/boshuu/index.html"
+ },
+ {
+  "city": "倉敷市",
+  "pref": "岡山県",
+  "url": "https://www.city.kurashiki.okayama.jp/newslist_nyusatsu.html"
+ },
+ {
+  "city": "呉市",
+  "pref": "広島県",
+  "url": "https://www.city.kure.lg.jp/life/2/99/421/"
+ },
+ {
+  "city": "福山市",
+  "pref": "広島県",
+  "url": "https://www.city.fukuyama.hiroshima.jp/soshiki/list5-2.html"
+ },
+ {
+  "city": "下関市",
+  "pref": "山口県",
+  "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/list98-509.html"
+ },
+ {
+  "city": "高松市",
+  "pref": "香川県",
+  "url": "https://www.city.takamatsu.kagawa.jp/jigyosha/nyusatsu/sections/proposal/r8/kohyo/index.html"
+ },
+ {
+  "city": "松山市",
+  "pref": "愛媛県",
+  "url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/index.html"
+ },
+ {
+  "city": "高知市",
+  "pref": "高知県",
+  "url": "https://www.city.kochi.kochi.jp/life/2/188/1510/"
+ },
+ {
+  "city": "久留米市",
+  "pref": "福岡県",
+  "url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2010nyuusatsu/3110proposal/"
+ },
+ {
+  "city": "長崎市",
+  "pref": "長崎県",
+  "url": "https://www.city.nagasaki.lg.jp/life/5/38/164/"
+ },
+ {
+  "city": "佐世保市",
+  "pref": "長崎県",
+  "url": "https://www.city.sasebo.lg.jp/jigyosha/kejiban/index.html"
+ },
+ {
+  "city": "大分市",
+  "pref": "大分県",
+  "url": "https://www.city.oita.oita.jp/shigotosangyo/proposal/proposal/kobogata/index.html"
+ },
+ {
+  "city": "宮崎市",
+  "pref": "宮崎県",
+  "url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/"
+ },
+ {
+  "city": "鹿児島市",
+  "pref": "鹿児島県",
+  "url": "https://www.city.kagoshima.lg.jp/shise/nyusatsu/nyusatsu/itakusonota.html"
+ },
+ {
+  "city": "那覇市",
+  "pref": "沖縄県",
+  "url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/index.html"
+ },
+ {
+  "city": "新潟市",
+  "pref": "新潟県",
+  "url": "https://www.city.niigata.lg.jp/category/jigyosha/index.html"
+ },
+ {
+  "city": "京都市",
+  "pref": "京都府",
+  "url": "https://www.city.kyoto.lg.jp/menu5/category/70-3-5-0-0-0-0-0-0-0.html"
  }
 ]

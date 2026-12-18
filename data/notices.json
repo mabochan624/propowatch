@@ -1,4 +1,29 @@
 {
+"0015cc89bade": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "宮崎市",
+"dated": false,
+"due": "2027-01-27",
+"entry": "2027-01-08",
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月11日 概要 「宮崎市母子父子寡婦福祉資金貸付金・児童扶養手当",
+"first": "2026-12-18",
+"id": "0015cc89bade",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "宮崎市母子父子寡婦福祉資金貸付金・児童扶養手当・ひとり親医療費助成債権回収業務委託の企画提案を募集します(プロポーザル)",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420424.html"
+},
 "011e83ba910d": {
 "budget": null,
 "cats": [
@@ -69,6 +94,32 @@
 "seen": "2026-12-08",
 "track": false,
 "url": "https://www.city.kumamoto.jp/kiji00374189/3_74189_527244_up_y2mpktbn.pdf"
+},
+"01cbddaae6cf": {
+"budget": 9240000,
+"cats": [
+"ai",
+"web"
+],
+"city": "那覇市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|那覇市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Multilingual English 中文(简化字) 中文(繁體字) 한국어 Español Português नेपाली 文字サイズ・配色の変更 ここに音声読み上げが表示される いざという時に いざという時に 那覇市消防局 防災・安全 防災X 救急夜間診療情報 那覇市保健所 緊急情報配信一覧 防災マップ 閉じる オンライン サービス オンラインサービス オンライン申請 公共施設予約システム そ大ごみWEB受付",
+"first": "2026-12-18",
+"id": "01cbddaae6cf",
+"issued": "2026-09-01",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "(那覇市公式ホームページ)生成AIチャットボット導入に係る公募型プロポーザル",
+"org": "沖縄県那覇市",
+"pref": "沖縄県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/1012247.html"
 },
 "01dcb9bac502": {
 "budget": 14720000,
@@ -217,6 +268,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000692252.html"
 },
+"05251ad04478": {
+"budget": 42892000,
+"cats": [
+"web"
+],
+"city": "尼崎市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|尼崎市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 文字サイズ・配色の変更 Select Language English 中文(简化字) 中文(繁體字) 한국어 Tiếng Việt नेपाली Return to Japanese やさしいにほんご もとのページをみる 防災・消防・緊急 防災 避難場所一覧 ハザードマップ 防災行政無線の放送内容 災害発生状況 災害情報の入手 消防・救急 緊急時の医療機関 救急受診ガイド AED設置施設 尼崎市LINEアカウント 尼",
+"first": "2026-12-18",
+"id": "05251ad04478",
+"issued": "2026-12-10",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "令和9年度 尼崎市国民健康保険特定健診等に係る予約受付業務及び特定健診受診勧奨業務委託にかかるプロポーザルの実施について",
+"org": "兵庫県尼崎市",
+"pref": "兵庫県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.amagasaki.hyogo.jp/sangyo/zigyousya/co_bosyu/1044651.html"
+},
 "053c55e7decd": {
 "budget": null,
 "cats": [
@@ -241,6 +317,56 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kumamoto.jp/kiji00373856/index.html"
+},
+"05748c20a929": {
+"budget": 7680000,
+"cats": [
+"web"
+],
+"city": "宮崎市",
+"dated": false,
+"due": "2027-01-29",
+"entry": "2027-01-08",
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月11日 概要 「宮崎市ひとり親キャリア支援事業業務委託」の実施",
+"first": "2026-12-18",
+"id": "05748c20a929",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "宮崎市ひとり親キャリア支援事業の企画提案を募集します(プロポーザル)",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420423.html"
+},
+"05f632434134": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "岐阜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-18",
+"id": "05f632434134",
+"issued": "2026-11-26",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "岐阜市機能強化型地域包括支援センター運営業務委託(中ブロック)事業者選定に係る指名型プロポーザルについて",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1039150/1042555.html"
 },
 "072b01e9ee87": {
 "budget": 16850000,
@@ -310,6 +436,31 @@
 "seen": "2026-11-17",
 "track": false,
 "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/kouji_kougakukeiD2_setsubi.pdf"
+},
+"0862a2ed2eab": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "品川区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|品川区公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 閲覧支援 文字サイズ・配色の変更 音声読み上げ ふりがな ふりがなをけす やさしい日本語 もとのページをみる 閉じる Language English 简体中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย हिन्दी Tiếng Việt Melayu Русский Filipino عرب",
+"first": "2026-12-18",
+"id": "0862a2ed2eab",
+"issued": "2026-12-16",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "簡易型プロポーザル方式(公募型12)の公表(写真資料デジタルアーカイブ構築・運用保守委託)",
+"org": "東京都品川区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012717.html"
 },
 "09781edfee63": {
 "budget": null,
@@ -382,6 +533,56 @@
 "track": true,
 "url": "https://www.city.kokubunji.tokyo.jp/_res/projects/default_project/_page_/001/030/801/081104zisshiyouryou.pdf"
 },
+"09f0fc893d7b": {
+"budget": null,
+"cats": [
+"pr"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "09f0fc893d7b",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「「寛永文化」をテーマにした周遊観光ツアー広報宣伝業務委託」に関する公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000357070.html"
+},
+"0a17598567e0": {
+"budget": 19580000,
+"cats": [
+"event"
+],
+"city": "横須賀市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|横須賀市 本文へスキップします。 横須賀市 総合 トップ 検索 メニュー 緊急情報 検索条件を選択 キーワードで検索 ページIDで検索 絞り込みメニュー 横須賀市サイト全体検索 施設情報内検索 イベント情報内検索 報道発表内検索 FAQ内検索 ページID検索 検索の使い方 閉じる 総合案内 福祉・子育て 観光・イベント ビジネス YOKOSUKA PLUS ヨコスカココカラ Living in Yokosuka 文字サイズ 縮小 標準 拡大 色合い変更 標準 青 黄 黒 音声読み上げ Machine Transl",
+"first": "2026-12-18",
+"id": "0a17598567e0",
+"issued": "2026-12-15",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "児童図書館周辺の土地利活用事業者選定支援業務プロポーザルについて",
+"org": "神奈川県横須賀市",
+"pref": "神奈川県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yokosuka.kanagawa.jp/0810/hirasaka/shien.html"
+},
 "0a20495b1a06": {
 "budget": 150000000,
 "cats": [
@@ -405,6 +606,56 @@
 "track": false,
 "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/054/957/01kouji.pdf"
 },
+"0a5471e96fdd": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": "2027-01-13",
+"entry": "2027-01-13",
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "0a5471e96fdd",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和8年度 淀川左岸線(2期)事業外1CM(コンストラクション・マネジメント)業務委託",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kensetsu/0000691329.html"
+},
+"0a5ee59f9a41": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "宮崎市",
+"dated": false,
+"due": "2027-01-12",
+"entry": "2027-01-04",
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月16日 宮崎市内の遊休地への企業誘致に係る売却支援業務の受託事",
+"first": "2026-12-18",
+"id": "0a5ee59f9a41",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "宮崎市内の遊休地への企業誘致に係る売却支援業務の公募型プロポーザルを実施します",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420643.html"
+},
 "0ad091001671": {
 "budget": null,
 "cats": [
@@ -427,6 +678,56 @@
 "seen": "2026-12-14",
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/documents/37525/jixtushiyouryou.pdf"
+},
+"0aecd1f9015f": {
+"budget": 37607058,
+"cats": [
+"web"
+],
+"city": "那覇市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|那覇市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Multilingual English 中文(简化字) 中文(繁體字) 한국어 Español Português नेपाली 文字サイズ・配色の変更 ここに音声読み上げが表示される いざという時に いざという時に 那覇市消防局 防災・安全 防災X 救急夜間診療情報 那覇市保健所 緊急情報配信一覧 防災マップ 閉じる オンライン サービス オンラインサービス オンライン申請 公共施設予約システム そ大ごみWEB受付",
+"first": "2026-12-18",
+"id": "0aecd1f9015f",
+"issued": "2026-08-21",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "那覇市当初課税業務委託に係る公募型プロポーザル",
+"org": "沖縄県那覇市",
+"pref": "沖縄県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/1007219.html"
+},
+"0b2fd8d6361f": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "山形市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|山形市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 山形市の魅力 お気に入り サイトマップ Foreign language 閲覧支援ツール 文字サイズ・配色の変更 人生のできごと 妊娠・出産 子育て 小・中学校 就職・退職 結婚・離婚 引越し・住まい 福祉・介護 ご不幸 ピックアップ情報 いざというときに 防災情報 休日・夜間の診療案内 窓口待合状況 各種相談 ごみ・リサイクル ふるさと納税 よくある質問 メールマガジン 電子申請 オープンデータ オンラインサービス ",
+"first": "2026-12-18",
+"id": "0b2fd8d6361f",
+"issued": "2026-10-29",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「山形まるごと館 紅の蔵」店舗運営業務公募型プロポーザルの実施について",
+"org": "山形県山形市",
+"pref": "山形県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/1013539/1019266.html"
 },
 "0b943344ec70": {
 "budget": null,
@@ -452,6 +753,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/nishinari/0000693635.html"
+},
+"0ba2f82bd89e": {
+"budget": 100631600,
+"cats": [
+"event"
+],
+"city": "岐阜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-18",
+"id": "0ba2f82bd89e",
+"issued": "2026-09-04",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "岐阜市シェアサイクル運営業務委託及び納付事務の取扱いに係る契約事業者選定に係る公募型プロポーザルについて",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1039150/1040936.html"
 },
 "0be1864a4fc9": {
 "budget": 10298772,
@@ -500,6 +826,56 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000690629.html"
+},
+"0d60fe5f2b03": {
+"budget": 2000000,
+"cats": [
+"pr"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "0d60fe5f2b03",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "メディアを活用したイノベーション拠点の魅力発信業務に係る公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000358290.html"
+},
+"0dc35e4b12d1": {
+"budget": 213000000,
+"cats": [
+"web"
+],
+"city": "呉市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 呉市ホームページ ページの先頭です。 メニューを飛ばして本文へ メインページへ戻る くらし情報 しごと情報 観光情報 <外部リンク> 市政情報 検索コーナー Googleカスタム検索 分類でさがす 組織でさがす 目的でさがす カレンダーでさがす 地図でさがす <外部リンク> トップページ > 募集 > プロポーザル > > 本文 印刷用ページを表示する 掲載日:2026年9月25日更新 (仮称)公園アパート建設工事に伴う基本設計及び実施設計業務について,次のとおりプロポーザル方式による設計者の公募(以下「プロポ",
+"first": "2026-12-18",
+"id": "0dc35e4b12d1",
+"issued": "2026-09-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "【公募型プロポーザル】(仮称)公園アパート建設工事に伴う基本設計及び実施設計業務",
+"org": "広島県呉市",
+"pref": "広島県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kure.lg.jp/soshiki/46/kouenpuropo.html"
 },
 "0f39d0cbfa7d": {
 "budget": null,
@@ -624,6 +1000,31 @@
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/doro/jitennsyaitakupuropo.html"
 },
+"107561bcb210": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "足立区",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|足立区 本文へスキップします。 足立区 ホームに戻る 検索トップ 防災・安全 アクセス メニュー メニュー 音声読み上げ Language 住まい・暮らし 戸籍・税・保険 子育て・教育 健康・福祉 文化・スポーツ まちづくり・都市計画 仕事・産業 区政情報 手続・届け出 施設やスポット 子育て・教育 高齢者 ホームに戻る 検索トップ 閉じる 住まい・暮らし 戸籍・税・保険 子育て・教育 健康・福祉 文化・スポーツ まちづくり・都市計画 仕事・産業 search ホーム > 仕事・産業 > 入札・契約 > ここから",
+"first": "2026-12-18",
+"id": "107561bcb210",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "入札・プロポーザル・契約等",
+"org": "東京都足立区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.adachi.tokyo.jp/shigoto/nyusatsu/jigyosha/index.html"
+},
 "1098f621277b": {
 "budget": 52023000,
 "cats": [
@@ -742,6 +1143,31 @@
 "seen": "2026-11-09",
 "track": false,
 "url": "https://www.pref.chiba.lg.jp/kankou/chiba-nature/r8youroumobility.html"
+},
+"1276e5eefa18": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "渋谷区",
+"dated": true,
+"due": "2027-02-12",
+"entry": "2027-01-25",
+"excerpt": "| プロポーザル | 渋谷区ポータル 渋谷区議会 渋谷区教育委員会 お知らせを受け取る 渋谷区からのお知らせや防災情報などのプッシュ通知をリアルタイムで受け取ることができます。 このお知らせを閉じる くらし 健康・福祉 子育て・教育・生涯学習 環境・まちづくり スポーツ・文化・観光 防災・安全 事業者向け情報 Googleカスタム検索 渋谷区議会 渋谷区教育委員会 TOP 事業者向け情報 契約・入札・プロポーザル プロポーザル 現在のページ オンライン英会話事業業務委託の事業者選定に関する公募型プロポーザルについて",
+"first": "2026-12-18",
+"id": "1276e5eefa18",
+"issued": "2026-12-16",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "オンライン英会話事業業務委託の事業者選定に関する公募型プロポーザルを実施します",
+"org": "東京都渋谷区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shibuya.tokyo.jp/jigyosha/proposal/proposal/shibuya-ohline-eikaiwa8.html"
 },
 "12a927b6aef0": {
 "budget": null,
@@ -884,6 +1310,31 @@
 "track": true,
 "url": "https://www.city.sumida.lg.jp/sangyo_jigyosya/keiyaku_nyuusatu/proposal/proposal_bosyuu/sanazusekkei.files/3youryou.pdf"
 },
+"15f7713e570d": {
+"budget": 8000000,
+"cats": [
+"research"
+],
+"city": "山形市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|山形市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 山形市の魅力 お気に入り サイトマップ Foreign language 閲覧支援ツール 文字サイズ・配色の変更 人生のできごと 妊娠・出産 子育て 小・中学校 就職・退職 結婚・離婚 引越し・住まい 福祉・介護 ご不幸 ピックアップ情報 いざというときに 防災情報 休日・夜間の診療案内 窓口待合状況 各種相談 ごみ・リサイクル ふるさと納税 よくある質問 メールマガジン 電子申請 オープンデータ オンラインサービス ",
+"first": "2026-12-18",
+"id": "15f7713e570d",
+"issued": "2026-11-06",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "山形市避難所等環境整備計画策定業務委託に係る公募型プロポーザルの実施について",
+"org": "山形県山形市",
+"pref": "山形県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/1013539/1016166.html"
+},
 "1606c95a8542": {
 "budget": 618255000,
 "cats": [
@@ -978,6 +1429,31 @@
 "seen": "2026-11-16",
 "track": false,
 "url": "https://www.city.kitakyushu.lg.jp/files/001238753.pdf"
+},
+"16b507236b92": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "川越市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|川越市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Traditional) Cors",
+"first": "2026-12-18",
+"id": "16b507236b92",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "平成29年度 プロポーザル案件",
+"org": "埼玉県川越市",
+"pref": "埼玉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kawagoe.saitama.jp/sangyo/nyusatsu/1011749/1011776/1011881/index.html"
 },
 "16bf452a7e5c": {
 "budget": 7000000,
@@ -1095,6 +1571,31 @@
 "seen": "2026-12-11",
 "track": true,
 "url": "https://www.city.iizuka.lg.jp/uploaded/attachment/19489.pdf"
+},
+"1911ff137eb1": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大分市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大分市/ 本文へスキップします。 大分市 防災・緊急情報 防災緊急情報を開く 防災危機 管理情報 休日夜間 当番医 救急・ 救命・AED 大気汚染 監視情報 文字サイズ・色合い変更 Foreign Language Select Language アクセス 検索 メニュー ホーム くらし・手続き 子育て・教育 健康・福祉・医療 環境・まちづくり 文化・スポーツ・観光 仕事・産業 市政情報 検索方法について よくある質問から探す 組織から探す ホーム > 仕事・産業 > ここから本文です。 建設工事・建設コンサルタン",
+"first": "2026-12-18",
+"id": "1911ff137eb1",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "入札・契約・プロポーザル",
+"org": "大分県大分市",
+"pref": "大分県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.oita.oita.jp/shigotosangyo/proposal/index.html"
 },
 "193d6b96f450": {
 "budget": null,
@@ -1270,6 +1771,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/konohana/0000615457.html"
 },
+"1d1391a171d1": {
+"budget": 30540000,
+"cats": [
+"web"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "1d1391a171d1",
+"issued": "2026-10-28",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "松山市都市計画マスタープラン及び松山市立地適正化計画改定業務委託(公募型プロポーザル方式)(都市・交通計画課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/ToshimasuRitteki2.html"
+},
 "1df4d07845b8": {
 "budget": null,
 "cats": [
@@ -1366,6 +1892,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000691295.html"
+},
+"1f1c1a3b73fd": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "一宮市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|一宮市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 サイトマップ 文字サイズ・配色の変更 Translation 暮らし・手続き 暮らし・手続き トップ 閉じる いざというときに 防災・救急・防犯 届け出・証明 税金 健康保険・年金 ごみ・環境 住まい・生活環境 ペット・生き物 水道・下水道 道路・交通 斎場・墓地 暮らしの相談 がいこくじんのかたへ やさしい にほんごで おしらせをします 市民協働・市民活動 いちのみや応援寄附金(ふるさと納税) 子育て・教育 子育て・教育 トップ 閉",
+"first": "2026-12-18",
+"id": "1f1c1a3b73fd",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "情報システム課の企画提案",
+"org": "愛知県一宮市",
+"pref": "愛知県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.ichinomiya.aichi.jp/soumu/dejitaru/1059279/index.html"
 },
 "1f26e3b4f232": {
 "budget": null,
@@ -1580,6 +2131,31 @@
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1051420.html"
 },
+"2159ec9297f3": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "奈良市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 奈良市ホームページ(総合政策課) ページの先頭です。 メニューを飛ばして本文へ よくある質問 <外部リンク> 緊急・災害 メニュー 検索 閲覧機能 本文へ Foreign language Myページ 閲覧補助 文字サイズ 標準 拡大 背景色 白 黒 青 閉じる サイト内検索 検索対象 すべて ページ PDF ページID検索 ページID検索とは? よく検索されるキーワード 子育て 企業立地 にじいろ 大型ごみ 持込ごみ 古都奈良の文化財 緊急・災害 よくある質問 <外部リンク> くらし・手続き 届出・証明 マイ",
+"first": "2026-12-18",
+"id": "2159ec9297f3",
+"issued": "2026-10-20",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "大和西大寺駅北側市有地活用事業の実施に係るプロポーザル審査委員会",
+"org": "奈良県奈良市",
+"pref": "奈良県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.nara.lg.jp/soshiki/4/276762.html"
+},
 "216a121c5fc9": {
 "budget": 89397000,
 "cats": [
@@ -1674,6 +2250,31 @@
 "track": false,
 "url": "https://www.city.kitakyushu.lg.jp/files/001242187.pdf"
 },
+"23d3bd424668": {
+"budget": 135000000,
+"cats": [
+"event"
+],
+"city": "長野市",
+"dated": true,
+"due": null,
+"entry": "2027-01-08",
+"excerpt": "- 長野市公式ホームページ 本文へスキップします。 長野市 市民 子ども・若者 高齢者 事業者 市政情報 ニュース 検索 閉じる MENU 閉じる 防災・安全 くらし・手続き 子育て・教育 健康・医療・福祉 観光・文化・スポーツ まちづくり・土木・建築 しごと・産業 前のスライドを表示 次のスライドを表示 前のスライドを表示 次のスライドを表示 前のスライドを表示 次のスライドを表示 前のスライドを表示 次のスライドを表示 閲覧支援 Language 緊急情報 緊急情報一覧 閉じる 長野市の魅力 市民向けサービス ",
+"first": "2026-12-18",
+"id": "23d3bd424668",
+"issued": "2026-12-07",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "長野市母子生活支援施設管理運営業務委託に係る公募型プロポーザルの実施",
+"org": "長野県長野市",
+"pref": "長野県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.nagano.nagano.jp/n116000/contents/p106177.html"
+},
 "24783ae5cc8b": {
 "budget": 27652000,
 "cats": [
@@ -1722,6 +2323,31 @@
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1050902.html"
 },
+"24ad3456c37d": {
+"budget": null,
+"cats": [
+"ai"
+],
+"city": "姫路市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "| 姫路市 共通メニューなどをスキップして本文へ ホーム スマート 窓口 緊急情報 ハザードマップ 災害避難カード「命のパスポート」 避難所 防災 閉じる Multilingual 閉じる English 简体中文 繁體中文 한국어 Français Español Português Deutsch Việt Nam український 閉じる ふりがな はずす やさしい日本語 もとにもどす メニュー 閉じる サイトマップ Multilingual 閉じる English 简体中文 繁體中文 한국어 Fran",
+"first": "2026-12-18",
+"id": "24ad3456c37d",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "公募型プロポーザル(RFP)",
+"org": "兵庫県姫路市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.himeji.lg.jp/sangyo/category/4-3-2-1-3-3-0-0-0-0.html"
+},
 "24bd8609626c": {
 "budget": null,
 "cats": [
@@ -1747,6 +2373,31 @@
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055458.html"
 },
+"24bd9434cf0f": {
+"budget": 4000000,
+"cats": [
+"event"
+],
+"city": "高松市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|高松市 このページの本文へ移動 総合トップページへ 音声読み上げ・文字拡大 Multilingual サイトマップ キーワード検索 トップページ 事業者の方へ 入札・契約情報 その他の課 公募型プロポーザル(コンペ方式を含む) 令和8年度 公表中 更新日:2026年9月2日 審査結果(令和8年9月2日更新) 令和8年8月27日に開催した審査委員会において下表のとおり受託候補者を選定しました。 業者名 総合点 (受託候補者)株式会社アートクリエイション 387 A社 367 プロポーザル審査委員会(第2回) 会議記",
+"first": "2026-12-18",
+"id": "24bd9434cf0f",
+"issued": "2026-09-02",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和8年度二十歳のつどいに関連するコンテンツ実演業務委託に係る公募型プロポーザルの実施について",
+"org": "香川県高松市",
+"pref": "香川県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.takamatsu.kagawa.jp/jigyosha/nyusatsu/sections/proposal/r8/kohyo/seisaku_hatachi.html"
+},
 "2613d54ee1bf": {
 "budget": null,
 "cats": [
@@ -1770,6 +2421,31 @@
 "track": false,
 "url": "https://kokura.hosp.go.jp/uploads/2026/11/20261106-3.pdf"
 },
+"26d154c4fd15": {
+"budget": 14700000,
+"cats": [
+"ai"
+],
+"city": "港区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "港区ホームページ/ 本文へスキップします。 港区 緊急情報 文字・音声支援 文字サイズ・色合い変更 音声読み上げ ふりがなON 閉じる やさしい日本語ON Language 日本語 すべての言語を見る 閉じる AI検索 キーワードから探す ページIDから探す 検索 暮らし・手続き 防災・安全 健康・福祉 子育て・教育 観光・スポーツ・文化 環境・まちづくり 産業・ビジネス 区政情報 トップ ページ Pick up Pick up 検索 検索 キーワードから探す 「単語」のみの検索ではなく「単語 単語」や『文』で質問",
+"first": "2026-12-18",
+"id": "26d154c4fd15",
+"issued": "2026-09-09",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "港区みなと子育てサポートハウス事業運営事業候補者をプロポーザル方式により募集します",
+"org": "東京都港区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.minato.tokyo.jp/kosodatesuppot/20260805.html"
+},
 "2737263be3ec": {
 "budget": null,
 "cats": [
@@ -1792,6 +2468,31 @@
 "seen": "2026-11-17",
 "track": true,
 "url": "https://www.city.sanyo-onoda.lg.jp/uploaded/attachment/77936.pdf"
+},
+"2750579632a1": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "那覇市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|那覇市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Multilingual English 中文(简化字) 中文(繁體字) 한국어 Español Português नेपाली 文字サイズ・配色の変更 ここに音声読み上げが表示される いざという時に いざという時に 那覇市消防局 防災・安全 防災X 救急夜間診療情報 那覇市保健所 緊急情報配信一覧 防災マップ 閉じる オンライン サービス オンラインサービス オンライン申請 公共施設予約システム そ大ごみWEB受付",
+"first": "2026-12-18",
+"id": "2750579632a1",
+"issued": "2026-08-24",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "那覇市役所本庁舎通信費削減支援業務委託に係るプロポーザル実施",
+"org": "沖縄県那覇市",
+"pref": "沖縄県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/1012331.html"
 },
 "276631390bb8": {
 "budget": 5000000,
@@ -1910,6 +2611,31 @@
 "track": false,
 "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/048/823/bosyuuyoukou2026.zip"
 },
+"283cbfa3b573": {
+"budget": null,
+"cats": [
+"design"
+],
+"city": "秋田市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|秋田市公式サイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 サイトマップ Foreign language 文字サイズ 文字サイズを 縮小 する 文字サイズを 標準 にする 文字サイズを 拡大 する 背景色 日本語 English 简体中文 繁體中文 한국어 窓口案内 くらしの情報 観光・イベント 施設案内 事業者情報 市政情報 現在の位置: トップページ > 事業者情報 > その他入札・契約 > ここから本文です。 ページ番号1053402 更新日 令和8年11月5日 印刷 大きな",
+"first": "2026-12-18",
+"id": "283cbfa3b573",
+"issued": "2026-11-05",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "農地森林整備課:秋田市有林を活用したJ-クレジット創出事業に関する公募型プロポーザル",
+"org": "秋田県秋田市",
+"pref": "秋田県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.akita.lg.jp/jigyosha/sonota-nyusatsu-keiyaku/1053402.html"
+},
 "2870415e4ee9": {
 "budget": null,
 "cats": [
@@ -1934,6 +2660,56 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kawasaki.jp/kodomo/category/274-0-0-0-0-0-0-0-0-0.html"
+},
+"29453411b236": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "練馬区",
+"dated": true,
+"due": "2026-12-28",
+"entry": "2026-12-14",
+"excerpt": ":練馬区公式ホームページ このページの本文へ移動 音声読み上げ・文字拡大 Multilingual サイトマップ 現在のページ トップページ 事業者向け 事業者向け情報 お知らせ一覧(事業者向け) ページ番号:546-875-814 更新日:2026年11月27日 練馬区は、東京23区最大の農地面積を有しており、農業は区を特徴づける重要な産業の1つです。 しかし、都市化の進展等によって、区内の農地面積および農業従事者数は減少傾向にあり、区内農業・農地を取り巻く環境と、後継者不足、農業者の高齢化により農業の担い手の環",
+"first": "2026-12-18",
+"id": "29453411b236",
+"issued": "2026-11-27",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "「練馬区立農の学校管理運営委託」に係る事業者をプロポーザル方式で募集します",
+"org": "東京都練馬区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/nounogakkokanriunei.html"
+},
+"294eefc3e265": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "294eefc3e265",
+"issued": "2026-12-04",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "松山市コールセンター及び総合窓口センター等案内業務委託(債務負担行為)(公募型プロポーザル方式)(市民生活課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/citycallcentre.html"
 },
 "2963900d253a": {
 "budget": 12810000,
@@ -1982,6 +2758,81 @@
 "seen": "2026-11-25",
 "track": false,
 "url": "https://www.city.kuroishi.aomori.jp/shisei/nyusatsu/files/madoguchi_system_youryou.pdf"
+},
+"2a19ba206ea6": {
+"budget": 20328000,
+"cats": [
+"event"
+],
+"city": "横須賀市",
+"dated": true,
+"due": "2027-01-07",
+"entry": "2026-12-09",
+"excerpt": "|横須賀市 本文へスキップします。 横須賀市 総合 トップ 検索 メニュー 緊急情報 検索条件を選択 キーワードで検索 ページIDで検索 絞り込みメニュー 横須賀市サイト全体検索 施設情報内検索 イベント情報内検索 報道発表内検索 FAQ内検索 ページID検索 検索の使い方 閉じる 総合案内 福祉・子育て 観光・イベント ビジネス YOKOSUKA PLUS ヨコスカココカラ Living in Yokosuka 文字サイズ 縮小 標準 拡大 色合い変更 標準 青 黄 黒 音声読み上げ Machine Transl",
+"first": "2026-12-18",
+"id": "2a19ba206ea6",
+"issued": "2026-12-08",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "横須賀市子育てホットライン及び横須賀市児童相談所 夜間・休日受付業務委託 事業者選定プロポーザルの実施について",
+"org": "神奈川県横須賀市",
+"pref": "神奈川県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yokosuka.kanagawa.jp/3910/kosodatehl/20261119.html"
+},
+"2a200b75571c": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "和歌山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|和歌山市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 色・文字サイズの変更 サイトマップ Language English 中文(简体) 中文(繁體) 한국어 Tiếng Việt ภาษาไทย Tagalog Orang indonesia မြန်မာ नेपाली Français Español Deutsch සිංහල हिन्दी Português Melayu اردو Italiano Русский لعربية サイト内検索 いざというときに 救急医療・小児救",
+"first": "2026-12-18",
+"id": "2a200b75571c",
+"issued": "2026-12-16",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "(令和8年12月16日公表)わたしの在り方ノート協働発行事業に係るプロポーザルの実施について",
+"org": "和歌山県和歌山市",
+"pref": "和歌山県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.wakayama.wakayama.jp/jigyou/1009212/1052574.html"
+},
+"2a38d54a8839": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "2a38d54a8839",
+"issued": "2026-11-06",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "松山市垣生・新玉学校給食共同調理場給食業務委託(公募型プロポーザル方式)(保健体育課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/r8kyushokuitaku.html"
 },
 "2acbbcbacc86": {
 "budget": 13957000,
@@ -2056,6 +2907,81 @@
 "track": true,
 "url": "https://www.city.yachiyo.lg.jp/uploaded/attachment/51021.pdf"
 },
+"2bbcfdd4bcd9": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "2bbcfdd4bcd9",
+"issued": "2026-10-28",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "松山市都市計画道路見直し業務委託(公募型プロポーザル方式)(都市・交通計画課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tokeidou_kekka.html"
+},
+"2d73f00d6990": {
+"budget": 1500000,
+"cats": [
+"design"
+],
+"city": "福井市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "1 音声読み上げ 文字サイズ 標準 拡大 文字色・背景色 黒 白 黄 Language 日本語 English 中国语 (中国語簡体) 中國語 (中国語繁体) 한국어 Português Tagalog Tiếng Việt bahasa Indonesia MENU くらし 健康・福祉・保険 教育・スポーツ・学習 仕事・産業 観光・文化・イベント 市政情報 ホーム > 仕事・産業 > 入札・契約 > プロポーザル情報 > 最終更新日:2026年8月25日 審査結果(令和8年8月25日掲載) 第九次福井市総合計画 ",
+"first": "2026-12-18",
+"id": "2d73f00d6990",
+"issued": "2026-08-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "第九次福井市総合計画 本冊子及び別冊デザイン制作業務委託プロポーザルの実施について",
+"org": "福井県福井市",
+"pref": "福井県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.fukui.lg.jp/sigoto/keiyaku/proposal/p073034.html"
+},
+"2dfa447b9433": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "目黒区",
+"dated": true,
+"due": "2027-01-07",
+"entry": "2026-11-19",
+"excerpt": "| 目黒区 本文へスキップします。 閲覧支援 Foreign Languages 緊急 情報 救急 知りたい情報が見つからないときは 検索 緊急情報 閲覧支援 文字サイズ・色合い変更 音声読み上げ ふりがな表示 Foreign Languages 外国人の方へ(For Foreign Residents) English 简体中文 繁體中文 한국어 すべての言語 検索メニュー キーワードから探す 検索方法 ページIDから探す ページID検索とは 分類から探す 開く 防災・安全 防災・安全 くらし・手続き くらし・手",
+"first": "2026-12-18",
+"id": "2dfa447b9433",
+"issued": "2026-11-06",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「人事業務委託」の事業者を公募型プロポーザル方式により公募します",
+"org": "東京都目黒区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.meguro.tokyo.jp/jinji/shigoto/nyuusatsu/jinjiitaku2.html"
+},
 "2e002ae0f121": {
 "budget": null,
 "cats": [
@@ -2128,6 +3054,31 @@
 "seen": "2026-11-12",
 "track": true,
 "url": "https://www.city.sanyo-onoda.lg.jp/uploaded/attachment/77720.pdf"
+},
+"2fa622964fa4": {
+"budget": 69276000,
+"cats": [
+"web"
+],
+"city": "台東区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "台東区ホームページ このページの先頭です このページの本文へ移動 音声読み上げ・文字拡大 Foreign Language アクセス 閉じる 現在のページ トップページ 事業者の方へ 入札・契約情報 公募型プロポーザル情報 本文ここから ページID:474360014 更新日:2026年11月5日 印刷 台東区立浅草文化観光センターでは、「探せる、見せる、支える」をコンセプトに、台東区を訪れる多くの皆様に、役立つ観光情報・サービスを提供しており、次年度の浅草文化観光センターの観光案内業務について、広く事業者からの提",
+"first": "2026-12-18",
+"id": "2fa622964fa4",
+"issued": "2026-11-05",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "浅草文化観光センター観光案内業務受託者公募型プロポーザルを実施します",
+"org": "東京都台東区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.taito.lg.jp/jigyosha/keiyaku/proposal/propoasakusak.html"
 },
 "30bba249543d": {
 "budget": null,
@@ -2443,6 +3394,31 @@
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a64411/r8ninteikensyu.html"
 },
+"35adbff631ab": {
+"budget": null,
+"cats": [
+"video"
+],
+"city": "渋谷区",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "事業者向け情報 | 渋谷区ポータル 渋谷区議会 渋谷区教育委員会 お知らせを受け取る 渋谷区からのお知らせや防災情報などのプッシュ通知をリアルタイムで受け取ることができます。 このお知らせを閉じる くらし 健康・福祉 子育て・教育・生涯学習 環境・まちづくり スポーツ・文化・観光 防災・安全 事業者向け情報 Googleカスタム検索 渋谷区議会 渋谷区教育委員会 TOP 現在のページ 事業者向け情報 商工・労働・相談 事業者ごみ 税金(事業者向け) 衛生情報(事業者向け) 建築・工事(事業者向け) 介護関係情報(事",
+"first": "2026-12-18",
+"id": "35adbff631ab",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "契約・入札・プロポーザル",
+"org": "東京都渋谷区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shibuya.tokyo.jp/jigyosha/"
+},
 "35d6e0301146": {
 "budget": null,
 "cats": [
@@ -2542,6 +3518,31 @@
 "track": false,
 "url": "https://www.city.kobe.lg.jp/a60186/ijikanri_202612bosyu.html"
 },
+"37bb49222de4": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "世田谷区",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "| 世田谷区公式ホームページ 本文へスキップします。 世田谷区 閲覧支援 閲覧支援 文字サイズ・色合い変更 音声読み上げ ふりがな表示 閉じる Foreign Language Foreign Language 外国人住民の方へ For foreign residents 閉じる アクセス・施設案内 窓口混雑状況 このページに知りたい情報がない場合は 緊急情報 緊急情報 災害に関する情報については、 世田谷区防災ポータル をご覧ください。 閉じる Emergency ShiftJIS 検索 メニュー 検索メニュー ",
+"first": "2026-12-18",
+"id": "37bb49222de4",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "現在実施中のプロポーザル情報",
+"org": "東京都世田谷区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.setagaya.lg.jp/kuseijouhou/keiyakunyuusatsu/category/12681.html"
+},
 "38c41225c858": {
 "budget": null,
 "cats": [
@@ -2634,6 +3635,81 @@
 "track": false,
 "url": "https://www.city.kitakyushu.lg.jp/files/001240371.pdf"
 },
+"3b4a0c0775a0": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "文京区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "文京区学校給食調理業務委託の参加事業者募集について(プロポーザル方式) | 文京区 本文へスキップします。 文京区 やさしい日本語ON みえかたサポート 文字サイズ・色合い変更 音声読み上げ 閉じる Language 日本語 English 한국어 简体中文 繁體中文 閉じる 緊急情報 検索 検索 メニュー 分類別 閉じる ホーム お役立ちリンク 閉じる 検索 閉じる 観光案内 緊急情報 現在、情報はありません。 文京区防災ポータル AED(自動体外式除細動器) 休日・夜間診療 緊急情報一覧 閉じる 防災・安全 手",
+"first": "2026-12-18",
+"id": "3b4a0c0775a0",
+"issued": "2026-10-13",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【募集終了しました】文京区学校給食調理業務委託の参加事業者募集について(プロポーザル方式)",
+"org": "東京都文京区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.bunkyo.lg.jp/b048/p007700.html"
+},
+"3b5cc933c081": {
+"budget": 62780000,
+"cats": [
+"event"
+],
+"city": "横須賀市",
+"dated": true,
+"due": null,
+"entry": "2026-12-28",
+"excerpt": "国際コミュニケーション能力育成事業 横須賀市立小学校、中学校、高等学校等 ALT外国語指導助手派遣業務事業者選定について|横須賀市 本文へスキップします。 横須賀市 総合 トップ 検索 メニュー 緊急情報 検索条件を選択 キーワードで検索 ページIDで検索 絞り込みメニュー 横須賀市サイト全体検索 施設情報内検索 イベント情報内検索 報道発表内検索 FAQ内検索 ページID検索 検索の使い方 閉じる 総合案内 福祉・子育て 観光・イベント ビジネス YOKOSUKA PLUS ヨコスカココカラ Living in ",
+"first": "2026-12-18",
+"id": "3b5cc933c081",
+"issued": "2026-12-10",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "国際コミュニケーション能力育成事業横須賀市立小学校・中学校・高等学校等ALT外国語指導助手派遣業務事業者選定プロポーザルについて",
+"org": "神奈川県横須賀市",
+"pref": "神奈川県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yokosuka.kanagawa.jp/8310/alt/documents/1219.html"
+},
+"3b690f6973aa": {
+"budget": 2885000,
+"cats": [
+"ai"
+],
+"city": "高崎市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 高崎市公式ホームページ(デジタル推進課) ページの先頭です。 メニューを飛ばして本文へ メニュー 情報でさがす 本文へ Foreign Languages 音声読み上げ <外部リンク> 文字サイズ 標準 拡大 背景色 白 黒 青 閉じる くらし 健康・福祉 子育て・教育 しごと まちづくり 文化・観光 市政 キーワード検索 Googleカスタム検索 検索対象 すべて ページ PDF ページID検索 現在地 トップページ > 分類でさがす > しごと > 事業者向け情報 > 事業者向け情報 > 本文 ページID:",
+"first": "2026-12-18",
+"id": "3b690f6973aa",
+"issued": "2026-12-02",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "高崎市RPA導入支援業務 公募型プロポーザル",
+"org": "群馬県高崎市",
+"pref": "群馬県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.takasaki.gunma.jp/page/98262.html"
+},
 "3bae464b9885": {
 "budget": 1800000,
 "cats": [
@@ -2704,6 +3780,31 @@
 "seen": "2026-11-17",
 "track": true,
 "url": "https://www.city.suginami.tokyo.jp/documents/30159/zisshiyouryoupdf.pdf"
+},
+"3cd7d6cf0787": {
+"budget": null,
+"cats": [
+"pr"
+],
+"city": "いわき市",
+"dated": true,
+"due": "2027-01-20",
+"entry": "2026-12-25",
+"excerpt": "|いわき市役所 コンテンツにジャンプ メニュ- さがす 閲覧補助 背景色 背景色を 白 に変更 背景色を 黄 に変更 背景色を 青 に変更 背景色を 黒 に変更 文字サイズ 文字サイズを 標準 に変更 文字サイズを 拡大 に変更 音声読み上げ Foreign language English 中文简体 中文繁体 한국어 Tiếng Việt नेपाली မြန်မာ Pilipino Indonesia キーワード検索 目的からさがす ライフシーンからさがす 妊娠・出産 子育て 入園・入学 結婚・離婚 引越し・住",
+"first": "2026-12-18",
+"id": "3cd7d6cf0787",
+"issued": "2026-12-07",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "いわき市広告付本庁舎周辺等案内(表示)板設置事業に係る公募型プロポーザルの実施について",
+"org": "福島県いわき市",
+"pref": "福島県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.iwaki.lg.jp/www/contents/1796085909538/index.html"
 },
 "3d061a00327a": {
 "budget": 27833000,
@@ -2917,6 +4018,31 @@
 "track": false,
 "url": "https://company.jra.jp/1004/etc/etc02/chotatsu_g/ippan/08/0811/ippan-kokura-1109-06.pdf"
 },
+"40654896db25": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "40654896db25",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "大阪市障がい者相談支援調整事業業務委託(長期継続)",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000692127.html"
+},
 "4088d8127d7a": {
 "budget": 230000000,
 "cats": [
@@ -2939,6 +4065,31 @@
 "seen": "2026-12-16",
 "track": false,
 "url": "https://www.jsps.go.jp/file/storage/j-choutatsu/procurement/R8-71_competition.pdf"
+},
+"40a70f503c25": {
+"budget": 82200000,
+"cats": [
+"event"
+],
+"city": "柏市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "柏市子育て支援事業委託(はぐはぐひろば柏たなか)業務のプロポーザル方式事業者募集 | 柏市 本文へスキップします。 柏市 つづくを、つなぐ。 トップ ページ サイト内検索 検索方法 検索 閉じる Language メニュー 文字サイズ・色合い変更 イベント情報 施設案内 事業者 トップページに戻る 閉じる 防災・安全 くらし・手続き 子育て・教育 健康・医療・福祉 文化・スポーツ・観光 まちづくり・都市開発 しごと・産業 市政情報 トップ > しごと・産業 > 入札・契約 > プロポーザル > 募集中 > 柏市子育",
+"first": "2026-12-18",
+"id": "40a70f503c25",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "柏市子育て支援事業委託(はぐはぐひろば柏たなか)の公募型プロポーザル募集",
+"org": "千葉県柏市",
+"pref": "千葉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kashiwa.lg.jp/kosodateshien/jigyosha/tender_contract/proposal/boshuchu/kashiwatanakaboshu.html"
 },
 "4299a48bc9d0": {
 "budget": 82000000,
@@ -2964,6 +4115,56 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1050751.html"
+},
+"42a89106d850": {
+"budget": null,
+"cats": [
+"pr"
+],
+"city": "鹿児島市",
+"dated": true,
+"due": "2027-01-15",
+"entry": "2026-12-21",
+"excerpt": "|鹿児島市 本文へスキップします。 鹿児島市 マグマシティ鹿児島市 Foreign language やさしいにほんご 音声読み上げ・文字サイズ 音声読み上げ 文字サイズ 拡大 標準 縮小 色合い 標準 青 黄 黒 閉じる 緊急情報 音声・文字 Language メニュー 緊急情報 現在、情報はありません。 緊急情報一覧 緊急情報RSS 閉じる 閉じる 暮らし 健康・福祉 子育て・教育 文化・スポーツ 環境・まちづくり 産業・しごと 市政情報 サイト内検索 キーワードで探す 検索の仕方 閉じる ホーム > 市政情報",
+"first": "2026-12-18",
+"id": "42a89106d850",
+"issued": "2026-12-03",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度鹿児島市市政広報テレビ番組制作及び放送業務委託契約に係る企画提案競技(告示)",
+"org": "鹿児島県鹿児島市",
+"pref": "鹿児島県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shiseikouhou2027.html"
+},
+"42a9fe68d112": {
+"budget": 125000000,
+"cats": [
+"other"
+],
+"city": "大津市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "/大津市 本文へ Select Language English 한국어 中文(簡体) Português Deutsch Español Go Select your language 行政サービス 届出・手続き 届出・手続きを開く くらし くらしを開く 防災・安全 防災・安全を開く 健康・医療 健康・医療を開く 子育て・教育 子育て・教育を開く 福祉 福祉を開く 環境・まちづくり 環境・まちづくりを開く 観光・文化 観光・文化を開く 市政情報 市政情報を開く 事業者の方へ 事業者の方へを開く 市の組織 市の組織",
+"first": "2026-12-18",
+"id": "42a9fe68d112",
+"issued": "2026-12-16",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【公募型プロポーザル】長寿福祉課:地域包括支援センター(小松学区及び木戸学区)",
+"org": "滋賀県大津市",
+"pref": "滋賀県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.otsu.lg.jp/b/nk/pr/re/78448.html"
 },
 "42ce138690bd": {
 "budget": 1710000,
@@ -3111,6 +4312,32 @@
 "track": false,
 "url": "https://www.city.edogawa.tokyo.jp/documents/75395/01jisshiyoryo.pdf"
 },
+"46419917f9d1": {
+"budget": null,
+"cats": [
+"video",
+"research"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "46419917f9d1",
+"issued": "2026-11-24",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "「食文化ストーリー事業」調査研究内容撮影・記録映像制作業務委託(公募型プロポーザル方式)(健康づくり推進課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/r8shokubunka.html"
+},
 "46ae8bbc850c": {
 "budget": null,
 "cats": [
@@ -3255,6 +4482,81 @@
 "track": true,
 "url": "https://www.oshima-k.ac.jp/wp-content/uploads/2026/12/20261207_kyuusyoku.syokudou.pdf"
 },
+"49420f84fab5": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "横須賀市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|横須賀市 本文へスキップします。 横須賀市 総合 トップ 検索 メニュー 緊急情報 検索条件を選択 キーワードで検索 ページIDで検索 絞り込みメニュー 横須賀市サイト全体検索 施設情報内検索 イベント情報内検索 報道発表内検索 FAQ内検索 ページID検索 検索の使い方 閉じる 総合案内 福祉・子育て 観光・イベント ビジネス YOKOSUKA PLUS ヨコスカココカラ Living in Yokosuka 文字サイズ 縮小 標準 拡大 色合い変更 標準 青 黄 黒 音声読み上げ Machine Transl",
+"first": "2026-12-18",
+"id": "49420f84fab5",
+"issued": "2026-12-09",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "横須賀市公設放課後児童クラブ運営業務委託事業者選定プロポーザルの実施について",
+"org": "神奈川県横須賀市",
+"pref": "神奈川県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yokosuka.kanagawa.jp/2645/gakudousisetu/r8kousetupuropo.html"
+},
+"494a95be8bef": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "船橋市",
+"dated": false,
+"due": null,
+"entry": "2026-12-18",
+"excerpt": "|船橋市公式ホームページ 文字・色 音声読み上げ 文字サイズ 拡大 標準 配色 白黒 通常 よみがな つける はずす Language English 中文 한국어 Español Tiếng Việt नेपाली Filipino 検索 検索 メニューを開く 暮らし・手続き 子ども・教育 健康・福祉・ 衛生 生涯学習・文化・ スポーツ まちづくり・ 環境保全 産業・ 事業者向け 市政・市の紹介 現在の場所 : トップ > 産業・事業者向け > 入札情報・業者登録 > 各課のプロポーザル情報 > 更新日:令和8(",
+"first": "2026-12-18",
+"id": "494a95be8bef",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "船橋ふるさと応援寄附金管理等業務委託に関するプロポーザルの実施について",
+"org": "千葉県船橋市",
+"pref": "千葉県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/p150593.html"
+},
+"49792e3bbf57": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "前橋市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "/前橋市 スマートフォン版を表示 本文へ 文字サイズ 背景色 組織から探す Select Language bahasa Indonesia සිංහල தமிழ் Español Tagalog नेपाली Tiếng Việt Português English 한국 中文(简体字) 中文(繁体字) Français українська 日本語 キーワード検索 暮らし・手続き 健康・福祉 子育て・教育 文化・スポーツ・観光 産業・ビジネス 行政情報 Select Language bahasa Indone",
+"first": "2026-12-18",
+"id": "49792e3bbf57",
+"issued": "2026-08-28",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "前橋市緑の基本計画改定支援業務委託に係る公募型プロポーザルを実施しました",
+"org": "群馬県前橋市",
+"pref": "群馬県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.maebashi.gunma.jp/sangyo_business/9/2/51028.html"
+},
 "4990b2c477a7": {
 "budget": null,
 "cats": [
@@ -3280,6 +4582,31 @@
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/sakae/2027sa_yorisoi.html"
 },
+"49c8b6342540": {
+"budget": 16000000,
+"cats": [
+"event"
+],
+"city": "青森市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "│ 青森市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 現在、緊急情報はありません ふりがな ふりがなをけす 音声読み上げ やさしい日本語 もとのページをみる 閲覧支援 Language 緊急情報 メニュー 検索 サイト内検索 ページ番号検索 便利ツール 手続ナビ いくつかの質問に回答するだけで ライフイベントごとに必要な手続と窓口をご案内します 申請・手続早わかり検索 分類や担当課等を選択し、 市ホームページ上から手続や申請のページを検索します バス時刻表 バスロケ&マイ時刻表 ごみ収",
+"first": "2026-12-18",
+"id": "49c8b6342540",
+"issued": "2026-09-24",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "雪に関する市民相談窓口コールセンター運営業務委託公募型プロポーザルの実施",
+"org": "青森県青森市",
+"pref": "青森県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.aomori.aomori.jp/sangyo_koyou/jigyosha/1004700/1009380.html"
+},
 "49e839f59bdd": {
 "budget": null,
 "cats": [
@@ -3304,6 +4631,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/seisakukikakushitsu/0000693705.html"
+},
+"49fd5b842165": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "目黒区",
+"dated": true,
+"due": "2027-02-03",
+"entry": "2027-01-14",
+"excerpt": "| 目黒区 本文へスキップします。 閲覧支援 Foreign Languages 緊急 情報 救急 知りたい情報が見つからないときは 検索 緊急情報 閲覧支援 文字サイズ・色合い変更 音声読み上げ ふりがな表示 Foreign Languages 外国人の方へ(For Foreign Residents) English 简体中文 繁體中文 한국어 すべての言語 検索メニュー キーワードから探す 検索方法 ページIDから探す ページID検索とは 分類から探す 開く 防災・安全 防災・安全 くらし・手続き くらし・手",
+"first": "2026-12-18",
+"id": "49fd5b842165",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "母子保健給付事業(妊婦のための支援給付事業及びファーストバースデーサポート事業)委託事業者を公募型プロポーザル方式により募集します",
+"org": "東京都目黒区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.meguro.tokyo.jp/chiikihoken/shigoto/nyuusatsu/boshihokenkyufu.html"
 },
 "4a212bf8150c": {
 "budget": 270000000,
@@ -3352,6 +4704,31 @@
 "seen": "2026-12-02",
 "track": false,
 "url": "https://www.pref.chiba.lg.jp/bunshin/nyuu-kei/buppin-itaku/nyuusatsukoukoku/r9kenminnohi.html"
+},
+"4b7c3a959e95": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "大田区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "大田区ホームページ: このページの先頭です このページの本文へ移動 ことば/Language 音声読み上げ・文字拡大 本文へ 大田区ホームページ 事業者の方へ 受託事業者・運営事業者の募集 本文ここから ページ番号:604207799 更新日:2026年11月19日 『大田区高齢者ほっとテレフォン業務』の委託事業者を以下のとおり募集します。 事業内容 区役所が閉庁している時間帯に、高齢者の介護や福祉に関する相談を、ケアマネジャーや看護師などの資格を持つ相談員が電話相談を受ける事業です。 区内在住のおおむね65歳以上",
+"first": "2026-12-18",
+"id": "4b7c3a959e95",
+"issued": "2026-11-19",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "大田区高齢者ほっとテレフォン業務委託事業者を募集します(公募型プロポーザル)",
+"org": "東京都大田区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.ota.tokyo.jp/jigyousha/boshuu_shitei/hot-telephone.html"
 },
 "4b90283c306d": {
 "budget": 24000000,
@@ -3446,6 +4823,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1051038.html"
+},
+"4d7ed27c5af5": {
+"budget": 124180000,
+"cats": [
+"system"
+],
+"city": "松本市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 松本市公式サイト ページの先頭です。 メニューを飛ばして本文へ 検索 メニュー 閲覧補助 文字サイズ 拡大 標準 背景色 白 黒 青 音声読み上げ 読み上げ開始 Language English 한국 中文(繁體) 中文(简体) Português Français Deutsch ไทย 検索 サイト内検索 検索対象 すべて ページ PDF 分類でさがす 組織でさがす カレンダーでさがす 地図でさがす 注目ワード ゴジラ 東アジア文化都市 ふるさとまつもと寄附金 職員採用 ごみ 移住 ゼロカーボン 新庁舎 ア",
+"first": "2026-12-18",
+"id": "4d7ed27c5af5",
+"issued": "2026-09-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「松本市書かない窓口支援システム構築業務委託」公募型プロポーザルを実施します",
+"org": "長野県松本市",
+"pref": "長野県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/213985.html"
 },
 "4d8a9abd7b1e": {
 "budget": 20000000,
@@ -3543,6 +4945,31 @@
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1050270.html"
 },
+"4ef500888a01": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "川越市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|川越市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Traditional) Cors",
+"first": "2026-12-18",
+"id": "4ef500888a01",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和元年度 プロポーザル案件",
+"org": "埼玉県川越市",
+"pref": "埼玉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kawagoe.saitama.jp/sangyo/nyusatsu/1011749/1011776/1011861/index.html"
+},
 "4f00dcb5de54": {
 "budget": 136428000,
 "cats": [
@@ -3568,6 +4995,31 @@
 "track": false,
 "url": "https://www.city.shizuoka.lg.jp/s5783/s013093.html"
 },
+"4f239d158630": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "いわき市",
+"dated": true,
+"due": "2026-12-25",
+"entry": "2026-11-30",
+"excerpt": "|いわき市教育委員会 コンテンツにジャンプ メニュ- さがす 閲覧補助 背景色 背景色を 白 に変更 背景色を 黄 に変更 背景色を 青 に変更 背景色を 黒 に変更 文字サイズ 文字サイズを 標準 に変更 文字サイズを 拡大 に変更 音声読み上げ Foreign language English 中文简体 中文繁体 한국어 Tiếng Việt नेपाली မြန်မာ Pilipino Indonesia キーワード検索 いわき市教育委員会 教育委員会について 教育ガイドブック 学校教育関係 事務局マップ 施",
+"first": "2026-12-18",
+"id": "4f239d158630",
+"issued": "2026-12-03",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「公益財団法人いわき市潮学生寮管理運営業務委託(令和9年度~13年度)」に係る公募型プロポーザルの実施について",
+"org": "福島県いわき市",
+"pref": "福島県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.iwaki.lg.jp/www/contents/1793772744415/index.html"
+},
 "5091d34cd9a5": {
 "budget": null,
 "cats": [
@@ -3590,6 +5042,31 @@
 "seen": "2026-12-10",
 "track": false,
 "url": "https://minamiokayama.hosp.go.jp/files/000265135.pdf"
+},
+"50c2515f8e19": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": "2026-12-23",
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "50c2515f8e19",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "大阪市中国残留邦人等に対する支援・相談事業業務委託にかかる公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000691684.html"
 },
 "50cc514a745c": {
 "budget": null,
@@ -3761,6 +5238,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/shimin/0000693533.html"
 },
+"53cc7b112bf3": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "青森市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "│ 青森市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 現在、緊急情報はありません ふりがな ふりがなをけす 音声読み上げ やさしい日本語 もとのページをみる 閲覧支援 Language 緊急情報 メニュー 検索 サイト内検索 ページ番号検索 便利ツール 手続ナビ いくつかの質問に回答するだけで ライフイベントごとに必要な手続と窓口をご案内します 申請・手続早わかり検索 分類や担当課等を選択し、 市ホームページ上から手続や申請のページを検索します バス時刻表 バスロケ&マイ時刻表 ごみ収",
+"first": "2026-12-18",
+"id": "53cc7b112bf3",
+"issued": "2026-09-08",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "青森市子育て情報誌発行業務公募型プロポーザルの実施",
+"org": "青森県青森市",
+"pref": "青森県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.aomori.aomori.jp/sangyo_koyou/jigyosha/1004700/1009383.html"
+},
 "54528c7fc4b3": {
 "budget": null,
 "cats": [
@@ -3853,6 +5355,31 @@
 "track": true,
 "url": "https://www.city.edogawa.tokyo.jp/documents/75567/jisshiyoryo.pdf"
 },
+"55bc4e02abb5": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "55bc4e02abb5",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "区障がい者基幹相談支援センター業務業務委託(長期継続)",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000692091.html"
+},
 "55c60ad89d1c": {
 "budget": null,
 "cats": [
@@ -3877,6 +5404,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kobe.lg.jp/a69673/807227526521.html"
+},
+"56106ccd805f": {
+"budget": 1120000,
+"cats": [
+"ai"
+],
+"city": "港区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "港区ホームページ/ 本文へスキップします。 港区 緊急情報 文字・音声支援 文字サイズ・色合い変更 音声読み上げ ふりがなON 閉じる やさしい日本語ON Language 日本語 すべての言語を見る 閉じる AI検索 キーワードから探す ページIDから探す 検索 暮らし・手続き 防災・安全 健康・福祉 子育て・教育 観光・スポーツ・文化 環境・まちづくり 産業・ビジネス 区政情報 トップ ページ Pick up Pick up 検索 検索 キーワードから探す 「単語」のみの検索ではなく「単語 単語」や『文』で質問",
+"first": "2026-12-18",
+"id": "56106ccd805f",
+"issued": "2026-11-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "東麻布二丁目公共施設における小規模多機能型居宅介護施設運営事業候補者をプロポーザル方式により募集します",
+"org": "東京都港区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.minato.tokyo.jp/fukushishisetsu/higashiazabu2syoutaki.html"
 },
 "56b7f54c288e": {
 "budget": null,
@@ -3971,6 +5523,31 @@
 "seen": "2026-11-12",
 "track": false,
 "url": "https://minamiwakayama.hosp.go.jp/pdf/tender/20261112.pdf"
+},
+"5801269261f8": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "5801269261f8",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「京都市産業構造分析調査業務」に係る公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000359858.html"
 },
 "588df50a5549": {
 "budget": null,
@@ -4208,6 +5785,31 @@
 "track": false,
 "url": "https://www.toyamah.johas.go.jp/wp-toyama/wp-content/uploads/2026/11/20261124.pdf"
 },
+"5c3625d4899c": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "富山市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|富山市公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 緊急情報があります サイトマップ Foreign language English 中文(简化字) 中文(繁體字) 한국어 Português Tiếng Việt Русский Return to Japanese 文字サイズ・配色の変更 緊急・防災 さがす くらし・手続き くらし・手続き トップ 閉じる 戸籍・住民票・マイナンバー 国民健康保険・国民年金 税金 ごみ・環境 住まい 公園・広場 道路・河川・交通 生",
+"first": "2026-12-18",
+"id": "5c3625d4899c",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "事業者の公募関係(プロポーザル)",
+"org": "富山県富山市",
+"pref": "富山県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.toyama.lg.jp/business/nyusatsu/1014598/index.html"
+},
 "5d18a7e62c8f": {
 "budget": 1500000,
 "cats": [
@@ -4304,6 +5906,31 @@
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/r9_ninchi_syoki.html"
 },
+"5e57c31bb3f3": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "一宮市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|一宮市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 サイトマップ 文字サイズ・配色の変更 Translation 暮らし・手続き 暮らし・手続き トップ 閉じる いざというときに 防災・救急・防犯 届け出・証明 税金 健康保険・年金 ごみ・環境 住まい・生活環境 ペット・生き物 水道・下水道 道路・交通 斎場・墓地 暮らしの相談 がいこくじんのかたへ やさしい にほんごで おしらせをします 市民協働・市民活動 いちのみや応援寄附金(ふるさと納税) 子育て・教育 子育て・教育 トップ 閉",
+"first": "2026-12-18",
+"id": "5e57c31bb3f3",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "企画提案",
+"org": "愛知県一宮市",
+"pref": "愛知県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.ichinomiya.aichi.jp/kodomokatei/seishounen/1061176/index.html"
+},
 "5ea5e5f6af14": {
 "budget": 600000,
 "cats": [
@@ -4399,6 +6026,32 @@
 "seen": "2026-11-13",
 "track": true,
 "url": "https://www.pref.fukui.lg.jp/doc/jinji/proposal/r9jichikenlearning_d/fil/R8jichikenkoukoku.pdf"
+},
+"5f98a8e06a0f": {
+"budget": 3315400,
+"cats": [
+"video",
+"pr"
+],
+"city": "郡山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 郡山市公式ウェブサイト ページの先頭です。 メニューを飛ばして本文へ さがす メニュー 閉じる 閲覧補助 閉じる 閲覧補助 このウェブサイトの使い方 サイトマップ 音声読み上げ <外部リンク> 文字サイズ 標準 拡大 背景色変更 白 黒 青 さがす 閉じる さがす サイト内検索 Googleカスタム検索 検索対象 すべて ページ PDF ページID検索 ページIDとは 分類でさがす 組織でさがす カレンダーでさがす よくある質問でさがす 注目ワード ユニバーサルデザイン ベビーファースト ワクチン 職員募集 市",
+"first": "2026-12-18",
+"id": "5f98a8e06a0f",
+"issued": "2026-11-20",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "郡山市SNS動画制作業務委託に係る公募型企画コンペ(企画提案競争)の実施について",
+"org": "福島県郡山市",
+"pref": "福島県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.koriyama.lg.jp/site/keiyakuportal/125437.html"
 },
 "5fd7d4193181": {
 "budget": null,
@@ -4521,6 +6174,56 @@
 "track": false,
 "url": "https://www.city.kitakyushu.lg.jp/business/menu003_00006.html"
 },
+"628d8de1f96e": {
+"budget": null,
+"cats": [
+"training"
+],
+"city": "西宮市",
+"dated": true,
+"due": "2027-01-15",
+"entry": null,
+"excerpt": "|西宮市ホームページ このページの先頭です メニューを飛ばして本文へ 音声読み上げ・文字拡大 Multilingual やさしいにほんご よくあるご質問 西宮市総合コールセンター 0798-36-5000 くらし・手続き 子育て・教育 交通・環境・まちづくり 健康・福祉 文化・スポーツ・観光 市政情報 事業者向け情報 FAQ コールセンター 検索 メニュー 検索 現在のページ トップページ 事業者向け情報 入札・契約 入札・プロポーザル等情報 プロポーザル等 プロポーザル等公募情報 本文ここから 更新日:2026年",
+"first": "2026-12-18",
+"id": "628d8de1f96e",
+"issued": "2026-12-14",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "【募集中】介護保険「総合事業 要支援者に対する家事援助サービスの担い手養成研修業務(介護予防・生活支援員養成研修)」に係る企画提案競技について",
+"org": "兵庫県西宮市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/jinzaiyosei-kikaku.html"
+},
+"629b4b24f558": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "倉敷市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|倉敷市公式ホームページ(商工労働部 くらしき地域資源推進室) エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language 文字サイズ・配色の変更 倉敷防災ポータル 探す 情報を探す サイト内検索 ページ番号検索 くらしのできごと 妊娠・出産 入園・入学 就職・退職 結婚・離婚 新居・引越し 高齢・介護 おくやみ くらしき手続きナビ くらしき 手続きナビ 対応窓口や必要なものを事前に確認 いざというときに 休日・夜間当番医 防災・災害 消防・救急 事業者向け情報 入札・",
+"first": "2026-12-18",
+"id": "629b4b24f558",
+"issued": "2026-11-27",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "倉敷市アンテナショップ「クラシキ」店舗運営業務にかかるプロポーザルを実施します。",
+"org": "岡山県倉敷市",
+"pref": "岡山県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kurashiki.okayama.jp/business/contract/1013065/1014314/1027756.html"
+},
 "6350454cd8be": {
 "budget": null,
 "cats": [
@@ -4591,6 +6294,31 @@
 "seen": "2026-12-04",
 "track": true,
 "url": "https://www.u-fukui.ac.jp/wp/wp-content/uploads/20261201_koukoku.pdf"
+},
+"638cf63a648a": {
+"budget": null,
+"cats": [
+"ai"
+],
+"city": "葛飾区",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|葛飾区公式サイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 いざというときに Foreigners Guide サイト内検索 ページ番号検索 AIチャットボット プライバシーポリシーへの同意について 本チャットボットは、区ホームページ等の公開情報を案内するためのサービスです。個人情報や機密情報は入力しないでください。 同意する プライバシーポリシー 閉じる ふりがな ふりがなをけす やさしい日本語 文字サイズ・配色の変更 音声読み上げ くらし・手続き くらし・手続き トップ 閉じる ",
+"first": "2026-12-18",
+"id": "638cf63a648a",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "プロポーザル方式による契約締結について(葛飾区学習支援事業実施委託)",
+"org": "東京都葛飾区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.katsushika.lg.jp/business/1000011/1000067/1005056/1025376/index.html"
 },
 "642768c6f717": {
 "budget": null,
@@ -4686,6 +6414,32 @@
 "track": true,
 "url": "https://betsukai.jp/resources/output/contents/file/release/7283/81464/boshu.pdf"
 },
+"655d454bb8ed": {
+"budget": 3548000,
+"cats": [
+"design",
+"research"
+],
+"city": "いわき市",
+"dated": true,
+"due": "2026-12-23",
+"entry": "2026-12-02",
+"excerpt": "|いわき市役所 コンテンツにジャンプ メニュ- さがす 閲覧補助 背景色 背景色を 白 に変更 背景色を 黄 に変更 背景色を 青 に変更 背景色を 黒 に変更 文字サイズ 文字サイズを 標準 に変更 文字サイズを 拡大 に変更 音声読み上げ Foreign language English 中文简体 中文繁体 한국어 Tiếng Việt नेपाली မြန်မာ Pilipino Indonesia キーワード検索 目的からさがす ライフシーンからさがす 妊娠・出産 子育て 入園・入学 結婚・離婚 引越し・住",
+"first": "2026-12-18",
+"id": "655d454bb8ed",
+"issued": "2026-11-30",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "いわき市未来ビジョンブック作成印刷業務委託に係る公募型プロポーザルの実施について",
+"org": "福島県いわき市",
+"pref": "福島県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.iwaki.lg.jp/www/contents/1794180792430/index.html"
+},
 "6593fd2769ee": {
 "budget": 4400000,
 "cats": [
@@ -4731,6 +6485,31 @@
 "seen": "2026-12-07",
 "track": false,
 "url": "https://company.jra.jp/1004/etc/etc02/chotatsu_g/ippan/08/0812/ippan-kokura-1207-03.pdf"
+},
+"6732940cb78f": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "吹田市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|吹田市公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 さがす サイト内検索 ページ番号検索 情報をさがす よくある質問 サイトマップ 市民のかた 手続きを探す くらしの場面から探す 施設案内・施設予約 ごみ出し・リサイクル 市の組織から探す イベントを探す 支援・助成を探す オンラインサービス 乗り物・すいすいバス 相談窓口・よくある質問 事業者のかた 事業者向けトップページ 入札・事業者募集 事業者向け支援・相談 事業所ごみ・環境 福祉・保健・医療 産業・商工・労働 建",
+"first": "2026-12-18",
+"id": "6732940cb78f",
+"issued": "2026-10-10",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "吹田市生活困窮世帯の子どもの学習支援教室運営業務公募型プロポーザルの実施について",
+"org": "大阪府吹田市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.suita.osaka.jp/sangyo/1017983/1018018/1042087/1045413.html"
 },
 "67a505143166": {
 "budget": null,
@@ -4879,6 +6658,56 @@
 "track": true,
 "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/73/hakkennki_propo_zissiyouryou.pdf"
 },
+"6a91c9eba6d6": {
+"budget": 4361500,
+"cats": [
+"other"
+],
+"city": "鹿児島市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|鹿児島市 本文へスキップします。 鹿児島市 マグマシティ鹿児島市 Foreign language やさしいにほんご 音声読み上げ・文字サイズ 音声読み上げ 文字サイズ 拡大 標準 縮小 色合い 標準 青 黄 黒 閉じる 緊急情報 音声・文字 Language メニュー 緊急情報 現在、情報はありません。 緊急情報一覧 緊急情報RSS 閉じる 閉じる 暮らし 健康・福祉 子育て・教育 文化・スポーツ 環境・まちづくり 産業・しごと 市政情報 サイト内検索 キーワードで探す 検索の仕方 閉じる ホーム > 市政情報",
+"first": "2026-12-18",
+"id": "6a91c9eba6d6",
+"issued": "2026-12-18",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "水辺景観エリア夜間景観基本計画素案作成業務委託契約に係る企画提案競技(告示)",
+"org": "鹿児島県鹿児島市",
+"pref": "鹿児島県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/toshikeikan/yakan/mizubekeikan.html"
+},
+"6aaf275791e7": {
+"budget": null,
+"cats": [
+"design"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "6aaf275791e7",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "生活ガイドブック「大阪市くらしの便利帳」(令和9年度発行分)協働発行業務にかかる公募型プロポーザルを実施します",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/seisakukikakushitsu/0000689965.html"
+},
 "6abc1009d54d": {
 "budget": 1000000,
 "cats": [
@@ -4901,6 +6730,56 @@
 "seen": "2026-12-01",
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/documents/37065/00_koukoku.pdf"
+},
+"6afcf7d68ef3": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "高知市",
+"dated": true,
+"due": "2027-02-01",
+"entry": "2026-12-22",
+"excerpt": "- 高知市ホームページ(税務管理課) ページの先頭です。 メニューを飛ばして本文へ 防災・災害 緊急医療 Language 閲覧補助 高知市のおすすめ 検索 メニュー 本文へ Foreign Language 閲覧補助 文字サイズ 標準 拡大 背景色 白 黒 青 とじる 検索 とじる 情報をさがす キーワード検索 よくある質問 注目ワード ごみの分け方検索 中央窓口センターの混雑状況 高知市LINE公式アカウント コンビニ納付 よく使われるメニュー 市役所の施設 家庭ごみ 妊娠・出産 子育て支援 保育園・幼稚園 戸",
+"first": "2026-12-18",
+"id": "6afcf7d68ef3",
+"issued": "2026-11-24",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "高知市債権回収業務委託に係る公募型プロポーザルの実施について",
+"org": "高知県高知市",
+"pref": "高知県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kochi.kochi.jp/soshiki/15/proposal.html"
+},
+"6c7fa3585b87": {
+"budget": 49000000,
+"cats": [
+"web"
+],
+"city": "水戸市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "(公園緑地課) - 水戸市ホームページ ページの先頭です。 メニューを飛ばして本文へ 閲覧補助 おすすめ 検索 メニュー このページの先頭へ 本文へ Foreign Language 文字サイズ 標準 拡大 背景色 白 黒 青 読み上げる <外部リンク> キーワード検索 Googleカスタム検索 詳細検索 ページID検索 ページID 検索とは? カテゴリ選択 すべて 暮らし・手続き 健康と福祉 文化・教育・スポーツ 観光・交流 産業・しごと・開発 市政 ファイル選択 すべて ページ PDF 検索オプション すべて ",
+"first": "2026-12-18",
+"id": "6c7fa3585b87",
+"issued": "2026-12-04",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "国補東部公園スポレクゾーン事務棟新築工事に係る公募型プロポーザルを実施しました",
+"org": "茨城県水戸市",
+"pref": "茨城県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.mito.lg.jp/page/135091.html"
 },
 "6d09627f8190": {
 "budget": null,
@@ -4926,6 +6805,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kyoiku/0000667861.html"
+},
+"6d11581964ea": {
+"budget": null,
+"cats": [
+"training"
+],
+"city": "大阪市",
+"dated": false,
+"due": "2026-12-23",
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "6d11581964ea",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "生活保護担当職員スキルアップ(研修)事業業務委託にかかる公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000691620.html"
 },
 "6d998a09e381": {
 "budget": null,
@@ -5020,6 +6924,31 @@
 "track": true,
 "url": "https://www.city.edogawa.tokyo.jp/documents/75029/01boshuyoryo.pdf"
 },
+"6f2366561380": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "品川区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|品川区公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 閲覧支援 文字サイズ・配色の変更 音声読み上げ ふりがな ふりがなをけす やさしい日本語 もとのページをみる 閉じる Language English 简体中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย हिन्दी Tiếng Việt Melayu Русский Filipino عرب",
+"first": "2026-12-18",
+"id": "6f2366561380",
+"issued": "2026-12-16",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "簡易型プロポーザル方式(公募型13)の公表( はじめてのスマホ体験教室・スマホよろず相談運営業務委託 )",
+"org": "東京都品川区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012714.html"
+},
 "6f7dc0ca1aa5": {
 "budget": null,
 "cats": [
@@ -5088,6 +7017,31 @@
 "seen": "2026-11-10",
 "track": true,
 "url": "https://www.city.kumamoto.jp/kiji00373769/3_73769_up_y4r2aoqj.pdf"
+},
+"6fd42c324dc3": {
+"budget": 8413440,
+"cats": [
+"web"
+],
+"city": "船橋市",
+"dated": false,
+"due": "2027-01-22",
+"entry": null,
+"excerpt": "|船橋市公式ホームページ 文字・色 音声読み上げ 文字サイズ 拡大 標準 配色 白黒 通常 よみがな つける はずす Language English 中文 한국어 Español Tiếng Việt नेपाली Filipino 検索 検索 メニューを開く 暮らし・手続き 子ども・教育 健康・福祉・ 衛生 生涯学習・文化・ スポーツ まちづくり・ 環境保全 産業・ 事業者向け 市政・市の紹介 現在の場所 : トップ > 産業・事業者向け > 入札情報・業者登録 > 各課のプロポーザル情報 > 更新日:令和8(",
+"first": "2026-12-18",
+"id": "6fd42c324dc3",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【公募期間再延長】船橋市在宅介護支援センター(高根台)受託法人選定に係る公募型プロポーザルを実施します",
+"org": "千葉県船橋市",
+"pref": "千葉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/p149605.html"
 },
 "6fe71dde3589": {
 "budget": null,
@@ -5159,6 +7113,31 @@
 "seen": "2026-12-08",
 "track": true,
 "url": "https://omachi-cms-media.s3.isk01.sakurastorage.jp/uploads/_4bbee56dbc.pdf"
+},
+"715b9018ecfc": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "西宮市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|西宮市ホームページ このページの先頭です メニューを飛ばして本文へ 音声読み上げ・文字拡大 Multilingual やさしいにほんご よくあるご質問 西宮市総合コールセンター 0798-36-5000 くらし・手続き 子育て・教育 交通・環境・まちづくり 健康・福祉 文化・スポーツ・観光 市政情報 事業者向け情報 FAQ コールセンター 検索 メニュー 検索 現在のページ トップページ 事業者向け情報 入札・契約 入札・プロポーザル等情報 プロポーザル等 プロポーザル等公募情報 本文ここから 更新日:2026年",
+"first": "2026-12-18",
+"id": "715b9018ecfc",
+"issued": "2026-10-05",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "西宮市就学事務システムの標準準拠システム移行業務に係る企画提案競技(プロポーザル)の募集について",
+"org": "兵庫県西宮市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/20260807.html"
 },
 "7166e0fa74b1": {
 "budget": null,
@@ -5351,6 +7330,31 @@
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/seisaku/r9citypromo.html"
 },
+"763bb2ae19d2": {
+"budget": null,
+"cats": [
+"design"
+],
+"city": "姫路市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "| 姫路市 共通メニューなどをスキップして本文へ ホーム スマート 窓口 緊急情報 ハザードマップ 災害避難カード「命のパスポート」 避難所 防災 閉じる Multilingual 閉じる English 简体中文 繁體中文 한국어 Français Español Português Deutsch Việt Nam український 閉じる ふりがな はずす やさしい日本語 もとにもどす メニュー 閉じる サイトマップ Multilingual 閉じる English 简体中文 繁體中文 한국어 Fran",
+"first": "2026-12-18",
+"id": "763bb2ae19d2",
+"issued": "2026-12-04",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "姫路市子育てガイドブック協働発行事業者選定プロポーザル",
+"org": "兵庫県姫路市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.himeji.lg.jp/sangyo/0000033164.html"
+},
 "78cd29c4fb04": {
 "budget": 2000000,
 "cats": [
@@ -5401,6 +7405,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000693936.html"
 },
+"79224e73a25c": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "杉並区",
+"dated": true,
+"due": "2027-01-14",
+"entry": null,
+"excerpt": "|杉並区公式ホームページ 本文へスキップします。 杉並区 Language 外国語通訳サービス (Multilingual Interpreter Call Service) 外国人の方へ (For Foreign residents) 現在、情報はありません。 すべての言語を見る 閉じる 閲覧サポート 文字サイズ・色合い変更 ふりがな 音声読み上げ やさしい日本語ON 閉じる 検索・メニュー 検索・メニュー キーワード検索 検索方法 ページID検索 ぺージIDは半角数字で入力してください。 分類から探す 防災・安",
+"first": "2026-12-18",
+"id": "79224e73a25c",
+"issued": "2026-12-14",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "杉並版MaaS「ちかくも」再構築・運用保守等業務事業者選定公募型プロポーザル",
+"org": "東京都杉並区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.suginami.tokyo.jp/s092/30661.html"
+},
 "79345795b039": {
 "budget": 6699000,
 "cats": [
@@ -5449,6 +7478,31 @@
 "track": false,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1054685.html"
 },
+"7a215a1bc99f": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "岐阜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-18",
+"id": "7a215a1bc99f",
+"issued": "2026-10-20",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "岐阜市地域包括支援センター運営業務委託(南部)事業者選定に係る公募型プロポーザルについて",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1039150/1022408.html"
+},
 "7aa708c795ed": {
 "budget": null,
 "cats": [
@@ -5471,6 +7525,31 @@
 "seen": "2026-11-24",
 "track": false,
 "url": "https://nishibeppu.hosp.go.jp/files/000264451.pdf"
+},
+"7b5170cdd58c": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "練馬区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": ":練馬区公式ホームページ このページの本文へ移動 音声読み上げ・文字拡大 Multilingual サイトマップ 現在のページ トップページ 事業者向け 事業者向け情報 お知らせ一覧(事業者向け) ページ番号:585-681-890 更新日:2026年12月17日 申込受付は終了しました。 練馬区国民健康保険特定健康診査受診勧奨事業業務を委託する事業者を、プロポーザル方式により募集します。 プロポーザルへの参加を希望する事業者は、以下の募集要領等を確認のうえ、期日までに必要書類を提出してください。 委託業務の概要 ",
+"first": "2026-12-18",
+"id": "7b5170cdd58c",
+"issued": "2026-12-17",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "練馬区国民健康保険特定健康診査受診勧奨事業業務委託の事業者をプロポーザル方式で募集します",
+"org": "東京都練馬区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/20261029153355138.html"
 },
 "7cd34028a021": {
 "budget": null,
@@ -5541,6 +7620,31 @@
 "track": true,
 "url": "https://www.city.takashima.lg.jp/material/files/group/86/01_youryou_R8ALT.pdf"
 },
+"7dad024656ff": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "練馬区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": ":練馬区公式ホームページ このページの本文へ移動 音声読み上げ・文字拡大 Multilingual サイトマップ 現在のページ トップページ 事業者向け 事業者向け情報 お知らせ一覧(事業者向け) ページ番号:138-804-116 更新日:2026年12月14日 令和9年度のまちづくり推進業務を委託する事業者をプロポーザル方式にて、地区別に募集する予定です。プロポーザルに係る実施要領及び提出書類等は、各地区まちづくりのページにて公開し、お知らせ一覧(事業者向け)でご案内する予定です。 詳しくは以下の各地区まちづく",
+"first": "2026-12-18",
+"id": "7dad024656ff",
+"issued": "2026-12-14",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "まちづくり推進業務委託の事業者をプロポーザル方式で募集します",
+"org": "東京都練馬区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/madukuribosyu.html"
+},
 "7e2ff152eebf": {
 "budget": null,
 "cats": [
@@ -5566,6 +7670,31 @@
 "track": false,
 "url": "https://www.city.okayama.jp/jigyosha/0000081822.html"
 },
+"7e54459170b5": {
+"budget": 6903000,
+"cats": [
+"web"
+],
+"city": "尼崎市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|尼崎市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 文字サイズ・配色の変更 Select Language English 中文(简化字) 中文(繁體字) 한국어 Tiếng Việt नेपाली Return to Japanese やさしいにほんご もとのページをみる 防災・消防・緊急 防災 避難場所一覧 ハザードマップ 防災行政無線の放送内容 災害発生状況 災害情報の入手 消防・救急 緊急時の医療機関 救急受診ガイド AED設置施設 尼崎市LINEアカウント 尼",
+"first": "2026-12-18",
+"id": "7e54459170b5",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "尼崎市立園田東会館等を拠点とする地域住民交流促進業務委託に係る公募型プロポーザルの実施について",
+"org": "兵庫県尼崎市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.amagasaki.hyogo.jp/sangyo/zigyousya/co_bosyu/1035189.html"
+},
 "7ebd05e78293": {
 "budget": null,
 "cats": [
@@ -5590,6 +7719,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kitakyushu.lg.jp/business/menu003_00005.html"
+},
+"7f4a23cdc832": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "高知市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 高知市ホームページ(産業政策課) ページの先頭です。 メニューを飛ばして本文へ 防災・災害 緊急医療 Language 閲覧補助 高知市のおすすめ 検索 メニュー 本文へ Foreign Language 閲覧補助 文字サイズ 標準 拡大 背景色 白 黒 青 とじる 検索 とじる 情報をさがす キーワード検索 よくある質問 注目ワード ごみの分け方検索 中央窓口センターの混雑状況 高知市LINE公式アカウント コンビニ納付 よく使われるメニュー 市役所の施設 家庭ごみ 妊娠・出産 子育て支援 保育園・幼稚園 戸",
+"first": "2026-12-18",
+"id": "7f4a23cdc832",
+"issued": "2026-09-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "高知市産業連関表(令和2年版)作成に向けた移出入データ整備委託業務公募型プロポーザルに係る契約の締結について",
+"org": "高知県高知市",
+"pref": "高知県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kochi.kochi.jp/soshiki/40/sanrenitakukeiyaku.html"
 },
 "7fab64bd7688": {
 "budget": null,
@@ -5640,6 +7794,56 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/seisakukikakushitsu/0000691451.html"
 },
+"8079fbb40578": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "船橋市",
+"dated": false,
+"due": "2027-01-25",
+"entry": "2027-01-12",
+"excerpt": "|船橋市公式ホームページ 文字・色 音声読み上げ 文字サイズ 拡大 標準 配色 白黒 通常 よみがな つける はずす Language English 中文 한국어 Español Tiếng Việt नेपाली Filipino 検索 検索 メニューを開く 暮らし・手続き 子ども・教育 健康・福祉・ 衛生 生涯学習・文化・ スポーツ まちづくり・ 環境保全 産業・ 事業者向け 市政・市の紹介 現在の場所 : トップ > 産業・事業者向け > 入札情報・業者登録 > 各課のプロポーザル情報 > 更新日:令和8(",
+"first": "2026-12-18",
+"id": "8079fbb40578",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「ふなばし市民便利帳2027年版」官民協働発行事業に関するプロポーザルの実施について",
+"org": "千葉県船橋市",
+"pref": "千葉県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/p152894.html"
+},
+"80c302b7f140": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "川越市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|川越市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Traditional) Cors",
+"first": "2026-12-18",
+"id": "80c302b7f140",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和8年度 プロポーザル案件",
+"org": "埼玉県川越市",
+"pref": "埼玉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kawagoe.saitama.jp/sangyo/nyusatsu/1011749/1011776/1020963/index.html"
+},
 "80daed279f31": {
 "budget": null,
 "cats": [
@@ -5662,6 +7866,81 @@
 "seen": "2026-12-07",
 "track": false,
 "url": "https://company.jra.jp/1004/etc/etc02/chotatsu_g/ippan/08/0812/ippan-kokura-1207-04.pdf"
+},
+"81206ddfb5a8": {
+"budget": 24000000,
+"cats": [
+"web"
+],
+"city": "宮崎市",
+"dated": false,
+"due": "2027-01-21",
+"entry": "2026-12-28",
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月4日 概要 「宮崎市ひとり親家庭等学習支援事業業務委託」の実施",
+"first": "2026-12-18",
+"id": "81206ddfb5a8",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "宮崎市ひとり親家庭等学習支援事業の企画提案を募集します(プロポーザル)",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420070.html"
+},
+"81b23deed737": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "練馬区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": ":練馬区公式ホームページ このページの本文へ移動 音声読み上げ・文字拡大 Multilingual サイトマップ 現在のページ トップページ 事業者向け 事業者向け情報 お知らせ一覧(事業者向け) ページ番号:514-280-507 更新日:2026年9月18日 練馬区では、令和8年4月に6年ぶりに保育所待機児童が生じました。 待機児童の解消を図るため、東京都による設置認可に向け認可保育所の整備および運営を行う事業者からの提案を募集します。 募集の概要 1 実施事業 児童福祉法(昭和22年法律第164号)第35条第",
+"first": "2026-12-18",
+"id": "81b23deed737",
+"issued": "2026-09-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "認可保育所の整備および運営を行う事業者からの提案募集について",
+"org": "東京都練馬区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/teianbosyu_202804.html"
+},
+"82d80743bebd": {
+"budget": 1393587000,
+"cats": [
+"web"
+],
+"city": "吹田市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|吹田市公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 さがす サイト内検索 ページ番号検索 情報をさがす よくある質問 サイトマップ 市民のかた 手続きを探す くらしの場面から探す 施設案内・施設予約 ごみ出し・リサイクル 市の組織から探す イベントを探す 支援・助成を探す オンラインサービス 乗り物・すいすいバス 相談窓口・よくある質問 事業者のかた 事業者向けトップページ 入札・事業者募集 事業者向け支援・相談 事業所ごみ・環境 福祉・保健・医療 産業・商工・労働 建",
+"first": "2026-12-18",
+"id": "82d80743bebd",
+"issued": "2026-10-27",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "吹田市介護保険事務業務公募型プロポーザルの実施",
+"org": "大阪府吹田市",
+"pref": "大阪府",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.suita.osaka.jp/sangyo/1017983/1018018/1042087/1045818.html"
 },
 "831e328e503d": {
 "budget": null,
@@ -5756,6 +8035,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/index.html"
+},
+"859d4be06007": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "杉並区",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "PK\u0003\u0004\u0014\u0000\u0006\u0000\b\u0000\u0000\u0000!\u0000��d��\u0001\u0000\u0000�\u0007\u0000\u0000\u0013\u0000\b\u0002[Content_Types].xml �\u0004\u0002(�\u0000\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+"first": "2026-12-18",
+"id": "859d4be06007",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "様式2-2_提出書類確認表(企画提案用)(ワード:21KB)",
+"org": "東京都杉並区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.suginami.tokyo.jp/documents/30422/yoshiki2-2_kakuninhyo2.docx"
 },
 "85a3713d352e": {
 "budget": 212850000,
@@ -5998,6 +8302,56 @@
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/documents/36403/koukoku.pdf"
 },
+"899323f4a3fb": {
+"budget": 198000000,
+"cats": [
+"web"
+],
+"city": "越谷市",
+"dated": true,
+"due": null,
+"entry": "2026-12-18",
+"excerpt": "越谷市公式ホームページ このページの本文へ移動 キーワード検索 ページ番号検索 検索の使い方 閉じる 検索の使い方 閲覧補助機能 Language いざという時 いざという時トップ 防災 防犯 消防・救急 災害緊急情報 休日診療・救急医療 くらし・手続き くらし・手続きトップ 結婚・離婚 住まい・引越し 就職・退職 おくやみ 戸籍・住民票・印鑑登録など 税 水道・下水道 交通 道路 都市計画 河川 ごみ・環境保全 ペット 消費生活・くらしの相談 人権・男女共同参画 市民活動・コミュニティ・国際化 子育て・学び 子育",
+"first": "2026-12-18",
+"id": "899323f4a3fb",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度越谷市立小中学校外国語指導事業に係る公募型プロポーザル参加事業者を募集します",
+"org": "埼玉県越谷市",
+"pref": "埼玉県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/koukokubosyuu/oshirase/sido-proposal2027.html"
+},
+"89fc8ced39a2": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "前橋市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "/前橋市 スマートフォン版を表示 本文へ 文字サイズ 背景色 組織から探す Select Language bahasa Indonesia සිංහල தமிழ் Español Tagalog नेपाली Tiếng Việt Português English 한국 中文(简体字) 中文(繁体字) Français українська 日本語 キーワード検索 暮らし・手続き 健康・福祉 子育て・教育 文化・スポーツ・観光 産業・ビジネス 行政情報 Select Language bahasa Indone",
+"first": "2026-12-18",
+"id": "89fc8ced39a2",
+"issued": "2026-10-26",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "前橋市脱炭素化事業におけるJ-クレジット創出連携事業に係る公募型プロポーザルを実施します",
+"org": "群馬県前橋市",
+"pref": "群馬県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.maebashi.gunma.jp/sangyo_business/9/2/51632.html"
+},
 "8a31e9c4c085": {
 "budget": 24000000,
 "cats": [
@@ -6141,6 +8495,31 @@
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/documents/36868/01.pdf"
 },
+"8c74edc2a29a": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "杉並区",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|杉並区公式ホームページ 本文へスキップします。 杉並区 Language 外国語通訳サービス (Multilingual Interpreter Call Service) 外国人の方へ (For Foreign residents) 現在、情報はありません。 すべての言語を見る 閉じる 閲覧サポート 文字サイズ・色合い変更 ふりがな 音声読み上げ やさしい日本語ON 閉じる 検索・メニュー 検索・メニュー キーワード検索 検索方法 ページID検索 ぺージIDは半角数字で入力してください。 分類から探す 防災・安",
+"first": "2026-12-18",
+"id": "8c74edc2a29a",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和8年度 プロポーザル案件のご案内",
+"org": "東京都杉並区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.suginami.tokyo.jp/nyuusatsuoshirase/proposal/r08annai/index.html"
+},
 "8d7dc663ef5c": {
 "budget": null,
 "cats": [
@@ -6165,6 +8544,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055074.html"
+},
+"8dc8c801dfdc": {
+"budget": 11286000,
+"cats": [
+"web"
+],
+"city": "世田谷区",
+"dated": true,
+"due": "2027-02-08",
+"entry": "2027-01-07",
+"excerpt": "| 世田谷区公式ホームページ 本文へスキップします。 世田谷区 閲覧支援 閲覧支援 文字サイズ・色合い変更 音声読み上げ ふりがな表示 閉じる Foreign Language Foreign Language 外国人住民の方へ For foreign residents 閉じる アクセス・施設案内 窓口混雑状況 このページに知りたい情報がない場合は 緊急情報 緊急情報 災害に関する情報については、 世田谷区防災ポータル をご覧ください。 閉じる Emergency ShiftJIS 検索 メニュー 検索メニュー ",
+"first": "2026-12-18",
+"id": "8dc8c801dfdc",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「庁有車(特別職)運行管理業務委託」プロポーザルの実施について",
+"org": "東京都世田谷区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.setagaya.lg.jp/02027/37646.html"
 },
 "8fb5db90498b": {
 "budget": 17700000,
@@ -6241,6 +8645,31 @@
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a95295/gyakutaikoubo.html"
 },
+"916f18a35e84": {
+"budget": 100195780,
+"cats": [
+"web"
+],
+"city": "那覇市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|那覇市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Multilingual English 中文(简化字) 中文(繁體字) 한국어 Español Português नेपाली 文字サイズ・配色の変更 ここに音声読み上げが表示される いざという時に いざという時に 那覇市消防局 防災・安全 防災X 救急夜間診療情報 那覇市保健所 緊急情報配信一覧 防災マップ 閉じる オンライン サービス オンラインサービス オンライン申請 公共施設予約システム そ大ごみWEB受付",
+"first": "2026-12-18",
+"id": "916f18a35e84",
+"issued": "2026-11-17",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "那覇市立繁多川図書館の業務委託に係る公募型プロポーザルの実施",
+"org": "沖縄県那覇市",
+"pref": "沖縄県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/1008765.html"
+},
 "9217f99a82ad": {
 "budget": 36200000,
 "cats": [
@@ -6312,6 +8741,56 @@
 "track": true,
 "url": "https://www.city.koto.lg.jp/012201/documents/jisshiyouryou-tuuykau.pdf"
 },
+"92b8addf8ef5": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "佐世保市",
+"dated": true,
+"due": "2027-01-13",
+"entry": null,
+"excerpt": "|佐世保市 本文へスキップします。 佐世保市 緊急情報 救急・防災 救急・防災 防災情報 防災行政無線 佐世保市防災ポータル 休日・夜間の救急 急病診療所の診療案内 医療介護機関検索 閉じる 閲覧支援 閲覧支援 文字サイズ・色合い変更 ふりがな表示 音声読み上げ Foreign Language 閉じる 検索・くらしナビ 検索・便利メニュー 検索対象を選択 キーワードで探す 質問で探す キーワード検索 質問で探す 組織から探す 検索方法 くらしナビ 閉じる 安全・安心 くらし・手続き 健康・医療・福祉 子育て・教育",
+"first": "2026-12-18",
+"id": "92b8addf8ef5",
+"issued": "2026-12-10",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【R8資経契第20号】佐世保市公用車台数最適化及び管理業務効率化事業の公募型プロポーザルの実施について",
+"org": "長崎県佐世保市",
+"pref": "長崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.sasebo.lg.jp/zaimu/shikei/r8_lease_back_etc.html"
+},
+"938049fc933a": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "岐阜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-18",
+"id": "938049fc933a",
+"issued": "2026-12-14",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "岐阜市民公園官民連携にぎわい創出事業(Park-PFI)設置等予定者選定に係るプロポーザルの手続き開始について",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1032726/1042404.html"
+},
 "93ce694a9dfa": {
 "budget": 3729000,
 "cats": [
@@ -6358,6 +8837,31 @@
 "track": false,
 "url": "https://www.qst.go.jp/uploaded/attachment/54296.pdf"
 },
+"94cd5e8572e4": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "奈良市",
+"dated": true,
+"due": "2027-01-29",
+"entry": "2027-01-05",
+"excerpt": "- 奈良市ホームページ(総合政策課) ページの先頭です。 メニューを飛ばして本文へ よくある質問 <外部リンク> 緊急・災害 メニュー 検索 閲覧機能 本文へ Foreign language Myページ 閲覧補助 文字サイズ 標準 拡大 背景色 白 黒 青 閉じる サイト内検索 検索対象 すべて ページ PDF ページID検索 ページID検索とは? よく検索されるキーワード 子育て 企業立地 にじいろ 大型ごみ 持込ごみ 古都奈良の文化財 緊急・災害 よくある質問 <外部リンク> くらし・手続き 届出・証明 マイ",
+"first": "2026-12-18",
+"id": "94cd5e8572e4",
+"issued": "2026-11-18",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "(R8.10公告分)「大和西大寺駅北側市有地活用事業」について、公募型プロポーザルを実施します",
+"org": "奈良県奈良市",
+"pref": "奈良県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.nara.lg.jp/soshiki/4/276410.html"
+},
 "951ab217f2e5": {
 "budget": null,
 "cats": [
@@ -6380,6 +8884,31 @@
 "seen": "2026-12-11",
 "track": false,
 "url": "https://www.city.chikugo.lg.jp/var/rev0/0059/9046/12691615928.pdf"
+},
+"95d10b91f004": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "95d10b91f004",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「令和9年度 鑑賞教育事業」業務委託に係る公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/higashiyodogawa/0000665986.html"
 },
 "95f68eb42455": {
 "budget": null,
@@ -6429,6 +8958,81 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/higashinari/0000693712.html"
+},
+"967c214aecc8": {
+"budget": 41114700,
+"cats": [
+"web"
+],
+"city": "宮崎市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月3日 本市では宮崎市ひきこもり支援事業業務委託の委託業者選定の",
+"first": "2026-12-18",
+"id": "967c214aecc8",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「宮崎市ひきこもり支援事業業務委託」公募型プロポーザルを実施します(令和9年度~令和11年度分)",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420026.html"
+},
+"969ee66280c2": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "奈良市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 審議会等 - 奈良市ホームページ(契約課) ページの先頭です。 メニューを飛ばして本文へ よくある質問 <外部リンク> 緊急・災害 メニュー 検索 閲覧機能 本文へ Foreign language Myページ 閲覧補助 文字サイズ 標準 拡大 背景色 白 黒 青 閉じる サイト内検索 検索対象 すべて ページ PDF ページID検索 ページID検索とは? よく検索されるキーワード 子育て 企業立地 にじいろ 大型ごみ 持込ごみ 古都奈良の文化財 緊急・災害 よくある質問 <外部リンク> くらし・手続き 届出・",
+"first": "2026-12-18",
+"id": "969ee66280c2",
+"issued": "2026-09-02",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "奈良市プロポーザル方式採否審査会【令和8年9月1日廃止】",
+"org": "奈良県奈良市",
+"pref": "奈良県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.nara.lg.jp/site/shingikai/10048.html"
+},
+"9717dd57ed7a": {
+"budget": 10494000000,
+"cats": [
+"web"
+],
+"city": "福山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 福山市ホームページ ページの先頭です。 メニューを飛ばして本文へ やさしい日本語 もとに戻す 音声読み上げ Language 背景色 白 黒 青 文字サイズ 標準 拡大 くらし の情報 産業・仕事 の情報 市政 情報 観光・魅力 の情報 キーワードでさがす 広報idでさがす トップページ > 担当部署で探す > 未来館設置準備室 > 本文 Tweet 印刷用ページを表示する 掲載日:2026年11月16日更新 施設整備仮契約の締結について 1 優先交渉権者 株式会社乃村工藝社(代表企業) 他12者 2 事業の概",
+"first": "2026-12-18",
+"id": "9717dd57ed7a",
+"issued": "2026-11-16",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "(仮称)子ども未来館整備運営事業に係る公募型プロポーザルの実施について",
+"org": "広島県福山市",
+"pref": "広島県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.fukuyama.hiroshima.jp/soshiki/miraikansecchi/405651.html"
 },
 "98f991a660dc": {
 "budget": 7500000,
@@ -6573,6 +9177,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kita/0000692938.html"
 },
+"9bd89bd45b89": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "9bd89bd45b89",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "入札・公募型プロポーザル情報",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kyoto.lg.jp/menu5/category/70-3-0-0-0-0-0-0-0-0.html"
+},
 "9c423ae135e5": {
 "budget": null,
 "cats": [
@@ -6597,6 +9226,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kita/0000693918.html"
+},
+"9c9a5fcdb45c": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "品川区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|品川区公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 閲覧支援 文字サイズ・配色の変更 音声読み上げ ふりがな ふりがなをけす やさしい日本語 もとのページをみる 閉じる Language English 简体中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย हिन्दी Tiếng Việt Melayu Русский Filipino عرب",
+"first": "2026-12-18",
+"id": "9c9a5fcdb45c",
+"issued": "2026-12-11",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "簡易型プロポーザル方式(公募型10)の公表(しあわせ食卓事業業務委託)",
+"org": "東京都品川区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012658.html"
 },
 "9cc7251f461f": {
 "budget": null,
@@ -6738,6 +9392,56 @@
 "track": true,
 "url": "https://www.city.kama.lg.jp/uploaded/attachment/27672.pdf"
 },
+"9e4522fc5625": {
+"budget": 75282900,
+"cats": [
+"web"
+],
+"city": "宮崎市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月3日 本市では宮崎市生活困窮者等家計改善支援事業業務委託の委託",
+"first": "2026-12-18",
+"id": "9e4522fc5625",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "「宮崎市生活困窮者等家計改善支援事業業務委託」公募型プロポーザルを実施します(令和9年度~令和11年度分)",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/419590.html"
+},
+"9e6b76cfdbbd": {
+"budget": null,
+"cats": [
+"pr"
+],
+"city": "新潟市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "新潟市 このページの先頭です メニューを飛ばして本文へ 組織案内 アクセス 音声読み上げ・文字拡大 Language 防災・緊急情報 夜間・休日の急病 検索 アクセス 検索 メニュー サイト内検索 閉じる くらし・手続き 子育て・教育 健康・医療・福祉 観光・文化・スポーツ 産業・経済・ビジネス 市政情報 くらし・手続き 子育て・教育 健康・医療・福祉 観光・文化・スポーツ 産業・経済・ビジネス 市政情報 Language 組織案内 サイトマップ 防災・緊急情報 夜間・休日の急病 現在のページ トップページ くらし",
+"first": "2026-12-18",
+"id": "9e6b76cfdbbd",
+"issued": "2026-09-24",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "窓口配布用広告掲載封筒の無償提供業務に係るプロポーザルの実施について",
+"org": "新潟県新潟市",
+"pref": "新潟県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.niigata.lg.jp/kurashi/todokede/oshirase/shimin_202308propo.html"
+},
 "9e7326ce402f": {
 "budget": null,
 "cats": [
@@ -6762,6 +9466,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/green/desk.html"
+},
+"9ee05eddcef9": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "9ee05eddcef9",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「クリエイター創作活動支援事業企画運営業務」委託に係る公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000359946.html"
 },
 "9eee6e0c33d2": {
 "budget": 691703100,
@@ -6861,6 +9590,31 @@
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/senkyo/r9touitsukeihatu.html"
 },
+"a08873a80bb5": {
+"budget": 60900000,
+"cats": [
+"event"
+],
+"city": "高松市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|高松市 このページの本文へ移動 総合トップページへ 音声読み上げ・文字拡大 Multilingual サイトマップ キーワード検索 トップページ 事業者の方へ 入札・契約情報 その他の課 公募型プロポーザル(コンペ方式を含む) 令和8年度 公表中 更新日:2026年10月13日 審査結果(令和8年10月13日更新) 令和8年10月6日に開催した審査委員会において下表のとおり受託候補者を選定しました。 業者名 総合点 受託候補者 アーキテイメント(株)・(株)松下美紀照明設計事務所 共同企業体 439 A社 402",
+"first": "2026-12-18",
+"id": "a08873a80bb5",
+"issued": "2026-10-13",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "玉藻公園北側エリアライトアップ事業業務委託に係る公募型プロポーザルの実施について",
+"org": "香川県高松市",
+"pref": "香川県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.takamatsu.kagawa.jp/jigyosha/nyusatsu/sections/proposal/r8/kohyo/tosike_up20260828.html"
+},
 "a0ad5be32154": {
 "budget": null,
 "cats": [
@@ -6885,6 +9639,81 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/kunren.html"
+},
+"a0bf8db18443": {
+"budget": 4459000,
+"cats": [
+"training"
+],
+"city": "那覇市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|那覇市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Multilingual English 中文(简化字) 中文(繁體字) 한국어 Español Português नेपाली 文字サイズ・配色の変更 ここに音声読み上げが表示される いざという時に いざという時に 那覇市消防局 防災・安全 防災X 救急夜間診療情報 那覇市保健所 緊急情報配信一覧 防災マップ 閉じる オンライン サービス オンラインサービス オンライン申請 公共施設予約システム そ大ごみWEB受付",
+"first": "2026-12-18",
+"id": "a0bf8db18443",
+"issued": "2026-10-19",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "「那覇MICE受入推進事業 MICE市民講座支援業務委託」における企画提案募集",
+"org": "沖縄県那覇市",
+"pref": "沖縄県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/1012544.html"
+},
+"a0fb9822db5d": {
+"budget": 114452000,
+"cats": [
+"event"
+],
+"city": "尼崎市",
+"dated": true,
+"due": "2027-02-08",
+"entry": null,
+"excerpt": "|尼崎市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 文字サイズ・配色の変更 Select Language English 中文(简化字) 中文(繁體字) 한국어 Tiếng Việt नेपाली Return to Japanese やさしいにほんご もとのページをみる 防災・消防・緊急 防災 避難場所一覧 ハザードマップ 防災行政無線の放送内容 災害発生状況 災害情報の入手 消防・救急 緊急時の医療機関 救急受診ガイド AED設置施設 尼崎市LINEアカウント 尼",
+"first": "2026-12-18",
+"id": "a0fb9822db5d",
+"issued": "2026-12-15",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "Moooviあまがさき運営業務委託に係る公募型プロポーザルの実施について",
+"org": "兵庫県尼崎市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.amagasaki.hyogo.jp/sangyo/zigyousya/co_bosyu/1044696.html"
+},
+"a14fc0db6bd4": {
+"budget": 171960000,
+"cats": [
+"event"
+],
+"city": "岐阜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-18",
+"id": "a14fc0db6bd4",
+"issued": "2026-09-07",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "岐阜市放課後児童クラブ運営業務委託事業者選定に係る公募型プロポーザルについて",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1039150/1040717.html"
 },
 "a25ad4c79e6b": {
 "budget": null,
@@ -6931,6 +9760,31 @@
 "seen": "2026-11-17",
 "track": true,
 "url": "https://www.pref.kagawa.lg.jp/documents/64649/01_koubokoukokuissiki_20261117.pdf"
+},
+"a3fc7ce7e1bc": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "品川区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|品川区公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 閲覧支援 文字サイズ・配色の変更 音声読み上げ ふりがな ふりがなをけす やさしい日本語 もとのページをみる 閉じる Language English 简体中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย हिन्दी Tiếng Việt Melayu Русский Filipino عرب",
+"first": "2026-12-18",
+"id": "a3fc7ce7e1bc",
+"issued": "2026-12-14",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "簡易型プロポーザル方式(公募型09)の公表(備蓄物資輸送管理業務委託)",
+"org": "東京都品川区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012669.html"
 },
 "a4be219da74d": {
 "budget": 45485000,
@@ -6982,6 +9836,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushima/0000692684.html"
 },
+"a7940889c6ec": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": "2026-12-22",
+"entry": "2026-12-22",
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "a7940889c6ec",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和8年度 東横堀川外1公民連携による水辺空間利用推進調査検討業務委託",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kensetsu/0000689781.html"
+},
 "a7b83164ef8f": {
 "budget": 2593902,
 "cats": [
@@ -7004,6 +9883,56 @@
 "seen": "2026-12-11",
 "track": true,
 "url": "https://www.city.edogawa.tokyo.jp/documents/75614/jisshiyoryo.pdf"
+},
+"a89041e91c0d": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "山形市",
+"dated": true,
+"due": "2027-01-12",
+"entry": null,
+"excerpt": "|山形市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 山形市の魅力 お気に入り サイトマップ Foreign language 閲覧支援ツール 文字サイズ・配色の変更 人生のできごと 妊娠・出産 子育て 小・中学校 就職・退職 結婚・離婚 引越し・住まい 福祉・介護 ご不幸 ピックアップ情報 いざというときに 防災情報 休日・夜間の診療案内 窓口待合状況 各種相談 ごみ・リサイクル ふるさと納税 よくある質問 メールマガジン 電子申請 オープンデータ オンラインサービス ",
+"first": "2026-12-18",
+"id": "a89041e91c0d",
+"issued": "2026-12-08",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "令和9年度導入分LED照明設備賃貸借公募型プロポーザルの実施について",
+"org": "山形県山形市",
+"pref": "山形県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/1008055/1019626.html"
+},
+"a8d60bec2513": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "横須賀市",
+"dated": true,
+"due": "2027-01-27",
+"entry": "2027-01-05",
+"excerpt": "|横須賀市 本文へスキップします。 横須賀市 総合 トップ 検索 メニュー 緊急情報 検索条件を選択 キーワードで検索 ページIDで検索 絞り込みメニュー 横須賀市サイト全体検索 施設情報内検索 イベント情報内検索 報道発表内検索 FAQ内検索 ページID検索 検索の使い方 閉じる 総合案内 福祉・子育て 観光・イベント ビジネス YOKOSUKA PLUS ヨコスカココカラ Living in Yokosuka 文字サイズ 縮小 標準 拡大 色合い変更 標準 青 黄 黒 音声読み上げ Machine Transl",
+"first": "2026-12-18",
+"id": "a8d60bec2513",
+"issued": "2026-12-09",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "コミュニケーション・プラットフォーム導入に伴う業務に係るプロポーザルの実施について",
+"org": "神奈川県横須賀市",
+"pref": "神奈川県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yokosuka.kanagawa.jp/0835/proposal/2026/communication_platform_proposal.html"
 },
 "a927465e6bd4": {
 "budget": null,
@@ -7148,6 +10077,56 @@
 "track": true,
 "url": "https://www.city.azumino.nagano.jp/uploaded/attachment/87278.pdf"
 },
+"ab59f69ba8a6": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "ab59f69ba8a6",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "森林Jクレジット創出支援等業務の公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000355542.html"
+},
+"ab8c24a474af": {
+"budget": 3520000,
+"cats": [
+"research"
+],
+"city": "越谷市",
+"dated": true,
+"due": null,
+"entry": "2026-12-22",
+"excerpt": "越谷市公式ホームページ このページの本文へ移動 キーワード検索 ページ番号検索 検索の使い方 閉じる 検索の使い方 閲覧補助機能 Language いざという時 いざという時トップ 防災 防犯 消防・救急 災害緊急情報 休日診療・救急医療 くらし・手続き くらし・手続きトップ 結婚・離婚 住まい・引越し 就職・退職 おくやみ 戸籍・住民票・印鑑登録など 税 水道・下水道 交通 道路 都市計画 河川 ごみ・環境保全 ペット 消費生活・くらしの相談 人権・男女共同参画 市民活動・コミュニティ・国際化 子育て・学び 子育",
+"first": "2026-12-18",
+"id": "ab8c24a474af",
+"issued": "2026-12-07",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "越谷市修正地域参画総量指標(mGAP)等調査事業業務委託に係る公募型プロポーザル参加事業者を募集します",
+"org": "埼玉県越谷市",
+"pref": "埼玉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/koukokubosyuu/r8mgap-chousa.html"
+},
 "ad83f72edc35": {
 "budget": null,
 "cats": [
@@ -7173,6 +10152,56 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/higashisumiyoshi/0000666512.html"
+},
+"b1528342be30": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "高松市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|高松市 このページの本文へ移動 総合トップページへ 音声読み上げ・文字拡大 Multilingual サイトマップ キーワード検索 トップページ 事業者の方へ 入札・契約情報 その他の課 高松市プロポーザル方式実施ガイドライン(PDF:907KB) 令和8年度 公表中 結果 令和7年度 公表中 結果 PDF形式のファイルを開くには、Adobe Acrobat Reader DC(旧Adobe Reader)が必要です。 お持ちでない方は、Adobe社から無償でダウンロードできます。 Adobe Acrobat R",
+"first": "2026-12-18",
+"id": "b1528342be30",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "公募型プロポーザル(コンペ方式を含む)",
+"org": "香川県高松市",
+"pref": "香川県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.takamatsu.kagawa.jp/jigyosha/nyusatsu/sections/proposal/index.html"
+},
+"b1adbe1bbb1c": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "練馬区",
+"dated": true,
+"due": "2027-01-14",
+"entry": "2026-12-18",
+"excerpt": ":練馬区公式ホームページ このページの本文へ移動 音声読み上げ・文字拡大 Multilingual サイトマップ 現在のページ トップページ 事業者向け 事業者向け情報 お知らせ一覧(事業者向け) ページ番号:482-034-248 更新日:2026年12月11日 練馬区立美術館・貫井図書館の新たな整備構想策定等支援業務について、プロポーザル方式により受託事業者を募集します。 (注釈)令和8年12月9日に、「応募方法」に(補足)を追記しました。 (注釈)令和8年12月11日に、「募集要領等」に「補足」を追記しました",
+"first": "2026-12-18",
+"id": "b1adbe1bbb1c",
+"issued": "2026-12-11",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "練馬区立美術館・貫井図書館の新たな整備構想策定等支援業務の受託事業者をプロポーザル方式により募集します",
+"org": "東京都練馬区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/neribinukuiplan.html"
 },
 "b1eff0829fb5": {
 "budget": null,
@@ -7270,6 +10299,31 @@
 "track": true,
 "url": "https://www.town.nagi.okayama.jp/gyousei/nourin_jigyousha/nyusatsu_keiyaku/nyusatsujouhou/documents/nagiprjissiyouryou.pdf"
 },
+"b58dec85c336": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "川越市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|川越市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Traditional) Cors",
+"first": "2026-12-18",
+"id": "b58dec85c336",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "平成28年度 プロポーザル案件",
+"org": "埼玉県川越市",
+"pref": "埼玉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kawagoe.saitama.jp/sangyo/nyusatsu/1011749/1011776/1011905/index.html"
+},
 "b59081d8af1d": {
 "budget": null,
 "cats": [
@@ -7317,6 +10371,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/keizaisenryaku/0000694795.html"
+},
+"b5a6e91f0988": {
+"budget": null,
+"cats": [
+"ai"
+],
+"city": "目黒区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "| 目黒区 本文へスキップします。 閲覧支援 Foreign Languages 緊急 情報 救急 知りたい情報が見つからないときは 検索 緊急情報 閲覧支援 文字サイズ・色合い変更 音声読み上げ ふりがな表示 Foreign Languages 外国人の方へ(For Foreign Residents) English 简体中文 繁體中文 한국어 すべての言語 検索メニュー キーワードから探す 検索方法 ページIDから探す ページID検索とは 分類から探す 開く 防災・安全 防災・安全 くらし・手続き くらし・手",
+"first": "2026-12-18",
+"id": "b5a6e91f0988",
+"issued": "2026-10-19",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "生成AIを活用したチャットボットの構築・運用業務委託事業者を公募型プロポーザル方式により募集します",
+"org": "東京都目黒区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.meguro.tokyo.jp/dxsenryaku/shigoto/nyuusatsu/aichatbot.html"
 },
 "b5b696088b80": {
 "budget": 5101800,
@@ -7531,6 +10610,31 @@
 "track": true,
 "url": "https://www.city.komatsu.lg.jp/material/files/group/70/1_R8ibasyojisshiyouryou.pdf"
 },
+"b7bdc4e469ad": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "練馬区",
+"dated": true,
+"due": "2027-01-13",
+"entry": null,
+"excerpt": ":練馬区公式ホームページ このページの本文へ移動 音声読み上げ・文字拡大 Multilingual サイトマップ 現在のページ トップページ 事業者向け 事業者向け情報 お知らせ一覧(事業者向け) ページ番号:531-128-665 更新日:2026年12月3日 男女共同参画情報紙「MOVE」の作成等委託に係る事業者をプロポーザル方式により募集します。 参加を希望する事業者は、以下の募集要領等を確認の上、期日までに必要書類を提出してください。 男女共同参画情報紙「MOVE」は、 こちら からご確認ください。 件名 ",
+"first": "2026-12-18",
+"id": "b7bdc4e469ad",
+"issued": "2026-12-03",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "男女共同参画情報紙「MOVE」の作成等委託にかかる事業者をプロポーザル方式で募集します",
+"org": "東京都練馬区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/05movepuropo.html"
+},
 "b7d52b42991f": {
 "budget": null,
 "cats": [
@@ -7576,6 +10680,31 @@
 "seen": "2026-12-04",
 "track": true,
 "url": "https://www.city.fujimino.saitama.jp/material/files/group/28/fujiminosisougoukoutuukeikakusakuteigyoumuitakukoukokubun.pdf"
+},
+"b8630d6267fe": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "一宮市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|一宮市 このページは以下のURLへ自動的に移動します。もし移動が開始しない場合は、次のURLをクリックしてください。",
+"first": "2026-12-18",
+"id": "b8630d6267fe",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "地域DX戦略室の企画提案",
+"org": "愛知県一宮市",
+"pref": "愛知県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.ichinomiya.aichi.jp/sougouseisaku/1061375/1061377/index.html"
 },
 "b8d2a4ba1089": {
 "budget": null,
@@ -7653,6 +10782,31 @@
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/byoin/ymchkohoitaku.html"
 },
+"baf6517baaea": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "西宮市",
+"dated": true,
+"due": "2027-01-09",
+"entry": null,
+"excerpt": "|西宮市ホームページ このページの先頭です メニューを飛ばして本文へ 音声読み上げ・文字拡大 Multilingual やさしいにほんご よくあるご質問 西宮市総合コールセンター 0798-36-5000 くらし・手続き 子育て・教育 交通・環境・まちづくり 健康・福祉 文化・スポーツ・観光 市政情報 事業者向け情報 FAQ コールセンター 検索 メニュー 検索 現在のページ トップページ 市政情報 行政経営 公共施設マネジメント 本文ここから 更新日:2026年12月17日 ページ番号:65115112 クリック",
+"first": "2026-12-18",
+"id": "baf6517baaea",
+"issued": "2026-12-17",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "西宮市立中央病院 跡地活用事業 に係る公募型プロポーザルの実施について",
+"org": "兵庫県西宮市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.nishi.or.jp/shisei/gyoseikeiei/kokyoshisetsu/20251001162112122.html"
+},
 "bb03d8c5bce8": {
 "budget": null,
 "cats": [
@@ -7675,6 +10829,31 @@
 "seen": "2026-11-16",
 "track": false,
 "url": "https://toneyama.hosp.go.jp/personnel/supply/pdf/itaku/20261113_1.pdf"
+},
+"bb807d37560c": {
+"budget": null,
+"cats": [
+"pr"
+],
+"city": "久留米市",
+"dated": true,
+"due": "2027-02-02",
+"entry": "2027-01-12",
+"excerpt": "久留米市: 本文へ 検索方法 久留米市役所 〒830-8520 福岡県久留米市城南町15番地3 [アクセス] [電話番号]0942-30-9000(代表) [開庁日]月曜日から金曜日まで(祝日、年末年始を除く) [開庁時間] 8時30分から17時15分まで Languages 閉じる 文字サイズ 小 中 大 本文へ 文字サイズ 小 中 大 Languages 閉じる 検索方法 暮らし・届出 戸籍・住民票・印鑑証明 税金 環境・ごみ・リサイクル 防災・防犯・交通安全 セーフコミュニティ 道路・公園・河川 まちづくり・",
+"first": "2026-12-18",
+"id": "bb807d37560c",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【募集】久留米市国民健康保険診療報酬明細書点検等業務の公募型プロポーザル",
+"org": "福岡県久留米市",
+"pref": "福岡県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2010nyuusatsu/3110proposal/R9-R11reseputotenken.html"
 },
 "bb8d437d1ec7": {
 "budget": 159565000,
@@ -7723,6 +10902,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.okayama.jp/jigyosha/0000085375.html"
+},
+"bc4533c84ece": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "佐世保市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|佐世保市 本文へスキップします。 佐世保市 緊急情報 救急・防災 救急・防災 防災情報 防災行政無線 佐世保市防災ポータル 休日・夜間の救急 急病診療所の診療案内 医療介護機関検索 閉じる 閲覧支援 閲覧支援 文字サイズ・色合い変更 ふりがな表示 音声読み上げ Foreign Language 閉じる 検索・くらしナビ 検索・便利メニュー 検索対象を選択 キーワードで探す 質問で探す キーワード検索 質問で探す 組織から探す 検索方法 くらしナビ 閉じる 安全・安心 くらし・手続き 健康・医療・福祉 子育て・教育",
+"first": "2026-12-18",
+"id": "bc4533c84ece",
+"issued": "2026-11-19",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【8スポ振第50003号】佐世保市スポーツ施設照明器具賃貸借業務の公募型プロポーザルの実施について",
+"org": "長崎県佐世保市",
+"pref": "長崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.sasebo.lg.jp/bunspo/sports/sports-led.html"
 },
 "bc6ad95cec60": {
 "budget": null,
@@ -7796,6 +11000,31 @@
 "seen": "2026-11-25",
 "track": true,
 "url": "https://www.city.meguro.tokyo.jp/documents/21397/01__bosyuyoko.pdf"
+},
+"bf566a770f76": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "岐阜市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-18",
+"id": "bf566a770f76",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "募集中のプロポーザル業務(令和8年度)",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1032726/index.html"
 },
 "bf5864132b3b": {
 "budget": null,
@@ -7943,6 +11172,57 @@
 "track": false,
 "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/kokuji_kougakukeiD2_kenchiku.pdf"
 },
+"c34570401b2f": {
+"budget": 5000000,
+"cats": [
+"pr",
+"event"
+],
+"city": "山形市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|山形市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 山形市の魅力 お気に入り サイトマップ Foreign language 閲覧支援ツール 文字サイズ・配色の変更 人生のできごと 妊娠・出産 子育て 小・中学校 就職・退職 結婚・離婚 引越し・住まい 福祉・介護 ご不幸 ピックアップ情報 いざというときに 防災情報 休日・夜間の診療案内 窓口待合状況 各種相談 ごみ・リサイクル ふるさと納税 よくある質問 メールマガジン 電子申請 オープンデータ オンラインサービス ",
+"first": "2026-12-18",
+"id": "c34570401b2f",
+"issued": "2026-11-16",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "令和8年度日本一の麺文化を活用した首都圏プロモーション企画運営業務に係る公募型プロポーザルの実施について",
+"org": "山形県山形市",
+"pref": "山形県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/1013539/1019621.html"
+},
+"c467d2b4cce4": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "一宮市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|一宮市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 サイトマップ 文字サイズ・配色の変更 Translation 暮らし・手続き 暮らし・手続き トップ 閉じる いざというときに 防災・救急・防犯 届け出・証明 税金 健康保険・年金 ごみ・環境 住まい・生活環境 ペット・生き物 水道・下水道 道路・交通 斎場・墓地 暮らしの相談 がいこくじんのかたへ やさしい にほんごで おしらせをします 市民協働・市民活動 いちのみや応援寄附金(ふるさと納税) 子育て・教育 子育て・教育 トップ 閉",
+"first": "2026-12-18",
+"id": "c467d2b4cce4",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "地域交通課・公園緑地課の企画提案",
+"org": "愛知県一宮市",
+"pref": "愛知県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.ichinomiya.aichi.jp/machidukuri/kouenryokuchi/1049104/index.html"
+},
 "c4a640344249": {
 "budget": 34650000,
 "cats": [
@@ -7965,6 +11245,31 @@
 "seen": "2026-12-17",
 "track": true,
 "url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/013/991/01_jissiyouryou.pdf"
+},
+"c562c10f0684": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "郡山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 郡山市公式ウェブサイト ページの先頭です。 メニューを飛ばして本文へ さがす メニュー 閉じる 閲覧補助 閉じる 閲覧補助 このウェブサイトの使い方 サイトマップ 音声読み上げ <外部リンク> 文字サイズ 標準 拡大 背景色変更 白 黒 青 さがす 閉じる さがす サイト内検索 Googleカスタム検索 検索対象 すべて ページ PDF ページID検索 ページIDとは 分類でさがす 組織でさがす カレンダーでさがす よくある質問でさがす 注目ワード ユニバーサルデザイン ベビーファースト ワクチン 職員募集 市",
+"first": "2026-12-18",
+"id": "c562c10f0684",
+"issued": "2026-09-04",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "郡山市マタニティストラップ等の無償提供に係る公募型プロポーザルの実施について",
+"org": "福島県郡山市",
+"pref": "福島県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.koriyama.lg.jp/site/keiyakuportal/186315.html"
 },
 "c576a275f41a": {
 "budget": 12300000,
@@ -7991,6 +11296,31 @@
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1050804.html"
 },
+"c5f1195b0dec": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "c5f1195b0dec",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「令和8年度『京温泉』魅力発掘及び協議会基盤強化事業」のためのプロポーザル方式による受託者の募集について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000357099.html"
+},
 "c629ac56ef9b": {
 "budget": 24226000,
 "cats": [
@@ -8013,6 +11343,31 @@
 "seen": "2026-12-09",
 "track": true,
 "url": "https://www.city.suginami.tokyo.jp/documents/30422/eveningsatay_jissiyoryo.pdf"
+},
+"c670e898b05e": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "吹田市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|吹田市公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 さがす サイト内検索 ページ番号検索 情報をさがす よくある質問 サイトマップ 市民のかた 手続きを探す くらしの場面から探す 施設案内・施設予約 ごみ出し・リサイクル 市の組織から探す イベントを探す 支援・助成を探す オンラインサービス 乗り物・すいすいバス 相談窓口・よくある質問 事業者のかた 事業者向けトップページ 入札・事業者募集 事業者向け支援・相談 事業所ごみ・環境 福祉・保健・医療 産業・商工・労働 建",
+"first": "2026-12-18",
+"id": "c670e898b05e",
+"issued": "2026-10-10",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "吹田市生活困窮者就労準備支援業務公募型プロポーザルの実施について",
+"org": "大阪府吹田市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.suita.osaka.jp/sangyo/1017983/1018018/1042087/1045469.html"
 },
 "c695f47cb9a0": {
 "budget": 110310000,
@@ -8084,6 +11439,56 @@
 "seen": "2026-12-08",
 "track": true,
 "url": "https://www.city.kumamoto.jp/kiji00374188/3_74188_527231_up_28cjunb7.pdf"
+},
+"c724ba6be858": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "c724ba6be858",
+"issued": "2026-12-18",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "令和8年度 フィルム型ペロブスカイト太陽電池率先導入にかかる業務委託公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kankyo/0000688433.html"
+},
+"c74f4ee7c917": {
+"budget": 49800000,
+"cats": [
+"event"
+],
+"city": "宮崎市",
+"dated": false,
+"due": "2027-01-15",
+"entry": "2026-12-21",
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月1日 概要 宮崎市元宮町のb&gみやざき及び宮崎市小戸地域子育",
+"first": "2026-12-18",
+"id": "c74f4ee7c917",
+"issued": "2026-12-18",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "b&gみやざき及び宮崎市小戸地域子育て支援センター運営業務 の受託者を募集します(プロポーザル)",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/363475.html"
 },
 "c764c0b4c9be": {
 "budget": null,
@@ -8268,6 +11673,31 @@
 "seen": "2026-11-09",
 "track": true,
 "url": "https://www.city.iizuka.lg.jp/uploaded/attachment/18649.pdf"
+},
+"cbbe4fe211d4": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "品川区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|品川区公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 閲覧支援 文字サイズ・配色の変更 音声読み上げ ふりがな ふりがなをけす やさしい日本語 もとのページをみる 閉じる Language English 简体中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย हिन्दी Tiếng Việt Melayu Русский Filipino عرب",
+"first": "2026-12-18",
+"id": "cbbe4fe211d4",
+"issued": "2026-12-14",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "簡易型プロポーザル方式(公募型06)の公表(大崎駅西口図書取次施設運営業務委託)",
+"org": "東京都品川区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012713.html"
 },
 "cbebb65295ad": {
 "budget": null,
@@ -8534,6 +11964,31 @@
 "track": false,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1054204.html"
 },
+"cef8207faab2": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "佐世保市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|佐世保市 本文へスキップします。 佐世保市 緊急情報 救急・防災 救急・防災 防災情報 防災行政無線 佐世保市防災ポータル 休日・夜間の救急 急病診療所の診療案内 医療介護機関検索 閉じる 閲覧支援 閲覧支援 文字サイズ・色合い変更 ふりがな表示 音声読み上げ Foreign Language 閉じる 検索・くらしナビ 検索・便利メニュー 検索対象を選択 キーワードで探す 質問で探す キーワード検索 質問で探す 組織から探す 検索方法 くらしナビ 閉じる 安全・安心 くらし・手続き 健康・医療・福祉 子育て・教育",
+"first": "2026-12-18",
+"id": "cef8207faab2",
+"issued": "2026-11-02",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【8スポ振第575号】公募型プロポーザル実施に係る通知書の一部訂正について",
+"org": "長崎県佐世保市",
+"pref": "長崎県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.sasebo.lg.jp/bunspo/sports/sports-led_2.html"
+},
 "d004187e6711": {
 "budget": 15921000,
 "cats": [
@@ -8558,6 +12013,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a84526/sankitakeihatsu.html"
+},
+"d1c454ac4040": {
+"budget": 10000000,
+"cats": [
+"ai"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "d1c454ac4040",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "世界レベルのイノベーション思考を実装したAIモデルを活用した 創業希望者・スタートアップ等への支援業務の公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000355653.html"
 },
 "d21c24a1a04e": {
 "budget": null,
@@ -8726,6 +12206,31 @@
 "track": true,
 "url": "https://www.city.ota.tokyo.jp/jigyousha/boshuu_shitei/noufuannaisenta_gyoumuitaku.files/boshuyoukou.pdf"
 },
+"d504e528ca41": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "西宮市",
+"dated": true,
+"due": "2027-01-05",
+"entry": null,
+"excerpt": "|西宮市ホームページ このページの先頭です メニューを飛ばして本文へ 音声読み上げ・文字拡大 Multilingual やさしいにほんご よくあるご質問 西宮市総合コールセンター 0798-36-5000 くらし・手続き 子育て・教育 交通・環境・まちづくり 健康・福祉 文化・スポーツ・観光 市政情報 事業者向け情報 FAQ コールセンター 検索 メニュー 検索 現在のページ トップページ 事業者向け情報 入札・契約 入札・プロポーザル等情報 プロポーザル等 プロポーザル等公募情報 本文ここから 更新日:2026年",
+"first": "2026-12-18",
+"id": "d504e528ca41",
+"issued": "2026-12-17",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "西宮市生活困窮世帯の子供の生活・学習支援業務に係る企画提案競技の実施について",
+"org": "兵庫県西宮市",
+"pref": "兵庫県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/gakusyushienpuropo26.html"
+},
 "d5533b4da0ee": {
 "budget": null,
 "cats": [
@@ -8750,6 +12255,81 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/shimin/0000693545.html"
+},
+"d569b73d84fc": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "豊田市",
+"dated": true,
+"due": "2027-01-28",
+"entry": null,
+"excerpt": "|豊田市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 豊田市 TOYOTA CITY サイト メニュー 庁舎案内 Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplifi",
+"first": "2026-12-18",
+"id": "d569b73d84fc",
+"issued": "2026-12-14",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "豊田市大野瀬町梨野地区における小水力発電所整備運営事業公募型プロポーザル",
+"org": "愛知県豊田市",
+"pref": "愛知県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.toyota.aichi.jp/shisei/sonotajigyo/1082928.html"
+},
+"d56fb17ea01d": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "川越市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|川越市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Traditional) Cors",
+"first": "2026-12-18",
+"id": "d56fb17ea01d",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "平成30年度 プロポーザル案件",
+"org": "埼玉県川越市",
+"pref": "埼玉県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kawagoe.saitama.jp/sangyo/nyusatsu/1011749/1011776/1011872/index.html"
+},
+"d5d75ba10ab7": {
+"budget": 22000000,
+"cats": [
+"research"
+],
+"city": "吹田市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|吹田市公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 さがす サイト内検索 ページ番号検索 情報をさがす よくある質問 サイトマップ 市民のかた 手続きを探す くらしの場面から探す 施設案内・施設予約 ごみ出し・リサイクル 市の組織から探す イベントを探す 支援・助成を探す オンラインサービス 乗り物・すいすいバス 相談窓口・よくある質問 事業者のかた 事業者向けトップページ 入札・事業者募集 事業者向け支援・相談 事業所ごみ・環境 福祉・保健・医療 産業・商工・労働 建",
+"first": "2026-12-18",
+"id": "d5d75ba10ab7",
+"issued": "2026-08-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和8年度都市機能に係る調査検討業務公募型プロポーザルの実施について",
+"org": "大阪府吹田市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.suita.osaka.jp/sangyo/1017983/1018018/1042087/1044736.html"
 },
 "d61b7650fe16": {
 "budget": null,
@@ -8846,6 +12426,31 @@
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/documents/37461/koukoku.pdf"
 },
+"d93a501896bc": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "d93a501896bc",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度 地域こども体験学習事業業務委託",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kodomo/0000693001.html"
+},
 "d96b4910b781": {
 "budget": null,
 "cats": [
@@ -8940,6 +12545,56 @@
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/documents/37232/koukoku.pdf"
 },
+"db206c10a96b": {
+"budget": 16000000,
+"cats": [
+"pr"
+],
+"city": "宮崎市",
+"dated": false,
+"due": null,
+"entry": "2027-01-08",
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年12月18日 目的 広く市民に市政の取り組みを周知することで、市政へ",
+"first": "2026-12-18",
+"id": "db206c10a96b",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "宮崎市政広報テレビ番組制作及び放送業務委託に関する公募型プロポーザルを実施します",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420716.html"
+},
+"db9dd31728b8": {
+"budget": 375175000,
+"cats": [
+"system"
+],
+"city": "那覇市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|那覇市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Multilingual English 中文(简化字) 中文(繁體字) 한국어 Español Português नेपाली 文字サイズ・配色の変更 ここに音声読み上げが表示される いざという時に いざという時に 那覇市消防局 防災・安全 防災X 救急夜間診療情報 那覇市保健所 緊急情報配信一覧 防災マップ 閉じる オンライン サービス オンラインサービス オンライン申請 公共施設予約システム そ大ごみWEB受付",
+"first": "2026-12-18",
+"id": "db9dd31728b8",
+"issued": "2026-12-01",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "次世代教育ネットワーク再構築及び運用保守業務に係る公募型プロポーザルの実施",
+"org": "沖縄県那覇市",
+"pref": "沖縄県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/1012842.html"
+},
 "dba10c3e21b0": {
 "budget": null,
 "cats": [
@@ -9009,6 +12664,81 @@
 "track": true,
 "url": "https://www.city.ota.tokyo.jp/jigyousha/boshuu_shitei/population_approach.files/kenkopuro.docx"
 },
+"dee30046e391": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "dee30046e391",
+"issued": "2026-09-08",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "松山市景観まちづくり支援ツール整備業務委託(公募型プロポーザル方式)(市街地整備課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/keikanntu-ru.html"
+},
+"df25f6e61f7a": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "df25f6e61f7a",
+"issued": "2026-12-17",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "松山市久米・浮穴学校給食共同調理場給食業務委託(公募型プロポーザル方式)(保健体育課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/r8-2kyushokuitaku.html"
+},
+"dfce501d77b3": {
+"budget": 504325000,
+"cats": [
+"web"
+],
+"city": "吹田市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|吹田市公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 さがす サイト内検索 ページ番号検索 情報をさがす よくある質問 サイトマップ 市民のかた 手続きを探す くらしの場面から探す 施設案内・施設予約 ごみ出し・リサイクル 市の組織から探す イベントを探す 支援・助成を探す オンラインサービス 乗り物・すいすいバス 相談窓口・よくある質問 事業者のかた 事業者向けトップページ 入札・事業者募集 事業者向け支援・相談 事業所ごみ・環境 福祉・保健・医療 産業・商工・労働 建",
+"first": "2026-12-18",
+"id": "dfce501d77b3",
+"issued": "2026-10-09",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "吹田市公園及び道路樹木等管理包括的民間委託業務(千里南公園エリア)公募型プロポーザルの実施について",
+"org": "大阪府吹田市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.suita.osaka.jp/sangyo/1017983/1018018/1042087/1045100.html"
+},
 "e077d19589b6": {
 "budget": null,
 "cats": [
@@ -9031,6 +12761,31 @@
 "seen": "2026-11-04",
 "track": false,
 "url": "https://www.jasso.go.jp/about/procurement/nyusatsu_buppin/__icsFiles/afieldfile/2026/11/02/261118_digital_audio_kyozai.pdf"
+},
+"e07cab8133f7": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": "2026-12-25",
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "e07cab8133f7",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "阪急淡路駅東口駅前広場における自転車駐車場の管理運営業務委託に係る公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/higashiyodogawa/0000691893.html"
 },
 "e0ad5eb004e2": {
 "budget": null,
@@ -9219,6 +12974,56 @@
 "track": true,
 "url": "https://www.city.masuda.lg.jp/material/files/group/15/8112411.pdf"
 },
+"e4253713a9f6": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "西宮市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "|西宮市ホームページ このページの先頭です メニューを飛ばして本文へ 音声読み上げ・文字拡大 Multilingual やさしいにほんご よくあるご質問 西宮市総合コールセンター 0798-36-5000 くらし・手続き 子育て・教育 交通・環境・まちづくり 健康・福祉 文化・スポーツ・観光 市政情報 事業者向け情報 FAQ コールセンター 検索 メニュー 検索 現在のページ トップページ 事業者向け情報 入札・契約 本文ここから ページ番号:24888576 入札情報 入札結果の公表 入札公告等 入札情報(DB、",
+"first": "2026-12-18",
+"id": "e4253713a9f6",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "入札・プロポーザル等情報",
+"org": "兵庫県西宮市",
+"pref": "兵庫県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/index.html"
+},
+"e44885c87c07": {
+"budget": null,
+"cats": [
+"ai"
+],
+"city": "江東区",
+"dated": true,
+"due": "2026-12-23",
+"entry": "2026-12-21",
+"excerpt": "【追加募集】保育園給食調理業務委託事業者(プロポーザル方式による再選定の実施について)|江東区 本文へスキップします。 知りたい情報が 見つからないときは Foreign Language 閲覧支援 文字サイズ・色合い変更 音声読み上げ 検索 検索 文章・キーワードで探す 検索 文章・キーワードで探す 検索結果の概要文が生成AIで作成されます。 ページ番号で探す 「ページ番号」をご存じの方は、ページ番号を入力してください ページ番号検索 ページ番号検索とは よく検索されるキーワード 分類から探す 便利ナビ 対象者別",
+"first": "2026-12-18",
+"id": "e44885c87c07",
+"issued": "2026-12-09",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【城東保育園】給食調理業務委託事業者[プロポーザル方式による再選定の実施について]",
+"org": "東京都江東区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.koto.lg.jp/285000/r8zyoutoupuropo.html"
+},
 "e44947cd1f7f": {
 "budget": 1614800,
 "cats": [
@@ -9241,6 +13046,56 @@
 "seen": "2026-12-11",
 "track": true,
 "url": "https://www.city.edogawa.tokyo.jp/documents/75622/1boshuyoko.pdf"
+},
+"e474a5c36479": {
+"budget": null,
+"cats": [
+"pr"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-18",
+"id": "e474a5c36479",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「令和8年度『京温泉』魅力発信プロモーション業務」のためのプロポーザル方式による受託者の募集について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000356606.html"
+},
+"e487a47497ae": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-18",
+"id": "e487a47497ae",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【令和8年12月9日仕様書の一部を修正しました】令和9年度不登校支援事業における不登校支援サポーター派遣業務委託に係る公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/higashiyodogawa/0000670067.html"
 },
 "e55a13f4db3d": {
 "budget": null,
@@ -9503,6 +13358,31 @@
 "track": true,
 "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/49156.pdf"
 },
+"e9862fbd44a8": {
+"budget": 155000000,
+"cats": [
+"other"
+],
+"city": "新潟市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "新潟市 このページの先頭です メニューを飛ばして本文へ 組織案内 アクセス 音声読み上げ・文字拡大 Language 防災・緊急情報 夜間・休日の急病 検索 アクセス 検索 メニュー サイト内検索 閉じる くらし・手続き 子育て・教育 健康・医療・福祉 観光・文化・スポーツ 産業・経済・ビジネス 市政情報 くらし・手続き 子育て・教育 健康・医療・福祉 観光・文化・スポーツ 産業・経済・ビジネス 市政情報 Language 組織案内 サイトマップ 防災・緊急情報 夜間・休日の急病 現在のページ トップページ 市政情",
+"first": "2026-12-18",
+"id": "e9862fbd44a8",
+"issued": "2026-10-30",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "ふるさと新潟市応援寄附金 中間管理業務 企画提案の募集について",
+"org": "新潟県新潟市",
+"pref": "新潟県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.niigata.lg.jp/shisei/seisaku/jigyoproject/furusatonouzei/furusatoitaku.html"
+},
 "ea138ae9f67d": {
 "budget": 8500000,
 "cats": [
@@ -9600,6 +13480,31 @@
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1052134.html"
 },
+"eb7f16866a72": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "郡山市",
+"dated": true,
+"due": "2026-12-28",
+"entry": null,
+"excerpt": "- 郡山市公式ウェブサイト ページの先頭です。 メニューを飛ばして本文へ さがす メニュー 閉じる 閲覧補助 閉じる 閲覧補助 このウェブサイトの使い方 サイトマップ 音声読み上げ <外部リンク> 文字サイズ 標準 拡大 背景色変更 白 黒 青 さがす 閉じる さがす サイト内検索 Googleカスタム検索 検索対象 すべて ページ PDF ページID検索 ページIDとは 分類でさがす 組織でさがす カレンダーでさがす よくある質問でさがす 注目ワード ユニバーサルデザイン ベビーファースト ワクチン 職員募集 市",
+"first": "2026-12-18",
+"id": "eb7f16866a72",
+"issued": "2026-11-27",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "郡山市ペットボトル水平リサイクル事業に係る公募型プロポーザルの実施について",
+"org": "福島県郡山市",
+"pref": "福島県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.koriyama.lg.jp/site/keiyakuportal/196890.html"
+},
 "ecffc060cfeb": {
 "budget": null,
 "cats": [
@@ -9622,6 +13527,32 @@
 "seen": "2026-11-10",
 "track": false,
 "url": "https://utsunomiya.hosp.go.jp/files/000263895.pdf"
+},
+"ed45db521b76": {
+"budget": null,
+"cats": [
+"video",
+"pr"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "ed45db521b76",
+"issued": "2026-10-05",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "「プレコンセプションケア」普及啓発動画制作・広告配信業務委託(公募型プロポーザル方式)(すくすく支援課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/purekonpuropo.html"
 },
 "ee6b2ec93f6d": {
 "budget": null,
@@ -9765,6 +13696,56 @@
 "track": true,
 "url": "https://www.city.meguro.tokyo.jp/documents/21600/zissiyoryo.pdf"
 },
+"f082b5eba758": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "奈良市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "- 奈良市ホームページ(総合政策課) ページの先頭です。 メニューを飛ばして本文へ よくある質問 <外部リンク> 緊急・災害 メニュー 検索 閲覧機能 本文へ Foreign language Myページ 閲覧補助 文字サイズ 標準 拡大 背景色 白 黒 青 閉じる サイト内検索 検索対象 すべて ページ PDF ページID検索 ページID検索とは? よく検索されるキーワード 子育て 企業立地 にじいろ 大型ごみ 持込ごみ 古都奈良の文化財 緊急・災害 よくある質問 <外部リンク> くらし・手続き 届出・証明 マイ",
+"first": "2026-12-18",
+"id": "f082b5eba758",
+"issued": "2026-10-14",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "奈良市鼓阪小学校跡地を活用した周辺地域活性化構想策定支援業務委託に係るプロポーザル審査委員会",
+"org": "奈良県奈良市",
+"pref": "奈良県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.nara.lg.jp/soshiki/4/273188.html"
+},
+"f188e20bbe45": {
+"budget": 18500000,
+"cats": [
+"web"
+],
+"city": "那覇市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|那覇市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Multilingual English 中文(简化字) 中文(繁體字) 한국어 Español Português नेपाली 文字サイズ・配色の変更 ここに音声読み上げが表示される いざという時に いざという時に 那覇市消防局 防災・安全 防災X 救急夜間診療情報 那覇市保健所 緊急情報配信一覧 防災マップ 閉じる オンライン サービス オンラインサービス オンライン申請 公共施設予約システム そ大ごみWEB受付",
+"first": "2026-12-18",
+"id": "f188e20bbe45",
+"issued": "2026-10-14",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "「プロ野球キャンプにぎわい創出業務委託」に係る公募型プロポーザル",
+"org": "沖縄県那覇市",
+"pref": "沖縄県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010949/1012759.html"
+},
 "f18c26a7a5f0": {
 "budget": null,
 "cats": [
@@ -9811,6 +13792,31 @@
 "track": false,
 "url": "https://www.pref.kagawa.lg.jp/documents/58215/r8kokoku.pdf"
 },
+"f26f1bfeec03": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "松山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
+"first": "2026-12-18",
+"id": "f26f1bfeec03",
+"issued": "2026-10-30",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "松山市長選挙投票率向上プロジェクト業務委託(公募型プロポーザル方式)(選挙管理委員会事務局)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/senkanpuropotokutei.html"
+},
 "f2b839c2767f": {
 "budget": null,
 "cats": [
@@ -9833,6 +13839,31 @@
 "seen": "2026-12-01",
 "track": true,
 "url": "https://www.city.kanonji.kagawa.jp/uploaded/attachment/45288.pdf"
+},
+"f325cc02e091": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "品川区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|品川区公式ウェブサイト エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 閲覧支援 文字サイズ・配色の変更 音声読み上げ ふりがな ふりがなをけす やさしい日本語 もとのページをみる 閉じる Language English 简体中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย हिन्दी Tiếng Việt Melayu Русский Filipino عرب",
+"first": "2026-12-18",
+"id": "f325cc02e091",
+"issued": "2026-12-10",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "簡易型プロポーザル方式(公募型07)の公表(田中ビネー検査業務委託(単価))",
+"org": "東京都品川区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012659.html"
 },
 "f33a0caa813a": {
 "budget": null,
@@ -9879,6 +13910,31 @@
 "seen": "2026-12-11",
 "track": false,
 "url": "https://www.city.setagaya.lg.jp/documents/37396/koukokubun.pdf"
+},
+"f3b3be5c78ac": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "宮崎市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "- 宮崎市 [Miyazaki City] 宮崎市 公式ホームページ 本文へ 音声読み上げ Language ふりがなをつける ふりがなをはずす 文字サイズ 小 標準 大 検索 検索 メニュー とじる ホーム くらし・手続き 子育て・教育 健康・福祉 文化・スポーツ 産業・事業者 市政情報 防災 組織からさがす よくある質問からさがす 窓口の待ち人数状況をみる 閉じる ホーム › 産業・事業者 › 入札・契約 › 入札案件 › ツイート 2026年11月25日 学校給食センターにおける学校給食調理等業務の委託事業者",
+"first": "2026-12-18",
+"id": "f3b3be5c78ac",
+"issued": "2026-12-18",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "学校給食センターにおける学校給食調理等業務委託の公募型プロポーザルを実施します",
+"org": "宮崎県宮崎市",
+"pref": "宮崎県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/418882.html"
 },
 "f414c5251ea2": {
 "budget": null,
@@ -9999,6 +14055,31 @@
 "track": true,
 "url": "https://www.city.edogawa.tokyo.jp/documents/75655/jisshiyoryo.pdf"
 },
+"f5d60acc5063": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "横須賀市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|横須賀市 本文へスキップします。 横須賀市 総合 トップ 検索 メニュー 緊急情報 検索条件を選択 キーワードで検索 ページIDで検索 絞り込みメニュー 横須賀市サイト全体検索 施設情報内検索 イベント情報内検索 報道発表内検索 FAQ内検索 ページID検索 検索の使い方 閉じる 総合案内 福祉・子育て 観光・イベント ビジネス YOKOSUKA PLUS ヨコスカココカラ Living in Yokosuka 文字サイズ 縮小 標準 拡大 色合い変更 標準 青 黄 黒 音声読み上げ Machine Transl",
+"first": "2026-12-18",
+"id": "f5d60acc5063",
+"issued": "2026-12-07",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "追浜浄化センターほか運転管理等業務委託受託事業者選定プロポーザルについて",
+"org": "神奈川県横須賀市",
+"pref": "神奈川県",
+"roster": false,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.yokosuka.kanagawa.jp/6970/houkatsuoshirase.html"
+},
 "f61e7b7d1b3b": {
 "budget": 10000000,
 "cats": [
@@ -10116,6 +14197,31 @@
 "seen": "2026-12-17",
 "track": true,
 "url": "https://www.city.kashiwa.lg.jp/documents/47656/bosyuuyouryou.pdf"
+},
+"fa70b3c3c8ee": {
+"budget": 25469000,
+"cats": [
+"event"
+],
+"city": "大津市",
+"dated": true,
+"due": "2026-12-25",
+"entry": "2026-12-15",
+"excerpt": "/大津市 本文へ Select Language English 한국어 中文(簡体) Português Deutsch Español Go Select your language 行政サービス 届出・手続き 届出・手続きを開く くらし くらしを開く 防災・安全 防災・安全を開く 健康・医療 健康・医療を開く 子育て・教育 子育て・教育を開く 福祉 福祉を開く 環境・まちづくり 環境・まちづくりを開く 観光・文化 観光・文化を開く 市政情報 市政情報を開く 事業者の方へ 事業者の方へを開く 市の組織 市の組織",
+"first": "2026-12-18",
+"id": "fa70b3c3c8ee",
+"issued": "2026-12-02",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【公募型プロポーザル】滋賀県議会議員一般選挙及び大津市議会議員一般選挙に伴う期日前投票所運営業務",
+"org": "滋賀県大津市",
+"pref": "滋賀県",
+"roster": true,
+"seen": "2026-12-18",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.otsu.lg.jp/b/nk/pr/re/74523.html"
 },
 "fab1164270b0": {
 "budget": null,

@@ -18,7 +18,7 @@ SEEN = os.path.join(propo.ROOT, "data", "crawl_seen.json")
 MAX_NEW = 12
 LINK_RE = re.compile(r"プロポーザル|企画提案|企画競争|提案募集|提案公募")
 SKIP_RE = re.compile(r"結果|契約を締結|審査講評|指名競争|一般競争|決定|選定しました|特定しました|終了|締め切りました|締切りました|受付は終了|中止|取消|質問.{0,6}回答|一覧|について知りたい|とは|ガイドライン|要綱|制度")
-DOC_RE = re.compile(r"実施要領|募集要項|募集要領|実施要項|公募要領|説明書|仕様書")
+DOC_RE = re.compile(r"実施要領|募集要項|募集要領|実施要項|公募要領|要領|要項|説明書|公告|公示|仕様書")
 
 
 class Links(HTMLParser):
@@ -100,7 +100,7 @@ def pdf_text(raw):
         return ""
     try:
         r = pypdf.PdfReader(io.BytesIO(raw))
-        return "\n".join((p.extract_text() or "") for p in r.pages[:12])
+        return "\n".join((p.extract_text() or "") for p in r.pages[:20])
     except Exception:
         return ""
 
@@ -111,19 +111,9 @@ def norm_key(org, name):
     return propo.nfkc(org)[-6:] + "|" + s[:18]
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dry", action="store_true")
-    ap.add_argument("--only", default="")
-    ap.add_argument("--max", type=int, default=MAX_NEW)
-    a = ap.parse_args()
-    seeds = json.load(open(SEEDS, encoding="utf-8"))
-    db = propo.load()
-    seen = json.load(open(SEEN, encoding="utf-8")) if os.path.exists(SEEN) else {}
-    known = {norm_key(n["org"], n["name"]) for n in db.values()}
-    today = dt.datetime.now(propo.JST).date()
+def process(sd, a, db, seen, known, today, lock):
     stats = []
-    for sd in seeds:
+    for _ in (0,):
         if a.only and a.only not in sd["city"]:
             continue
         found = new = added = 0
@@ -166,21 +156,24 @@ def main():
                     body = " ".join(dp.text)
                     if dp.h1.strip() and LINK_RE.search(dp.h1):
                         title = re.sub(r"\s+", " ", dp.h1).strip()
-                    m = re.search(r"(更新日|掲載日|公開日|登録日|ページ更新|最終更新)[^0-9令R]{0,12}((?:令和|R)?\s*\d{1,4}\s*年\s*\d{1,2}\s*月\s*\d{1,2}\s*日)", propo.nfkc(body))
+                    m = re.search(r"(更新日|掲載日|公開日|登録日|公告日|公示日|ページ更新|最終更新|ページID)[^0-9令R]{0,12}((?:令和|R)?\s*\d{1,4}\s*年\s*\d{1,2}\s*月\s*\d{1,2}\s*日)", propo.nfkc(body))
                     if m:
                         ds = propo.find_dates(m.group(2), today)
                         issued = ds[0][1] if ds else None
-                    # 実施要領などのPDFを1本だけ読む（上限額・期限はPDF側にあることが多い）
+                    # 実施要領などのPDFを最大2本読む（上限額・期限はPDF側にあることが多い）
+                    npdf = 0
                     for href, t in dp.links:
+                        if npdf >= 2:
+                            break
                         if href and href.lower().split("?")[0].endswith(".pdf") and DOC_RE.search(t):
                             purl = urllib.parse.urljoin(url, href)
                             if urllib.parse.urlsplit(purl).netloc == host and allowed(purl):
+                                npdf += 1
                                 try:
                                     _, praw = get(purl)
                                     body += "\n" + pdf_text(praw)
                                 except Exception:
                                     pass
-                            break
             except Exception:
                 continue
             if issued and issued < today - dt.timedelta(days=120):
@@ -195,11 +188,45 @@ def main():
             last = n["due"] or n["entry"]
             if last and last < today.isoformat():
                 continue  # すでに締切済み
-            known.add(k)
+            with lock:
+                if k in known:
+                    continue
+                known.add(k)
             n["first"], n["src"], n["dated"] = today.isoformat(), "crawl", bool(issued)
             db[n["id"]] = n
             added += 1
         stats.append((sd["city"], "ok", found, added if not a.dry else new))
+    return stats
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--only", default="")
+    ap.add_argument("--max", type=int, default=MAX_NEW)
+    a = ap.parse_args()
+    seeds = json.load(open(SEEDS, encoding="utf-8"))
+    db = propo.load()
+    seen = json.load(open(SEEN, encoding="utf-8")) if os.path.exists(SEEN) else {}
+    known = {norm_key(n["org"], n["name"]) for n in db.values()}
+    today = dt.datetime.now(propo.JST).date()
+    stats = []
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
+    lock = threading.Lock()
+    groups = {}
+    for sd in seeds:
+        groups.setdefault(urllib.parse.urlsplit(sd["url"]).netloc, []).append(sd)
+    def run(group):
+        out = []
+        for sd in group:
+            try:
+                out += process(sd, a, db, seen, known, today, lock)
+            except Exception as ex:
+                out.append((sd["city"], f"失敗 {type(ex).__name__}", 0, 0))
+        return out
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for out in ex.map(run, groups.values()):
+            stats += out
     for s in stats:
         print("{:<8} {:<14} links={:<3} added={}".format(*s))
     if not a.dry:
