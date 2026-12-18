@@ -342,7 +342,7 @@ def item(n, rel=""):
 def cta(rel=""):
     url = CONF.get("signup_url")
     if url:
-        btn = f'<a class="btn" href="{e(url)}">毎朝の新着メールを無料で試す</a>'
+        btn = f'<a class="btn" href="{e(url)}">{e(CONF.get("signup_label") or "毎朝の新着メールを無料で試す")}</a><p class="note" style="margin:10px 0 0">{e(CONF.get("signup_note") or "")}</p>'
     else:
         btn = '<span class="btn" style="opacity:.55">メール配信は準備中です</span>'
     return f"""<div class="box"><b>条件に合う案件だけ、毎朝メールで。</b><p class="note" style="margin:6px 0 14px">分野・地域・上限額・「地域要件なし」などの条件を保存すると、該当する新着プロポーザルを毎朝お届けします。<a href="{rel}pricing.html">料金を見る</a></p>{btn}</div>"""
@@ -369,7 +369,7 @@ document.querySelectorAll('#list .item').forEach(el=>{let ok=(!c||el.dataset.c.s
 ['#fc','#fp','#fb','#fk','#fl'].forEach(s=>q(s).addEventListener('input',f));</script>"""
     body = f"""<section class="hero"><h1>自治体の公募型プロポーザルを、<br>上限額と参加要件つきで毎日一覧に。</h1>
 <p>全国の自治体・官公庁が公告する企画提案（プロポーザル）案件を毎朝収集し、実施要領から<b>提案上限額・提出期限・地域要件・実績要件</b>を自動で抜き出します。Web制作、動画、システム、広報、調査・コンサルなど、提案で勝負する会社のための案件レーダーです。</p>
-<a class="btn" href="#list">募集中の案件を見る</a> <a class="btn ghost" href="pricing.html">毎朝メールで受け取る</a>
+<a class="btn" href="#list">募集中の案件を見る</a> <a class="btn ghost" href="pricing.html">料金を見る</a>
 <div class="stats"><div><b>{len(opens):,}</b>募集中とみられる案件</div><div><b>{len(with_budget):,}</b>うち上限額を抽出できた案件</div><div><b>{yen(total_budget)}</b>上限額の合計</div><div><b>{e(today.isoformat())}</b>最終更新</div></div></section>
 <h2>分野から探す</h2><div class="chips">{chips}</div>
 <h2 id="list">募集中の案件 <small class="note"><span id="cnt">{min(len(opens),400)}</span>件表示</small></h2>
