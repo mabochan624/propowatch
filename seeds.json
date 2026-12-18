@@ -1,0 +1,92 @@
+[
+ {
+  "city": "仙台市",
+  "pref": "宮城県",
+  "url": "https://www.city.sendai.jp/jigyosha/keyaku/jigyosha/proposal/index.html"
+ },
+ {
+  "city": "さいたま市",
+  "pref": "埼玉県",
+  "url": "https://www.city.saitama.lg.jp/005/001/017/012/index.html"
+ },
+ {
+  "city": "千葉市",
+  "pref": "千葉県",
+  "url": "https://www.city.chiba.jp/portal/business/index19/nyusatsujoho/anken/itaku/index.html"
+ },
+ {
+  "city": "横浜市",
+  "pref": "神奈川県",
+  "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/allNewsList.html"
+ },
+ {
+  "city": "川崎市",
+  "pref": "神奈川県",
+  "url": "https://www.city.kawasaki.jp/templates/proposal/0-Curr.html",
+  "any_re": "業務|委託|事業|募集"
+ },
+ {
+  "city": "相模原市",
+  "pref": "神奈川県",
+  "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/index.html"
+ },
+ {
+  "city": "静岡市",
+  "pref": "静岡県",
+  "url": "https://www.city.shizuoka.lg.jp/p000358.html"
+ },
+ {
+  "city": "浜松市",
+  "pref": "静岡県",
+  "url": "https://www.city.hamamatsu.shizuoka.jp/tyotatu/bid/consignment/ippan/index.html"
+ },
+ {
+  "city": "大阪市",
+  "pref": "大阪府",
+  "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/0-Curr.html",
+  "any_re": "業務|委託|事業|募集"
+ },
+ {
+  "city": "神戸市",
+  "pref": "兵庫県",
+  "url": "https://www.city.kobe.lg.jp/a57337/business/recruit/index.html",
+  "any_re": "業務|委託|事業|募集"
+ },
+ {
+  "city": "岡山市",
+  "pref": "岡山県",
+  "url": "https://www.city.okayama.jp/jigyosha/category/5-3-13-1-18-0-0-0-0-0.html",
+  "any_re": "業務|委託|事業|募集"
+ },
+ {
+  "city": "広島市",
+  "pref": "広島県",
+  "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/index.html"
+ },
+ {
+  "city": "広島市",
+  "pref": "広島県",
+  "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1055908/index.html"
+ },
+ {
+  "city": "北九州市",
+  "pref": "福岡県",
+  "url": "https://www.city.kitakyushu.lg.jp/business/menu03_00174.html",
+  "any_re": "業務|委託|事業|募集"
+ },
+ {
+  "city": "福岡市",
+  "pref": "福岡県",
+  "url": "https://www.city.fukuoka.lg.jp/business/keiyaku-kobo/teiankyogi.html"
+ },
+ {
+  "city": "熊本市",
+  "pref": "熊本県",
+  "url": "https://www.city.kumamoto.jp/list04401.html"
+ },
+ {
+  "city": "札幌市",
+  "pref": "北海道",
+  "url": "https://www.city.sapporo.jp/240715.html"
+ }
+]

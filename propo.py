@@ -309,7 +309,7 @@ def page(title, body, path, desc=""):
 <header class="top"><div class="wrap"><a class="logo" href="{rel}index.html">プロポ<span>レーダー</span></a>
 <nav><a href="{rel}index.html#list">新着案件</a><a href="{rel}c/index.html">分野別</a><a href="{rel}p/index.html">都道府県別</a><a href="{rel}pricing.html">料金</a><a href="{rel}about.html">運営・出典</a></nav></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap">出典：<a href="https://www.kkj.go.jp/s/">官公需情報ポータルサイト</a>（中小企業庁）の検索APIを利用しています。掲載内容は自動抽出のため誤りを含む場合があります。応募の際は必ず発注機関の原文をご確認ください。<br>
+<footer><div class="wrap">出典：<a href="https://www.kkj.go.jp/s/">官公需情報ポータルサイト</a>（中小企業庁）の検索API、および各自治体の公式サイトの募集ページ。掲載内容は自動抽出のため誤りを含む場合があります。応募の際は必ず発注機関の原文をご確認ください。<br>
 <a href="{rel}about.html">運営・出典・免責</a> ｜ <a href="{rel}pricing.html">料金</a> ｜ <a href="{rel}legal.html">特定商取引法に基づく表記</a> ｜ © {dt.date.today().year} {e(CONF['brand'])}</div></footer>
 </body></html>"""
     full = os.path.join(SITE, path)
@@ -445,7 +445,7 @@ document.querySelectorAll('#list .item').forEach(el=>{let ok=(!c||el.dataset.c.s
     page("料金｜プロポレーダー", body, "pricing.html", "プロポレーダーの料金。閲覧は無料、毎朝の新着メールは月額制。")
     body = f"""<h1>運営・出典・免責</h1>
 <h2>このサイトについて</h2><p>プロポレーダーは、全国の自治体・官公庁が公告する公募型プロポーザル（企画提案・企画競争）の情報を毎日収集し、応募検討に必要な項目を自動抽出して一覧にするサービスです。収集・抽出・サイト更新はプログラムとAIによって自動で行われています。</p>
-<h2>出典</h2><p>掲載情報は、中小企業庁が運営する<a href="https://www.kkj.go.jp/s/">官公需情報ポータルサイト</a>の検索APIを利用して取得しています。各案件の原文は発注機関のWebサイトに掲載されたもので、当サイトは原文へのリンクと、応募検討のための要点のみを掲載しています。</p>
+<h2>出典</h2><p>掲載情報は、中小企業庁が運営する<a href="https://www.kkj.go.jp/s/">官公需情報ポータルサイト</a>の検索APIと、政令指定都市を中心とする自治体公式サイトの募集一覧ページ（robots.txtを守り、低頻度で巡回）から取得しています。各案件の原文は発注機関のWebサイトに掲載されたもので、当サイトは原文へのリンクと、応募検討のための要点のみを掲載しています。</p>
 <h2>免責</h2><p>上限額・期限・参加要件は機械的に抽出した参考情報であり、正確性・完全性・最新性を保証しません。官公需情報ポータルサイトへの登録は発注機関の公開からおおむね1日後であり、すべての案件が収録されるわけでもありません。応募にあたっては必ず発注機関の原文を確認してください。本サイトの利用により生じた損害について、運営者は責任を負いません。</p>
 <h2>掲載内容の訂正・削除</h2><p>掲載内容に誤りがある場合や削除を希望される発注機関の方は、{e(CONF.get('contact') or '（連絡先は公開準備中）')} までご連絡ください。</p>"""
     page("運営・出典・免責｜プロポレーダー", body, "about.html", "プロポレーダーの運営方針、データの出典、免責事項。")

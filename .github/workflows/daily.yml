@@ -18,12 +18,15 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python propo.py fetch --days 4 --sleep 3
+      - run: pip install -q pypdf
+      - name: 自治体サイトの巡回（失敗しても公開は続行）
+        run: python crawl.py || true
       - run: python propo.py build
       - name: データを保存
         run: |
           git config user.name "propo-radar-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/notices.json
+          git add data/notices.json data/crawl_seen.json
           git diff --cached --quiet || git commit -m "data: $(date -u +%F)"
           git push
       - name: 購読者へ新着メール（Secrets未設定なら何も送らない）
