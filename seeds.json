@@ -92,7 +92,8 @@
  {
   "city": "千代田区",
   "pref": "東京都",
-  "url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/index.html"
+  "url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/index.html",
+  "any_re": "業務|委託|事業"
  },
  {
   "city": "中央区",
@@ -172,7 +173,8 @@
  {
   "city": "荒川区",
   "pref": "東京都",
-  "url": "https://www.city.arakawa.tokyo.jp/jigyousha/nyusatsu/proposal/index.html"
+  "url": "https://www.city.arakawa.tokyo.jp/jigyousha/nyusatsu/boshuu/index.html",
+  "any_re": "業務|委託|事業|募集"
  },
  {
   "city": "板橋区",
