@@ -76,6 +76,18 @@ ERA = {"令和": 2018, "R": 2018, "r": 2018}
 DATE_RE = re.compile(r"(?:(令和|R)\s*(\d{1,2}|元)\s*[年.．/]|(20\d{2})\s*[年/.])?\s*(\d{1,2})\s*[月/.]\s*(\d{1,2})\s*日?")
 
 
+def _wd(y, mo, d):
+    try:
+        return "月火水木金土日"[dt.date(y, mo, d).weekday()]
+    except ValueError:
+        return None
+
+
+NOISE_RE = re.compile(r"プレゼン|ヒアリング|審査|質問|質疑|回答|通知|説明会|開始")
+GAP_RE = re.compile(r"プレゼン|ヒアリング|説明会|開始")
+GAP_WEAK_RE = re.compile(r"プレゼン|ヒアリング|説明会|開始|質問|質疑|審査")
+
+
 def find_dates(s, base, nearest=False):
     """文字列中の日付を (位置, date) で返す。年省略時は基準日以降で最も近い年を採用。"""
     res = []
@@ -92,8 +104,16 @@ def find_dates(s, base, nearest=False):
             if "月" not in m.group(0):
                 continue
             year = base.year
+            wd = re.match(r"\s*\(([月火水木金土日])", s[m.end(): m.end() + 4])
             try:
-                if nearest:  # 掲載日が不明なページ: 基準日に最も近い年とみなす（過去の募集を見分けるため）
+                if wd:  # 曜日が書いてあれば、曜日が合う年を優先する（古い文書の日付を今年と誤認しないため）
+                    ok = [y for y in (base.year - 1, base.year, base.year + 1) if _wd(y, mo, d) == wd.group(1)]
+                else:
+                    ok = []
+                if ok:
+                    fut = [y for y in ok if dt.date(y, mo, d) >= base - dt.timedelta(days=30)]
+                    year = min(ok, key=lambda y: abs((dt.date(y, mo, d) - base).days)) if nearest or not fut else fut[0]
+                elif nearest:  # 掲載日が不明なページ: 基準日に最も近い年とみなす（過去の募集を見分けるため）
                     year = min((base.year - 1, base.year, base.year + 1), key=lambda y: abs((dt.date(y, mo, d) - base).days))
                 elif dt.date(year, mo, d) < base - dt.timedelta(days=30):
                     year += 1
@@ -144,24 +164,68 @@ def extract(rec, back=3, nearest=False):
             break
     # 期限 (参加表明 / 提案書)
     def deadline(strong, weak):
-        for keys in (strong, weak):
+        lo, hi = base - dt.timedelta(days=back), base + dt.timedelta(days=150)
+        tiers = []
+        for keys, gap_re in ((strong, GAP_RE), (weak, GAP_WEAK_RE)):
             cands = []
             for km in re.finditer(keys, flat):
                 win = flat[km.end(): km.end() + 70]
-                ds = [(p, d) for p, d in find_dates(win, base, nearest) if base - dt.timedelta(days=back) <= d <= base + dt.timedelta(days=150)]
-                if not ds or ds[0][0] > 30:
+                ds = [(p, d) for p, d in find_dates(win, base, nearest) if lo <= d <= hi]
+                if not ds or ds[0][0] > 30 or gap_re.search(win[:ds[0][0]]):
                     continue
                 pick = ds[0][1]
                 if len(ds) > 1 and re.search(r"から|~|〜|～|-", win[ds[0][0]: ds[1][0]]) and ds[1][0] - ds[0][0] < 30:
                     pick = ds[1][1]  # 「A から B まで」は終了日を採用
-                cands.append(pick)
-            if cands:
-                return min(cands)
+                # 直前の日付: 日程表が「日付→項目」の順に並ぶ文書では、こちらが正しい期限
+                pre = flat[max(0, km.start() - 48): km.start()]
+                pds = [(p, d) for p, d in find_dates(pre, base, nearest) if lo <= d <= hi]
+                alt = None
+                if pds:
+                    dm = DATE_RE.match(pre, pds[-1][0])
+                    if dm and len(pre) - dm.end() <= 24 and not NOISE_RE.search(pre[dm.end():]):
+                        alt = pds[-1][1]
+                cands.append((km.start(), pick, alt))
+            tiers.append(cands)
+        every = [c for t in tiers for c in t]
+        # 見出しの少し後ろに「提出期限 日付」がある書き方（裏付け専用。単独では採用しない）
+        for km in re.finditer(weak + r".{0,90}?(?:提出|受領|受付)?(?:期限|期間|締切)[^0-9]{0,8}", flat):
+            ds = [(p_, d) for p_, d in find_dates(flat[km.end() - 4: km.end() + 60], base, nearest) if lo <= d <= hi]
+            if ds and ds[0][0] <= 8:
+                pick = ds[0][1]
+                if len(ds) > 1 and re.search(r"から|~|〜|～|-", flat[km.end() - 4:][ds[0][0]: ds[1][0]]) and ds[1][0] - ds[0][0] < 30:
+                    pick = ds[1][1]
+                every.append((km.start(), pick, None))
+        # 「公告日 公告 次の日付」と並んでいれば「日付→項目」の順の日程表
+        anchor = None
+        for am in re.finditer(r"(公告|公示|公募開始|募集開始|手続開始)", flat):
+            pre = flat[max(0, am.start() - 30): am.start()]
+            pd_ = find_dates(pre, base, nearest)
+            nx = find_dates(flat[am.end(): am.end() + 22], base, nearest)
+            if pd_ and nx and pd_[-1][1] == base and nx[0][0] <= 2 and nx[0][1] != base:
+                dm = DATE_RE.match(pre, pd_[-1][0])
+                if dm and len(pre) - dm.end() <= 5:
+                    anchor = am.start()
+                    break
+        if anchor is None:  # 表の見出しが「日程｜内容」の順で、直後が日付
+            hm = re.search(r"(日程|日時|期日|年月日|月日)等?(内容|項目|事項|摘要)(?=(令和|R)?\d)", flat)
+            if hm and find_dates(flat[hm.end(): hm.end() + 14], base, nearest):
+                anchor = hm.start()
+        for cands in tiers:
+            out = []
+            for pos, pick, alt in cands:
+                if alt and alt != pick:
+                    sup = lambda d: any(q != pos and pk == d for q, pk, _ in every)
+                    if (anchor is not None and 0 < pos - anchor < 700) or (sup(alt) and not sup(pick)):
+                        pick = alt
+                out.append(pick)
+            if out:
+                return min(out)
         return None
     entry = deadline(r"参加(表明|申込|申請|意向申出|意思表明)書?(等|類)?(の)?(提出|受付)?(期限|締切|締め切り|〆切)",
                      r"参加(表明|申込|申請|意向申出|意思表明)書?(等|類)?(の)?(提出|受付)(期間|日)?")
-    prop = deadline(r"提案書(等|類)?(の)?(提出|受付)?(期限|締切|締め切り|〆切|終了)",
-                    r"提案書(等|類)?(の)?(提出|受付)(期間|日)?")
+    doc = r"(?:提案書|企画書)(等|類)?(及び見積書|・見積書)?(の)?"
+    prop = deadline(doc + r"(提出|受付|受領)?(期限|締切|締め切り|〆切|終了)",
+                    doc + r"(提出|受付|受領)(期間|日)?")
     if entry and prop and entry > prop:
         entry = None
     # 要件フラグ
