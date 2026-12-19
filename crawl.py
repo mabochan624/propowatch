@@ -105,6 +105,76 @@ def pdf_text(raw):
         return ""
 
 
+JUNK_RE = re.compile(r"案件$|案件情報$|プロポーザル情報$|発注情報$|等情報$|^契約・入札|公募関係|事業者向け情報|募集中のプロポーザル|に募集したプロポーザル|実施案件$|実施しました|審査委員会$|^様式|\((ワード|エクセル|PDF|Word|Excel)|^入札・契約|契約の締結|課の企画提案$|募集終了|平成\d+年度|令和元年度")
+GEN_RE = re.compile(r"提出期限|提出締切|提出期間|受付期間|受付期限|募集期間|応募期間|申込期限|申込期間|申込締切|応募締切|締切日")
+
+
+def fetch_detail(url, text, host, today):
+    """個別ページ(と実施要領PDF最大2本)を読み、(件名, 本文, 掲載日) を返す。"""
+    ctype, raw = get(url)
+    body, title, issued = "", text, None
+    if "pdf" in ctype or url.lower().endswith(".pdf"):
+        return title, pdf_text(raw), None
+    dp = Links(); dp.feed(decode(raw, ctype))
+    body = " ".join(dp.text)
+    if dp.h1.strip() and LINK_RE.search(dp.h1):
+        title = re.sub(r"\s+", " ", dp.h1).strip()
+    m = re.search(r"(更新日|掲載日|公開日|登録日|公告日|公示日|ページ更新|最終更新|ページID)[^0-9令R]{0,12}((?:令和|R)?\s*\d{1,4}\s*年\s*\d{1,2}\s*月\s*\d{1,2}\s*日)", propo.nfkc(body))
+    if m:
+        ds = propo.find_dates(m.group(2), today)
+        issued = ds[0][1] if ds else None
+    npdf = 0  # 上限額・期限はPDF側にあることが多い
+    for href, t in dp.links:
+        if npdf >= 2:
+            break
+        if href and href.lower().split("?")[0].endswith(".pdf") and DOC_RE.search(t):
+            purl = urllib.parse.urljoin(url, href)
+            if urllib.parse.urlsplit(purl).netloc == host and allowed(purl):
+                npdf += 1
+                try:
+                    _, praw = get(purl)
+                    body += "\n" + pdf_text(praw)
+                except Exception:
+                    pass
+    return title, body, issued
+
+
+def build(url, text, host, sd, today, strict=False):
+    """1件を取得して抽出する。募集中と判断できないもの（一覧ページ・結果・締切済み）は None。"""
+    try:
+        if not allowed(url):
+            return None
+        title, body, issued = fetch_detail(url, text, host, today)
+    except Exception:
+        if strict:
+            raise  # 再点検では、取得失敗を「募集終了」と取り違えない
+        return None
+    if issued and issued < today - dt.timedelta(days=120):
+        return None
+    if JUNK_RE.search(propo.nfkc(title)) or SKIP_RE.search(title):
+        return None
+    rec = {"Key": url, "ExternalDocumentURI": url, "ProjectName": title, "ProjectDescription": body[:60000],
+           "OrganizationName": sd["pref"] + sd["city"], "PrefectureName": sd["pref"], "CityName": sd["city"],
+           "CftIssueDate": (issued or today).isoformat(), "Date": today.isoformat()}
+    # 過去の募集を見分けるため、期限は約2年前まで遡って拾う
+    n = propo.extract(rec, back=800, nearest=not issued)
+    if n["kind"] != "open":
+        return None
+    last = n["due"] or n["entry"]
+    if last and last < today.isoformat():
+        return None  # すでに締切済み
+    if not last:
+        # 提案書の期限が読めないとき: 何らかの期限・期間の日付がすべて過去なら締切済みとみなす
+        flat = re.sub(r"\s+", "", propo.nfkc(body[:60000]))
+        gen = []
+        for km in GEN_RE.finditer(flat):
+            gen += [d for p, d in propo.find_dates(flat[km.end(): km.end() + 70], today, True) if p <= 30]
+        if gen and max(gen) < today:
+            return None
+    n["src"], n["dated"] = "crawl", bool(issued)
+    return n
+
+
 def norm_key(org, name):
     s = propo.nfkc(name)
     s = re.sub(r"[\s【】「」『』()（）\[\]・,、。:：|｜\-]|令和\d+年度?|について|の実施|に係る|公募型|プロポーザル|募集|します|のお知らせ", "", s)
@@ -144,65 +214,58 @@ def process(sd, a, db, seen, known, today, lock):
                 break
             new += 1
             seen[url] = today.isoformat()
-            try:
-                if not allowed(url):
-                    continue
-                ctype, raw = get(url)
-                body, title, issued = "", text, None
-                if "pdf" in ctype or url.lower().endswith(".pdf"):
-                    body = pdf_text(raw)
-                else:
-                    dp = Links(); dp.feed(decode(raw, ctype))
-                    body = " ".join(dp.text)
-                    if dp.h1.strip() and LINK_RE.search(dp.h1):
-                        title = re.sub(r"\s+", " ", dp.h1).strip()
-                    m = re.search(r"(更新日|掲載日|公開日|登録日|公告日|公示日|ページ更新|最終更新|ページID)[^0-9令R]{0,12}((?:令和|R)?\s*\d{1,4}\s*年\s*\d{1,2}\s*月\s*\d{1,2}\s*日)", propo.nfkc(body))
-                    if m:
-                        ds = propo.find_dates(m.group(2), today)
-                        issued = ds[0][1] if ds else None
-                    # 実施要領などのPDFを最大2本読む（上限額・期限はPDF側にあることが多い）
-                    npdf = 0
-                    for href, t in dp.links:
-                        if npdf >= 2:
-                            break
-                        if href and href.lower().split("?")[0].endswith(".pdf") and DOC_RE.search(t):
-                            purl = urllib.parse.urljoin(url, href)
-                            if urllib.parse.urlsplit(purl).netloc == host and allowed(purl):
-                                npdf += 1
-                                try:
-                                    _, praw = get(purl)
-                                    body += "\n" + pdf_text(praw)
-                                except Exception:
-                                    pass
-            except Exception:
+            n = build(url, text, host, sd, today)
+            if not n:
                 continue
-            if issued and issued < today - dt.timedelta(days=120):
-                continue
-            rec = {"Key": url, "ExternalDocumentURI": url, "ProjectName": title, "ProjectDescription": body[:60000],
-                   "OrganizationName": sd["pref"] + sd["city"], "PrefectureName": sd["pref"], "CityName": sd["city"],
-                   "CftIssueDate": (issued or today).isoformat(), "Date": today.isoformat()}
-            n = propo.extract(rec)
             k = norm_key(n["org"], n["name"])
-            if k in known or n["kind"] != "open":
-                continue
-            last = n["due"] or n["entry"]
-            if last and last < today.isoformat():
-                continue  # すでに締切済み
             with lock:
                 if k in known:
                     continue
                 known.add(k)
-            n["first"], n["src"], n["dated"] = today.isoformat(), "crawl", bool(issued)
+            n["first"] = today.isoformat()
             db[n["id"]] = n
             added += 1
         stats.append((sd["city"], "ok", found, added if not a.dry else new))
     return stats
+
+def recheck(db, today):
+    """収録済みの巡回分を取り直して再判定する。募集中と判断できなくなったものは削除。"""
+    from concurrent.futures import ThreadPoolExecutor
+    groups = {}
+    for n in db.values():
+        if n.get("src") == "crawl":
+            groups.setdefault(urllib.parse.urlsplit(n["url"]).netloc, []).append(n)
+    def run(items):
+        out = []
+        for old in items:
+            sd = {"pref": old["pref"], "city": old["city"]}
+            try:
+                n = build(old["url"], old["name"], urllib.parse.urlsplit(old["url"]).netloc, sd, today, strict=True)
+            except Exception:
+                n = old  # 取得できなかったものは現状維持
+            out.append((old, n))
+        return out
+    kept = dropped = 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for out in ex.map(run, groups.values()):
+            for old, n in out:
+                if n is None:
+                    del db[old["id"]]; dropped += 1
+                else:
+                    n["first"] = old.get("first", old["issued"])
+                    if not n["dated"]:
+                        n["issued"], n["seen"] = old["issued"], old["seen"]
+                    db[old["id"]] = n; kept += 1
+    json.dump(db, open(propo.DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    print(f"recheck kept={kept} dropped={dropped} total={len(db)}")
+
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--only", default="")
     ap.add_argument("--max", type=int, default=MAX_NEW)
+    ap.add_argument("--recheck", action="store_true", help="収録済みの巡回分を取り直し、締切済み・一覧ページを取り除く")
     a = ap.parse_args()
     seeds = json.load(open(SEEDS, encoding="utf-8"))
     db = propo.load()
@@ -210,6 +273,8 @@ def main():
     known = {norm_key(n["org"], n["name"]) for n in db.values()}
     today = dt.datetime.now(propo.JST).date()
     stats = []
+    if a.recheck:
+        return recheck(db, today)
     import threading
     from concurrent.futures import ThreadPoolExecutor
     lock = threading.Lock()

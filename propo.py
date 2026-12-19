@@ -76,7 +76,7 @@ ERA = {"令和": 2018, "R": 2018, "r": 2018}
 DATE_RE = re.compile(r"(?:(令和|R)\s*(\d{1,2}|元)\s*[年.．/]|(20\d{2})\s*[年/.])?\s*(\d{1,2})\s*[月/.]\s*(\d{1,2})\s*日?")
 
 
-def find_dates(s, base):
+def find_dates(s, base, nearest=False):
     """文字列中の日付を (位置, date) で返す。年省略時は基準日以降で最も近い年を採用。"""
     res = []
     for m in DATE_RE.finditer(s):
@@ -93,7 +93,9 @@ def find_dates(s, base):
                 continue
             year = base.year
             try:
-                if dt.date(year, mo, d) < base - dt.timedelta(days=30):
+                if nearest:  # 掲載日が不明なページ: 基準日に最も近い年とみなす（過去の募集を見分けるため）
+                    year = min((base.year - 1, base.year, base.year + 1), key=lambda y: abs((dt.date(y, mo, d) - base).days))
+                elif dt.date(year, mo, d) < base - dt.timedelta(days=30):
                     year += 1
             except ValueError:
                 continue
@@ -105,12 +107,13 @@ def find_dates(s, base):
 
 
 AMT_RE = re.compile(
-    r"(上限額|上限金額|上限価格|限度額|予定価格|予算額|予算規模|予算上限|委託料|委託金額|事業費|契約金額の上限|提案価格の上限|見積.{0,4}上限)"
-    r"[^0-9０-９]{0,40}?(?:金\s*)?([0-9][0-9,]*(?:\.[0-9]+)?)\s*(百万円|万円|千円|円)")
+    r"(上限額|上限金額|上限価格|限度額|予定価格|予算額|予算規模|予算上限|委託料|委託金額|事業費|契約金額の上限|提案価格の上限|見積.{0,4}上限|参考見積額|概算業務価格|概算予定価格|規模\(.{0,12}上限\))"
+    r"(?:\d年目|令和\d{1,2}年度)?[^0-9０-９]{0,40}?(?:金\s*|約\s*)?([0-9][0-9,]*(?:\.[0-9]+)?)\s*(百万円|万円|千円|円)")
 UNIT = {"円": 1, "千円": 1000, "万円": 10000, "百万円": 1000000}
 
 
-def extract(rec):
+def extract(rec, back=3, nearest=False):
+    """back: 基準日より何日前までの期限を拾うか。巡回分は過去の募集を落とすため大きくする。"""
     name = nfkc(rec.get("ProjectName", "")).strip()
     desc = nfkc(rec.get("ProjectDescription", ""))
     desc = re.sub(r"[ \t　]+", " ", desc)
@@ -145,7 +148,7 @@ def extract(rec):
             cands = []
             for km in re.finditer(keys, flat):
                 win = flat[km.end(): km.end() + 70]
-                ds = [(p, d) for p, d in find_dates(win, base) if base - dt.timedelta(days=3) <= d <= base + dt.timedelta(days=150)]
+                ds = [(p, d) for p, d in find_dates(win, base, nearest) if base - dt.timedelta(days=back) <= d <= base + dt.timedelta(days=150)]
                 if not ds or ds[0][0] > 30:
                     continue
                 pick = ds[0][1]
@@ -155,10 +158,10 @@ def extract(rec):
             if cands:
                 return min(cands)
         return None
-    entry = deadline(r"参加(表明|申込|申請|意向申出)書?(等|類)?(の)?(提出|受付)?(期限|締切|〆切)",
-                     r"参加(表明|申込|申請|意向申出)書?(等|類)?(の)?(提出|受付)(期間|日)?")
-    prop = deadline(r"提案書(等|類)?(の)?(提出|受付)?(期限|締切|〆切|終了)",
-                    r"提案書(等|類)?(の)?(提出|受付)(期間|日)")
+    entry = deadline(r"参加(表明|申込|申請|意向申出|意思表明)書?(等|類)?(の)?(提出|受付)?(期限|締切|締め切り|〆切)",
+                     r"参加(表明|申込|申請|意向申出|意思表明)書?(等|類)?(の)?(提出|受付)(期間|日)?")
+    prop = deadline(r"提案書(等|類)?(の)?(提出|受付)?(期限|締切|締め切り|〆切|終了)",
+                    r"提案書(等|類)?(の)?(提出|受付)(期間|日)?")
     if entry and prop and entry > prop:
         entry = None
     # 要件フラグ
