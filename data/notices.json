@@ -69,7 +69,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/muryou.html"
@@ -164,7 +164,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/isogo/R9kohoisogoproposal.html"
@@ -262,7 +262,7 @@
 "org": "兵庫県尼崎市",
 "pref": "兵庫県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.amagasaki.hyogo.jp/sangyo/zigyousya/co_bosyu/1044651.html"
@@ -287,7 +287,7 @@
 "org": "熊本県熊本市",
 "pref": "熊本県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kumamoto.jp/kiji00373856/index.html"
@@ -406,7 +406,7 @@
 "org": "東京都品川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012717.html"
@@ -596,7 +596,7 @@
 "org": "山形県山形市",
 "pref": "山形県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/1013539/1019266.html"
@@ -767,7 +767,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a64051/kanko/jigyoshaboshu/202612/202612.html"
@@ -792,7 +792,7 @@
 "org": "神奈川県川崎市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kawasaki.jp/templates/proposal/530/0000192075.html"
@@ -886,7 +886,7 @@
 "org": "東京都渋谷区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.shibuya.tokyo.jp/jigyosha/proposal/proposal/shibuya-ohline-eikaiwa8.html"
@@ -913,31 +913,6 @@
 "seen": "2026-12-04",
 "track": false,
 "url": "https://www.uitec.jeed.go.jp/topics/tender/ka7cok0000005u3v-att/1204-002.pdf"
-},
-"13c23294ed1c": {
-"budget": null,
-"cats": [
-"research"
-],
-"city": "京都市",
-"dated": false,
-"due": "2027-03-19",
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "13c23294ed1c",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "「京都市中央卸売市場第二市場と畜機器等の中長期保全計画策定業務委託」に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000350247.html"
 },
 "1490df47a67d": {
 "budget": 26199156,
@@ -1057,31 +1032,6 @@
 "track": true,
 "url": "https://www.city.sumida.lg.jp/sangyo_jigyosya/keiyaku_nyuusatu/proposal/proposal_bosyuu/sanazusekkei.files/3youryou.pdf"
 },
-"15f7713e570d": {
-"budget": 8000000,
-"cats": [
-"research"
-],
-"city": "山形市",
-"dated": true,
-"due": null,
-"entry": null,
-"excerpt": "|山形市公式ホームページ エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 山形市の魅力 お気に入り サイトマップ Foreign language 閲覧支援ツール 文字サイズ・配色の変更 人生のできごと 妊娠・出産 子育て 小・中学校 就職・退職 結婚・離婚 引越し・住まい 福祉・介護 ご不幸 ピックアップ情報 いざというときに 防災情報 休日・夜間の診療案内 窓口待合状況 各種相談 ごみ・リサイクル ふるさと納税 よくある質問 メールマガジン 電子申請 オープンデータ オンラインサービス ",
-"first": "2026-12-18",
-"id": "15f7713e570d",
-"issued": "2026-11-06",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "山形市避難所等環境整備計画策定業務委託に係る公募型プロポーザルの実施について",
-"org": "山形県山形市",
-"pref": "山形県",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/1013539/1016166.html"
-},
 "1606c95a8542": {
 "budget": 618255000,
 "cats": [
@@ -1149,7 +1099,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/asahi/R9kohoasahiproposal.html"
@@ -1245,7 +1195,7 @@
 "org": "青森県八戸市",
 "pref": "青森県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hachinohe.aomori.jp/jigyoshamuke/nyusatsu_keiyaku/kobojoho/26862.html"
@@ -1437,7 +1387,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/keizai/kikaku-gekouhou.html"
@@ -1518,31 +1468,6 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/konohana/0000615457.html"
 },
-"1d1391a171d1": {
-"budget": 8580000,
-"cats": [
-"web"
-],
-"city": "松山市",
-"dated": true,
-"due": null,
-"entry": null,
-"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
-"first": "2026-12-18",
-"id": "1d1391a171d1",
-"issued": "2026-10-28",
-"jv": true,
-"kind": "open",
-"local": false,
-"name": "松山市都市計画マスタープラン及び松山市立地適正化計画改定業務委託(公募型プロポーザル方式)(都市・交通計画課)",
-"org": "愛媛県松山市",
-"pref": "愛媛県",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/ToshimasuRitteki2.html"
-},
 "1df4d07845b8": {
 "budget": null,
 "cats": [
@@ -1614,31 +1539,6 @@
 "seen": "2026-11-05",
 "track": false,
 "url": "https://www.pref.chiba.lg.jp/shoji/nyuu-kei/buppin-itaku/sennmonhattatsur8.html"
-},
-"1e247356e201": {
-"budget": null,
-"cats": [
-"event"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "1e247356e201",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "「伝統産業技術後継者マッチング事業」企画・運営業務委託に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000352673.html"
 },
 "1f26e3b4f232": {
 "budget": null,
@@ -1942,7 +1842,7 @@
 "org": "長野県長野市",
 "pref": "長野県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.nagano.nagano.jp/n116000/contents/p106177.html"
@@ -2015,7 +1915,7 @@
 "org": "広島県広島市",
 "pref": "広島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055458.html"
@@ -2132,7 +2032,7 @@
 "org": "広島県広島市",
 "pref": "広島県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055566.html"
@@ -2208,31 +2108,6 @@
 "track": false,
 "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/048/823/bosyuuyoukou2026.zip"
 },
-"284aaeac1980": {
-"budget": null,
-"cats": [
-"other"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-19",
-"id": "284aaeac1980",
-"issued": "2026-12-19",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "令和8年度京都市中央卸売市場第二市場警備業務委託に係る公募型プロポーザルの応募について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000336833.html"
-},
 "29453411b236": {
 "budget": null,
 "cats": [
@@ -2253,7 +2128,7 @@
 "org": "東京都練馬区",
 "pref": "東京都",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/nounogakkokanriunei.html"
@@ -2278,7 +2153,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a84526/minkankeihatsu.html"
@@ -2306,56 +2181,6 @@
 "track": false,
 "url": "https://www.city.kuroishi.aomori.jp/shisei/nyusatsu/files/madoguchi_system_youryou.pdf"
 },
-"29e0e746700e": {
-"budget": null,
-"cats": [
-"pr"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-19",
-"id": "29e0e746700e",
-"issued": "2026-12-19",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "令和8年度京都食肉市場ブランドPR業務に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000337306.html"
-},
-"29e75491a461": {
-"budget": null,
-"cats": [
-"event"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "29e75491a461",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "「京もの担い手育成事業」企画・運営業務委託に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000352058.html"
-},
 "2a19ba206ea6": {
 "budget": 20328000,
 "cats": [
@@ -2376,7 +2201,7 @@
 "org": "神奈川県横須賀市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokosuka.kanagawa.jp/3910/kosodatehl/20261119.html"
@@ -2401,7 +2226,7 @@
 "org": "和歌山県和歌山市",
 "pref": "和歌山県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.wakayama.wakayama.jp/jigyou/1009212/1052574.html"
@@ -2426,7 +2251,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a32986/kosodate/shuugyoshienboshu.html"
@@ -2487,7 +2312,7 @@
 "city": "荒川区",
 "dated": true,
 "due": null,
-"entry": "2027-01-04",
+"entry": "2026-12-22",
 "excerpt": "/荒川区公式サイト 本文へスキップします。 荒川区 緊急情報 救急・防災 救急・防災 サポート・ Language サポート・ Language 文字サイズ・色合い変更 音声読み上げ ふりがなON Multilingual やさしい日本語ON 閉じる 情報が見つからない時は 探す 探す キーワードから探す 検索の方法 ページIDから探す ページID検索とは 分類から探す 便利ナビ 閉じる 防災・防犯・安全 閉じる 子育て・教育 閉じる 暮らし 閉じる 福祉・健康・医療 閉じる 環境・まちづくり 閉じる ビジネス・産",
 "first": "2026-12-19",
 "id": "2c0a2ae6a201",
@@ -2499,7 +2324,7 @@
 "org": "東京都荒川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.arakawa.tokyo.jp/a048/gakumu/r9kurabuproposal.html"
@@ -2529,31 +2354,6 @@
 "track": true,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/minato/0000669874.html"
 },
-"2dfa447b9433": {
-"budget": null,
-"cats": [
-"system"
-],
-"city": "目黒区",
-"dated": true,
-"due": "2027-01-07",
-"entry": "2026-11-19",
-"excerpt": "| 目黒区 本文へスキップします。 閲覧支援 Foreign Languages 緊急 情報 救急 知りたい情報が見つからないときは 検索 緊急情報 閲覧支援 文字サイズ・色合い変更 音声読み上げ ふりがな表示 Foreign Languages 外国人の方へ(For Foreign Residents) English 简体中文 繁體中文 한국어 すべての言語 検索メニュー キーワードから探す 検索方法 ページIDから探す ページID検索とは 分類から探す 開く 防災・安全 防災・安全 くらし・手続き くらし・手",
-"first": "2026-12-18",
-"id": "2dfa447b9433",
-"issued": "2026-11-06",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "「人事業務委託」の事業者を公募型プロポーザル方式により公募します",
-"org": "東京都目黒区",
-"pref": "東京都",
-"roster": true,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.meguro.tokyo.jp/jinji/shigoto/nyuusatsu/jinjiitaku2.html"
-},
 "2e002ae0f121": {
 "budget": null,
 "cats": [
@@ -2574,7 +2374,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kobe.lg.jp/a06586/facility2027.html"
@@ -2586,7 +2386,7 @@
 ],
 "city": "川崎市",
 "dated": true,
-"due": "2027-01-29",
+"due": "2027-01-15",
 "entry": "2026-11-27",
 "excerpt": "川崎市 : 共通メニューなどをスキップして本文へ トップ 検索 Language 閉じる Machine Translation English 中文簡体 中文繁體 한글 Português Español Filipino Tiếng Việt やさしい 日本語 元に戻す がいこくじんのかたへ 閉じる よくある質問 FAQ AIチャットボット 外部リンク オンライン手続 ほか 閉じる オンライン手続 かわさき ネットdeスマート ふれあいネット 公共施設利用予約 外部リンク 粗大ごみ受付 外部リンク 閉じる メニ",
 "first": "2026-12-18",
@@ -2599,7 +2399,7 @@
 "org": "神奈川県川崎市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kawasaki.jp/templates/proposal/300/0000191484.html"
@@ -2647,7 +2447,7 @@
 "org": "神奈川県相模原市",
 "pref": "神奈川県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1035161.html"
@@ -2718,7 +2518,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kankyo/2027Sakaejurin.html"
@@ -2812,7 +2612,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/midori/midori_yorisoikoubo.html"
@@ -2860,7 +2660,7 @@
 "org": "東京都荒川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.arakawa.tokyo.jp/a001/seikatsu/jinkendanjo/r8proposal.html"
@@ -2908,7 +2708,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a64411/r8ninteikensyu.html"
@@ -2957,7 +2757,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/keizai/digital.html"
@@ -2982,7 +2782,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/gesui/geten27yokohama.html"
@@ -3007,7 +2807,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a60186/ijikanri_202612bosyu.html"
@@ -3111,7 +2911,7 @@
 ],
 "city": "横須賀市",
 "dated": true,
-"due": null,
+"due": "2027-01-18",
 "entry": "2026-12-28",
 "excerpt": "国際コミュニケーション能力育成事業 横須賀市立小学校、中学校、高等学校等 ALT外国語指導助手派遣業務事業者選定について|横須賀市 本文へスキップします。 横須賀市 総合 トップ 検索 メニュー 緊急情報 検索条件を選択 キーワードで検索 ページIDで検索 絞り込みメニュー 横須賀市サイト全体検索 施設情報内検索 イベント情報内検索 報道発表内検索 FAQ内検索 ページID検索 検索の使い方 閉じる 総合案内 福祉・子育て 観光・イベント ビジネス YOKOSUKA PLUS ヨコスカココカラ Living in ",
 "first": "2026-12-18",
@@ -3124,7 +2924,7 @@
 "org": "神奈川県横須賀市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokosuka.kanagawa.jp/8310/alt/documents/1219.html"
@@ -3198,7 +2998,7 @@
 "org": "東京都千代田区",
 "pref": "東京都",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/20261214.html"
@@ -3294,7 +3094,7 @@
 "org": "福島県いわき市",
 "pref": "福島県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.iwaki.lg.jp/www/contents/1796085909538/index.html"
@@ -3483,7 +3283,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a57667/20261211.html"
@@ -3604,7 +3404,7 @@
 "org": "鹿児島県鹿児島市",
 "pref": "鹿児島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shiseikouhou2027.html"
@@ -3629,35 +3429,10 @@
 "org": "滋賀県大津市",
 "pref": "滋賀県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.otsu.lg.jp/b/nk/pr/re/78448.html"
-},
-"42c52e433a68": {
-"budget": null,
-"cats": [
-"research"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-19",
-"id": "42c52e433a68",
-"issued": "2026-12-19",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "令和8年度「Adventure KYOTO」推進に向けた市場調査及び戦略策定業務に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000351002.html"
 },
 "42ce138690bd": {
 "budget": 1710000,
@@ -3679,7 +3454,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a64411/gakudouriyouryoukoubo2026.html"
@@ -3892,7 +3667,7 @@
 "org": "熊本県熊本市",
 "pref": "熊本県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kumamoto.jp/kiji00354591/index.html"
@@ -3965,7 +3740,7 @@
 "org": "東京都目黒区",
 "pref": "東京都",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.meguro.tokyo.jp/chiikihoken/shigoto/nyuusatsu/boshihokenkyufu.html"
@@ -3990,7 +3765,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a60186/kanrijimusyo_202612bosyu.html"
@@ -4178,7 +3953,7 @@
 "org": "福島県いわき市",
 "pref": "福島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.iwaki.lg.jp/www/contents/1793772744415/index.html"
@@ -4300,7 +4075,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kodomo/r9fostering.html"
@@ -4563,7 +4338,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kobe.lg.jp/a69673/807227526521.html"
@@ -4705,7 +4480,7 @@
 "org": "神奈川県川崎市",
 "pref": "神奈川県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kawasaki.jp/templates/proposal/450/0000191821.html"
@@ -4916,7 +4691,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kobe.lg.jp/a06667/proposal/kakarityou_2026.html"
@@ -5012,7 +4787,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a98228/kakarichoshoninmaekenshu2026proposal.html"
@@ -5085,7 +4860,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kobe.lg.jp/a06586/20271218.html"
@@ -5329,7 +5104,7 @@
 "org": "兵庫県西宮市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/jinzaiyosei-kikaku.html"
@@ -5471,7 +5246,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/byoin/2026ijiitaku_2.html"
@@ -5520,7 +5295,7 @@
 "org": "福島県いわき市",
 "pref": "福島県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.iwaki.lg.jp/www/contents/1794180792430/index.html"
@@ -5664,7 +5439,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/koutuu/wrappingEVBus2027.html"
@@ -5689,7 +5464,7 @@
 "org": "広島県広島市",
 "pref": "広島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1054240.html"
@@ -5714,7 +5489,7 @@
 "org": "熊本県熊本市",
 "pref": "熊本県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kumamoto.jp/kiji00374141/index.html"
@@ -5727,7 +5502,7 @@
 "city": "横浜市",
 "dated": true,
 "due": null,
-"entry": "2027-01-06",
+"entry": "2026-12-25",
 "excerpt": "横浜市 日本語 English 简体中文 繁體中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย िन्दी Tiếng Việt Melayu Русский Filipino عربي Український Català Ελληνικά Čeština Dansk Türkçe Norsk Magyar Suomi Български فارسی Język polski اردو न",
 "first": "2026-12-18",
 "id": "699e7e20ad7d",
@@ -5739,7 +5514,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kyoiku/kodomofloorivent.html"
@@ -5788,7 +5563,7 @@
 "org": "兵庫県西宮市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/R9ALT.html"
@@ -5836,7 +5611,7 @@
 "org": "高知県高知市",
 "pref": "高知県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kochi.kochi.jp/soshiki/15/proposal.html"
@@ -6055,7 +5830,7 @@
 "org": "東京都品川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012714.html"
@@ -6197,7 +5972,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a32986/saikennkaisyu.html"
@@ -6314,7 +6089,7 @@
 "org": "広島県広島市",
 "pref": "広島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1055908/1055902.html"
@@ -6411,7 +6186,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/seisaku/r9citypromo.html"
@@ -6436,7 +6211,7 @@
 "org": "島根県松江市",
 "pref": "島根県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.matsue.lg.jp/boshuu/27002.html"
@@ -6461,7 +6236,7 @@
 "org": "東京都荒川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.arakawa.tokyo.jp/a020/sangyou/r8sangyounabipuropo.html"
@@ -6486,7 +6261,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a36279/bosai/shinrinseibi/shinrintaiken.html"
@@ -6536,7 +6311,7 @@
 "org": "東京都杉並区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.suginami.tokyo.jp/s092/30661.html"
@@ -6701,7 +6476,7 @@
 "org": "東京都練馬区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/madukuribosyu.html"
@@ -6751,7 +6526,7 @@
 "org": "兵庫県尼崎市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.amagasaki.hyogo.jp/sangyo/zigyousya/co_bosyu/1035189.html"
@@ -6801,7 +6576,7 @@
 "org": "東京都千代田区",
 "pref": "東京都",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/20261210.html"
@@ -7017,7 +6792,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a95295/2026koubo.html"
@@ -7092,7 +6867,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a22215/shise/senkyo/oshirase/goudoukijitumae.html"
@@ -7163,7 +6938,7 @@
 "org": "広島県広島市",
 "pref": "広島県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055129.html"
@@ -7189,7 +6964,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/nishi/kohoyokohamanishiku.html"
@@ -7214,7 +6989,7 @@
 "org": "東京都荒川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.arakawa.tokyo.jp/a024/kankyou/kankyokihonkeikaku/koubo.html"
@@ -7377,7 +7152,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a26843/202612_houchijitenshataisaku.html"
@@ -7402,7 +7177,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/kakei.html"
@@ -7476,7 +7251,7 @@
 "org": "広島県広島市",
 "pref": "広島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055074.html"
@@ -7501,7 +7276,7 @@
 "org": "東京都世田谷区",
 "pref": "東京都",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/02027/37646.html"
@@ -7601,7 +7376,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a95295/gyakutaikoubo.html"
@@ -7651,7 +7426,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/seisaku/09r_media.html"
@@ -7722,7 +7497,7 @@
 "org": "長崎県佐世保市",
 "pref": "長崎県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.sasebo.lg.jp/zaimu/shikei/r8_lease_back_etc.html"
@@ -7793,7 +7568,7 @@
 "org": "奈良県奈良市",
 "pref": "奈良県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.nara.lg.jp/soshiki/4/276410.html"
@@ -7915,7 +7690,7 @@
 "org": "奈良県奈良市",
 "pref": "奈良県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.nara.lg.jp/site/shingikai/10048.html"
@@ -7940,7 +7715,7 @@
 "org": "広島県福山市",
 "pref": "広島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.fukuyama.hiroshima.jp/soshiki/miraikansecchi/405651.html"
@@ -8133,7 +7908,7 @@
 "org": "東京都品川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012658.html"
@@ -8323,7 +8098,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/green/desk.html"
@@ -8372,7 +8147,7 @@
 "org": "福岡県福岡市",
 "pref": "福岡県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.fukuoka.lg.jp/jonanku/kikaku/r8jounannku_tyuusyajou_koubo.html"
@@ -8421,7 +8196,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/senkyo/r9touitsukeihatu.html"
@@ -8471,7 +8246,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/kunren.html"
@@ -8496,7 +8271,7 @@
 "org": "兵庫県尼崎市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.amagasaki.hyogo.jp/sangyo/zigyousya/co_bosyu/1044696.html"
@@ -8549,31 +8324,6 @@
 "track": true,
 "url": "https://www.city.masuda.lg.jp/material/files/group/15/812091.pdf"
 },
-"a36e1f5ca6f3": {
-"budget": null,
-"cats": [
-"other"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "a36e1f5ca6f3",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "青少年向け観光教材の制作に関する業務委託に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000354106.html"
-},
 "a3c5f2c49239": {
 "budget": 3600000,
 "cats": [
@@ -8617,7 +8367,7 @@
 "org": "東京都品川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012669.html"
@@ -8667,7 +8417,7 @@
 "org": "静岡県浜松市",
 "pref": "静岡県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hamamatsu.shizuoka.jp/shisetsu/bid/koukoku614.html"
@@ -8790,7 +8540,7 @@
 "org": "山形県山形市",
 "pref": "山形県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/nyusatsu/1006744/1008055/1019626.html"
@@ -8815,7 +8565,7 @@
 "org": "神奈川県横須賀市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokosuka.kanagawa.jp/0835/proposal/2026/communication_platform_proposal.html"
@@ -8899,7 +8649,7 @@
 "city": "荒川区",
 "dated": true,
 "due": "2027-01-18",
-"entry": "2026-12-23",
+"entry": null,
 "excerpt": "/荒川区公式サイト 本文へスキップします。 荒川区 緊急情報 救急・防災 救急・防災 サポート・ Language サポート・ Language 文字サイズ・色合い変更 音声読み上げ ふりがなON Multilingual やさしい日本語ON 閉じる 情報が見つからない時は 探す 探す キーワードから探す 検索の方法 ページIDから探す ページID検索とは 分類から探す 便利ナビ 閉じる 防災・防犯・安全 閉じる 子育て・教育 閉じる 暮らし 閉じる 福祉・健康・医療 閉じる 環境・まちづくり 閉じる ビジネス・産",
 "first": "2026-12-19",
 "id": "aa8d2dc50a24",
@@ -8911,7 +8661,7 @@
 "org": "東京都荒川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.arakawa.tokyo.jp/a004/keiyaku/kuhoukuhoujr.html"
@@ -9080,7 +8830,7 @@
 "org": "東京都練馬区",
 "pref": "東京都",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/neribinukuiplan.html"
@@ -9130,7 +8880,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/anteika.html"
@@ -9297,7 +9047,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/R9houkatsukensyu.html"
@@ -9322,7 +9072,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a44800/business/hanabi2027_boshu.html"
@@ -9419,31 +9169,6 @@
 "track": true,
 "url": "https://www.city.shimonoseki.lg.jp/uploaded/life/166515_659970_misc.pdf"
 },
-"b76da7ef68d5": {
-"budget": null,
-"cats": [
-"web"
-],
-"city": "松山市",
-"dated": true,
-"due": null,
-"entry": null,
-"excerpt": "松山市公式ホームページ PCサイト このページの先頭です メニューを飛ばして本文へ Language 音声読み上げ 読み上げる 閉じる 文字拡大 配色変更 お気に入り このページを登録する 編集 くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 各課一覧 Multilingual 音声読み上げ くらしの情報 観光・イベント 災害・防災 市政情報 施設案内 現在地 トップページ 市政情報 入札・契約 業務委託(工事に関する委託は除く)に関する調達案件のお知らせ(各課発注) 一般競争入札、コンペ・プロポーザ",
-"first": "2026-12-18",
-"id": "b76da7ef68d5",
-"issued": "2026-10-27",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "松山市中心市街地滞留空間創出社会実験業務委託(公募型プロポーザル方式)(市街地整備課)",
-"org": "愛媛県松山市",
-"pref": "愛媛県",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tairyuukuukann_kekka.html"
-},
 "b7a5eb69ae7e": {
 "budget": 114000000,
 "cats": [
@@ -9487,7 +9212,7 @@
 "org": "東京都練馬区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/05movepuropo.html"
@@ -9609,7 +9334,7 @@
 "org": "北海道札幌市",
 "pref": "北海道",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.sapporo.jp/s378/r9prcorner/241498.html"
@@ -9634,35 +9359,10 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/byoin/ymchkohoitaku.html"
-},
-"baf6517baaea": {
-"budget": null,
-"cats": [
-"web"
-],
-"city": "西宮市",
-"dated": true,
-"due": "2027-01-09",
-"entry": null,
-"excerpt": "|西宮市ホームページ このページの先頭です メニューを飛ばして本文へ 音声読み上げ・文字拡大 Multilingual やさしいにほんご よくあるご質問 西宮市総合コールセンター 0798-36-5000 くらし・手続き 子育て・教育 交通・環境・まちづくり 健康・福祉 文化・スポーツ・観光 市政情報 事業者向け情報 FAQ コールセンター 検索 メニュー 検索 現在のページ トップページ 市政情報 行政経営 公共施設マネジメント 本文ここから 更新日:2026年12月17日 ページ番号:65115112 クリック",
-"first": "2026-12-18",
-"id": "baf6517baaea",
-"issued": "2026-12-17",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "西宮市立中央病院 跡地活用事業 に係る公募型プロポーザルの実施について",
-"org": "兵庫県西宮市",
-"pref": "兵庫県",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": false,
-"url": "https://www.nishi.or.jp/shisei/gyoseikeiei/kokyoshisetsu/20251001162112122.html"
 },
 "bb03d8c5bce8": {
 "budget": null,
@@ -9732,7 +9432,7 @@
 "org": "福岡県久留米市",
 "pref": "福岡県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2010nyuusatsu/3110proposal/R9-R11reseputotenken.html"
@@ -9853,7 +9553,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a17526/20261208yamanosyougakko-propo2.html"
@@ -9947,7 +9647,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kyoiku/2027note.html"
@@ -10011,7 +9711,7 @@
 "city": "千代田区",
 "dated": true,
 "due": "2027-01-29",
-"entry": "2027-01-29",
+"entry": "2026-12-25",
 "excerpt": "千代田区ホームページ - 本文へスキップします。 トップページ 文字の大きさ・色を変えるには 音声読み上げ Multilingual サイト内検索 千代田区コールセンター 03-3264-3910 年中無休 朝8時から夜9時まで 千代田区 暮らし・手続き 健康・福祉 子育て・教育 文化・スポーツ まちづくり・環境 しごと・産業 区政 検索 メニュー キーワードから探す 窓口受付時間 相談窓口 よくある質問 申請書 千代田区の施設案内 施設予約システム 例規集 閉じる 子育て中の方へ 高齢者の方へ 在勤・在学の方へ ",
 "first": "2026-12-19",
 "id": "c2f94077a20e",
@@ -10023,7 +9723,7 @@
 "org": "東京都千代田区",
 "pref": "東京都",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/20261211.html"
@@ -10050,31 +9750,6 @@
 "seen": "2026-11-17",
 "track": false,
 "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/kokuji_kougakukeiD2_kenchiku.pdf"
-},
-"c4866556c137": {
-"budget": 5000000,
-"cats": [
-"event"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-19",
-"id": "c4866556c137",
-"issued": "2026-12-19",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "令和8年度「世界に羽ばたく社会課題解決型スタートアップ創出プロジェクト」企画・運営業務に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-19",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000350361.html"
 },
 "c4a640344249": {
 "budget": 34650000,
@@ -10119,35 +9794,10 @@
 "org": "兵庫県西宮市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/seikatsuhogo.html"
-},
-"c59ec31494fe": {
-"budget": null,
-"cats": [
-"other"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "c59ec31494fe",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "「「川の京都」をテーマにした府市周遊観光促進スタンプラリー業務委託」に関する公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000354276.html"
 },
 "c619f13268cd": {
 "budget": null,
@@ -10219,31 +9869,6 @@
 "seen": "2026-12-09",
 "track": false,
 "url": "https://www.city.kumamoto.jp/kiji00374141/3_74141_up_zxwasurv.pdf"
-},
-"c6e23ce68274": {
-"budget": 6200000,
-"cats": [
-"event"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-20",
-"id": "c6e23ce68274",
-"issued": "2026-12-20",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "令和7年度「スタートアップ経営管理人材バンク企画・運営業務」に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-20",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000339521.html"
 },
 "c705c4319076": {
 "budget": 1156636000,
@@ -10497,7 +10122,7 @@
 "org": "東京都江戸川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.edogawa.tokyo.jp/e070/shigotosangyo/proposal/kobo/edosukur8.html"
@@ -10522,7 +10147,7 @@
 "org": "東京都品川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012713.html"
@@ -10618,7 +10243,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kobe.lg.jp/a26444/business/syoumouhin.html"
@@ -10737,7 +10362,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a84526/sankitakeihatsu.html"
@@ -10813,31 +10438,6 @@
 "seen": "2026-12-04",
 "track": true,
 "url": "https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/49536.pdf"
-},
-"d33300536a1f": {
-"budget": null,
-"cats": [
-"other"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "d33300536a1f",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "「京都・山科を基点に巡る周遊スタンプラリー業務委託」に関する公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000353972.html"
 },
 "d3351f3f3642": {
 "budget": 41800000,
@@ -10954,7 +10554,7 @@
 "org": "兵庫県西宮市",
 "pref": "兵庫県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/gakusyushienpuropo26.html"
@@ -10991,7 +10591,7 @@
 ],
 "city": "豊田市",
 "dated": true,
-"due": "2027-01-28",
+"due": "2027-01-20",
 "entry": null,
 "excerpt": "|豊田市 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 豊田市 TOYOTA CITY サイト メニュー 庁舎案内 Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplifi",
 "first": "2026-12-18",
@@ -11004,7 +10604,7 @@
 "org": "愛知県豊田市",
 "pref": "愛知県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.toyota.aichi.jp/shisei/sonotajigyo/1082928.html"
@@ -11101,7 +10701,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kyoiku/2027douga.html"
@@ -11279,7 +10879,7 @@
 "city": "荒川区",
 "dated": true,
 "due": "2027-01-18",
-"entry": "2026-12-23",
+"entry": null,
 "excerpt": "/荒川区公式サイト 本文へスキップします。 荒川区 緊急情報 救急・防災 救急・防災 サポート・ Language サポート・ Language 文字サイズ・色合い変更 音声読み上げ ふりがなON Multilingual やさしい日本語ON 閉じる 情報が見つからない時は 探す 探す キーワードから探す 検索の方法 ページIDから探す ページID検索とは 分類から探す 便利ナビ 閉じる 防災・防犯・安全 閉じる 子育て・教育 閉じる 暮らし 閉じる 福祉・健康・医療 閉じる 環境・まちづくり 閉じる ビジネス・産",
 "first": "2026-12-19",
 "id": "dbe1c17b829e",
@@ -11291,7 +10891,7 @@
 "org": "東京都荒川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.arakawa.tokyo.jp/a004/keiyaku/kuhoujr.html"
@@ -11507,7 +11107,7 @@
 "org": "東京都江戸川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.edogawa.tokyo.jp/e070/shigotosangyo/proposal/kobo/edosukur8jhs.html"
@@ -11672,7 +11272,7 @@
 "org": "東京都江東区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.koto.lg.jp/285000/r8zyoutoupuropo.html"
@@ -11745,7 +11345,7 @@
 "org": "兵庫県神戸市",
 "pref": "兵庫県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a64411/kosodate/seshonen/r9junkaishienn.html"
@@ -11956,7 +11556,7 @@
 "org": "広島県広島市",
 "pref": "広島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055923.html"
@@ -12028,36 +11628,10 @@
 "org": "福島県郡山市",
 "pref": "福島県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.koriyama.lg.jp/site/keiyakuportal/196890.html"
-},
-"ebe03d13e9e9": {
-"budget": 41000000,
-"cats": [
-"pr",
-"event"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "ebe03d13e9e9",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "令和8年度「グローバル展開支援中堅企業創出プロジェクト(海外ビジネスマッチングPR支援事業)」企画・運営業務に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000350669.html"
 },
 "ec52fb8911e4": {
 "budget": null,
@@ -12079,7 +11653,7 @@
 "org": "兵庫県西宮市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/11299162021040710.html"
@@ -12150,7 +11724,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/ikiru.html"
@@ -12441,7 +12015,7 @@
 "org": "東京都品川区",
 "pref": "東京都",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/nyusatsukeiyaku/1005346/1011539/1012659.html"
@@ -12656,7 +12230,7 @@
 "org": "兵庫県西宮市",
 "pref": "兵庫県",
 "roster": false,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.nishi.or.jp/jigyoshajoho/keiyaku/nyusatsu/puropozarutou/proposalkobo/11532302024020118131.html"
@@ -12798,7 +12372,7 @@
 "org": "滋賀県大津市",
 "pref": "滋賀県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.otsu.lg.jp/b/nk/pr/re/74523.html"
@@ -12846,7 +12420,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/R9CPkennsyuu.html"
@@ -12871,7 +12445,7 @@
 "org": "神奈川県横浜市",
 "pref": "神奈川県",
 "roster": true,
-"seen": "2026-12-19",
+"seen": "2026-12-21",
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/denryoku/green/gakkouppa42.html"
@@ -12968,31 +12542,6 @@
 "track": false,
 "url": "https://www.city.edogawa.tokyo.jp/documents/75396/01jisshiyoryo.pdf"
 },
-"fe09348d859c": {
-"budget": null,
-"cats": [
-"other"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "fe09348d859c",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "「令和8年度駒札設置業務」に関する業務委託に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": false,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000354001.html"
-},
 "fe7532c55946": {
 "budget": 21846000,
 "cats": [
@@ -13085,30 +12634,5 @@
 "seen": "2026-11-16",
 "track": false,
 "url": "https://www.town.okagaki.lg.jp/s052/1.jissiyouryou.pdf"
-},
-"ff8a3d034995": {
-"budget": 6500000,
-"cats": [
-"event"
-],
-"city": "京都市",
-"dated": false,
-"due": null,
-"entry": null,
-"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
-"first": "2026-12-18",
-"id": "ff8a3d034995",
-"issued": "2026-12-18",
-"jv": false,
-"kind": "open",
-"local": false,
-"name": "令和8年度「ユース・アントレプレナーシッププログラム(大学生アントレサークル)企画・運営業務」に係る公募型プロポーザルの実施について",
-"org": "京都府京都市",
-"pref": "京都府",
-"roster": false,
-"seen": "2026-12-18",
-"src": "crawl",
-"track": true,
-"url": "https://www.city.kyoto.lg.jp/sankan/page/0000351390.html"
 }
 }
