@@ -24,6 +24,31 @@
 "track": true,
 "url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420424.html"
 },
+"0058541c2f0e": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": "2027-01-23",
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-21",
+"id": "0058541c2f0e",
+"issued": "2026-12-21",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "大阪市浪速区における新たな地域コミュニティ支援事業業務委託【長期継続契約】にかかる公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-21",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/naniwa/0000642996.html"
+},
 "011e83ba910d": {
 "budget": 36317000,
 "cats": [
@@ -4062,6 +4087,31 @@
 "track": true,
 "url": "https://www.city.koto.lg.jp/011501/kuse/koho/kuho/r06/documents/shiyousho.pdf"
 },
+"4cec877985eb": {
+"budget": 13000000,
+"cats": [
+"event"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-21",
+"id": "4cec877985eb",
+"issued": "2026-12-21",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和6年度「GXイノベーション創出・社会実装事業運営業務」に係る公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-21",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000324465.html"
+},
 "4d8a9abd7b1e": {
 "budget": 20000000,
 "cats": [
@@ -5209,6 +5259,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/suminoe/0000693457.html"
 },
+"619ef33d73b2": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "千代田区",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "千代田区ホームページ - 本文へスキップします。 トップページ 文字の大きさ・色を変えるには 音声読み上げ Multilingual サイト内検索 千代田区コールセンター 03-3264-3910 年中無休 朝8時から夜9時まで 千代田区 暮らし・手続き 健康・福祉 子育て・教育 文化・スポーツ まちづくり・環境 しごと・産業 区政 検索 メニュー キーワードから探す 窓口受付時間 相談窓口 よくある質問 申請書 千代田区の施設案内 施設予約システム 例規集 閉じる 子育て中の方へ 高齢者の方へ 在勤・在学の方へ ",
+"first": "2026-12-21",
+"id": "619ef33d73b2",
+"issued": "2026-12-21",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "神田一橋中学校給食調理業務",
+"org": "東京都千代田区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-21",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/20261221-3.html"
+},
 "628a686fe664": {
 "budget": null,
 "cats": [
@@ -5497,6 +5572,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/miyakojima/0000677140.html"
+},
+"66af8d945961": {
+"budget": 1500000,
+"cats": [
+"event"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-21",
+"id": "66af8d945961",
+"issued": "2026-12-21",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和6年度「中小企業脱炭素経営支援事業運営業務」に係る公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-21",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000324466.html"
 },
 "66ca9fc7aab7": {
 "budget": null,
@@ -6921,6 +7021,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kobe.lg.jp/a95295/2026koubo.html"
+},
+"86ef36a2dc9b": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-21",
+"id": "86ef36a2dc9b",
+"issued": "2026-12-21",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "京都市企業立地意向調査業務の公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-21",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000325273.html"
 },
 "87329e355895": {
 "budget": null,
