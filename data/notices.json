@@ -120,6 +120,31 @@
 "track": false,
 "url": "https://www.city.kumamoto.jp/kiji00374189/3_74189_527244_up_y2mpktbn.pdf"
 },
+"025fa16cfc3e": {
+"budget": 4123900,
+"cats": [
+"system"
+],
+"city": "北区",
+"dated": true,
+"due": null,
+"entry": "2027-01-12",
+"excerpt": "|東京都北区 エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 緊急情報 閲覧支援 文字サイズ・配色の変更 読み上げ ふりがな ふりがなをけす やさしい日本語 もとのページをみる Select Language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Bashkir Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Cat",
+"first": "2026-12-23",
+"id": "025fa16cfc3e",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "北区立学校宿泊事業におけるアレルギー対応システム導入・保守委託プロポーザルを実施します",
+"org": "東京都北区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kita.lg.jp/city-information/contract/1011617/1026012/1027227.html"
+},
 "02632d09c860": {
 "budget": null,
 "cats": [
@@ -191,6 +216,31 @@
 "seen": "2026-11-04",
 "track": false,
 "url": "https://www.city.iyo.lg.jp/soumu/puropo/documents/youryou.pdf"
+},
+"030c6c77a154": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市:大阪市障がい福祉サービス事業所等に対する運営指導等業務委託事業者を募集します 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 ",
+"first": "2026-12-23",
+"id": "030c6c77a154",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "大阪市障がい福祉サービス事業所等に対する運営指導等業務委託事業(長期継続)",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000693782.html"
 },
 "0489a8086235": {
 "budget": null,
@@ -940,6 +990,29 @@
 "track": false,
 "url": "https://www.uitec.jeed.go.jp/topics/tender/ka7cok0000005u3v-att/1204-002.pdf"
 },
+"12f39ddf69f9": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "敦賀市",
+"due": null,
+"entry": null,
+"excerpt": "敦賀市公告第64号敦賀市庁舎食堂運営事業について、公募型プロポーザルを実施するので、次のとおり公告する。 令和8年12月22日敦賀市長 米 澤 光 治1 事業名敦賀市庁舎食堂運営事業2 事業内容来庁者の利便性向上と市職員の福利厚生の一環として、市役所庁舎の一部について、地方自治法(昭和22年法律第67号)第238条の4第2項第4号に基づく行政財産の貸付を行い、敦賀市が定める条件の下、食堂の設置及び質の高い安定的な運営を行う。 3 賃貸借物件の概要(1)所 在 敦賀市中央町2丁目1番1号 敦賀市役所庁舎2階の一部(2",
+"first": "2026-12-23",
+"id": "12f39ddf69f9",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "敦賀市庁舎食堂運営事業公募型プロポーザルの実施について",
+"org": "福井県敦賀市",
+"pref": "福井県",
+"roster": false,
+"seen": "2026-12-22",
+"track": false,
+"url": "https://www.city.tsuruga.lg.jp/uploaded/attachment/16735.pdf"
+},
 "1490df47a67d": {
 "budget": 26199156,
 "cats": [
@@ -1011,6 +1084,31 @@
 "seen": "2026-11-25",
 "track": true,
 "url": "https://www.city.kuroishi.aomori.jp/shisei/nyusatsu/files/01_line_jisshiyouryou.pdf"
+},
+"1501b4cc39f5": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "熊本市",
+"dated": true,
+"due": "2027-02-10",
+"entry": "2027-01-18",
+"excerpt": "﻿ 【公募型プロポーザル】熊本市児童育成支援拠点事業業務委託について / 熊本市公式サイト ヘッダーをスキップ オープニングへ 閲覧支援 Language さがす 緊急情報 自動で開かない 緊急情報 一覧へ | 防災サイト ハザードマップ 避難場所 避難情報 避難所情報 配備体制状況 Language Language English 中文(简体字) 中文(繁體字) 한국어 日本語 やさしい日本語 元に戻す 閲覧支援 文字サイズを変更する 背景色を変更する 音声読み上げ 読み上げる やさしい日本語 適用する 元に戻",
+"first": "2026-12-23",
+"id": "1501b4cc39f5",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "緊急情報【公募型プロポーザル】熊本市児童育成支援拠点事業業務委託について",
+"org": "熊本県熊本市",
+"pref": "熊本県",
+"roster": true,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kumamoto.jp/kiji00361087/index.html"
 },
 "15224ebe2deb": {
 "budget": 99000000,
@@ -2401,6 +2499,31 @@
 "track": false,
 "url": "https://www.pa.ktr.mlit.go.jp/chiba/order/"
 },
+"2b1e607d4727": {
+"budget": 44000000,
+"cats": [
+"web"
+],
+"city": "岐阜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-23",
+"id": "2b1e607d4727",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "第70回オールスター競輪中継番組制作等業務委託事業者選定に係る公募型プロポーザルについて",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1032726/1043001.html"
+},
 "2b830ea93f66": {
 "budget": null,
 "cats": [
@@ -2473,6 +2596,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/minato/0000669874.html"
+},
+"2dcab85ab498": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-23",
+"id": "2dcab85ab498",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和4年度「京都市商店街地域資源活用事業」実施業務に係る公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000295625.html"
 },
 "2df7b5ed06bf": {
 "budget": 10680000,
@@ -2571,6 +2719,31 @@
 "seen": "2026-11-12",
 "track": true,
 "url": "https://www.city.sanyo-onoda.lg.jp/uploaded/attachment/77720.pdf"
+},
+"2f603455be44": {
+"budget": 3510000,
+"cats": [
+"other"
+],
+"city": "神戸市",
+"dated": true,
+"due": null,
+"entry": "2027-01-15",
+"excerpt": "神戸市:神戸市資源リサイクルセンター見学案内等業務【事業者募集】 本文へスキップします。 神戸市 検索 問い合わせ Language メニュー キーワード検索 ページIDから探す 閉じる 自動翻訳(Machine-translated) Language 外国人住民の方へ(For foreign residents) 閉じる 閉じる ホーム > 事業者の方へ > 入札・事業者募集 > 事業者募集(委託業務など) > 神戸市資源リサイクルセンター見学案内等業務【事業者募集】 神戸市資源リサイクルセンター見学案内等業務",
+"first": "2026-12-23",
+"id": "2f603455be44",
+"issued": "2026-12-22",
+"jv": true,
+"kind": "open",
+"local": true,
+"name": "神戸市資源リサイクルセンター見学案内等業務(1月15日(金曜)まで)",
+"org": "兵庫県神戸市",
+"pref": "兵庫県",
+"roster": true,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kobe.lg.jp/a04164/rc_kengaku/2027_rc_kengaku.html"
 },
 "30bba249543d": {
 "budget": null,
@@ -3029,6 +3202,29 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.toshima.lg.jp/528/kosodate/kosodate/2612141521.html"
+},
+"384836ab32c4": {
+"budget": 40000000,
+"cats": [
+"other"
+],
+"city": "敦賀市",
+"due": "2027-01-20",
+"entry": null,
+"excerpt": "敦賀市移動式トイレ整備事業公募型プロポーザル募集要項令和 8 年 12 月敦 賀 市1 目的能登半島地震以降、各自治体や防災道の駅からのトイレトラックやトイレコンテナの派遣が行われ、災害時における移動式トイレの有効性や新たな広域的応援のあり方が示される中、本市においても、令和8年1月に地域防災計画を改定し、移動式トイレの配置に努めることを定めたところである。 そこで、本市の新たな防災体制及び広域的応援体制の強化に向け、本市にとって最適な移動式トイレの導入を目的とし、公募型プロポーザルを実施する。 2 公募概要(1)",
+"first": "2026-12-23",
+"id": "384836ab32c4",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "敦賀市移動式トイレ整備事業に係る公募型プロポーザルについて",
+"org": "福井県敦賀市",
+"pref": "福井県",
+"roster": false,
+"seen": "2026-12-22",
+"track": true,
+"url": "https://www.city.tsuruga.lg.jp/uploaded/attachment/16755.pdf"
 },
 "38c41225c858": {
 "budget": null,
@@ -4203,6 +4399,32 @@
 "track": true,
 "url": "https://www.city.iwaki.lg.jp/www/contents/1793772744415/index.html"
 },
+"4f32dc9b21eb": {
+"budget": null,
+"cats": [
+"pr",
+"design"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": "2027-01-20",
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-23",
+"id": "4f32dc9b21eb",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度浪速区広報紙(令和9年5月号~令和10年4月号)企画編集業務委託(概算契約)",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/naniwa/0000667918.html"
+},
 "5091d34cd9a5": {
 "budget": null,
 "cats": [
@@ -4661,6 +4883,29 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/chuo/0000692687.html"
 },
+"56e01f35a253": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "熊本市",
+"due": "2027-02-10",
+"entry": "2027-01-18",
+"excerpt": "1こ家福発第000479号令和8年(2026年)12月22日公募型プロポーザル方式による手続を実施するため、次のとおり公告する。 熊本市長 大西 一史1 業務概要(1) 業務委託名熊本市児童育成支援拠点事業業務委託(2) 業務目的及び概要養育環境等に課題を抱える、家庭や学校に居場所のない児童等に対して、当該児童の居場所となる場を開設し、児童とその家庭が抱える多様な課題に応じて、生活習慣の形成や学習のサポート、進路等の相談支援、食事の提供等を行うとともに、児童及びその家庭の状況をアセスメントし、関係機関へのつなぎを行",
+"first": "2026-12-23",
+"id": "56e01f35a253",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【公募型プロポーザル】熊本市児童育成支援拠点事業業務委託について",
+"org": "熊本県熊本市",
+"pref": "熊本県",
+"roster": true,
+"seen": "2026-12-22",
+"track": true,
+"url": "https://www.city.kumamoto.jp/kiji00361087/3_61087_528657_up_boe8j535.pdf"
+},
 "57143bed1303": {
 "budget": 40535000,
 "cats": [
@@ -4849,6 +5094,29 @@
 "seen": "2026-11-09",
 "track": false,
 "url": "https://www.pref.chiba.lg.jp/kankou/chiba-nature/r8youroukouikisyuuyuu.html"
+},
+"59a206ff3324": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "新宿区",
+"due": null,
+"entry": null,
+"excerpt": "企画競争実施に関する公告下記の件について企画競争を実施しますので公告します。令和8年12月22日独立行政法人日本学生支援機構理事長 吉 岡 知 哉記1.企画競争に付する事項(1)件名 (2)契約者独立行政法人日本学生支援機構 理事長 吉岡 知哉2.企画競争に参加する者に必要な資格に関する事項次に掲げる(1)から(7)の条件を全て満たすことを本件の企画競争への参加資格とする。(1)予算決算及び会計令(昭和22年4月30日勅令第165号)第70条及び第71条の規定に該当しないこと。なお、未成年者、被保佐人又は被補助人で",
+"first": "2026-12-23",
+"id": "59a206ff3324",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "令和9年度民間資金借入に係るエージェント業務",
+"org": "独立行政法人日本学生支援機構",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-22",
+"track": false,
+"url": "https://www.jasso.go.jp/about/procurement/nyusatsu_buppin/__icsFiles/afieldfile/2026/12/21/09agent.pdf"
 },
 "59ca98b46fa9": {
 "budget": null,
@@ -5599,6 +5867,31 @@
 "track": false,
 "url": "https://www.city.katsushika.lg.jp/business/1000011/1000067/1005056/1025376/index.html"
 },
+"63b62e5271ac": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": "2027-01-18",
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-23",
+"id": "63b62e5271ac",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度 すみのえ運動遊び・体験プログラム事業業務委託にかかる公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/suminoe/0000694946.html"
+},
 "642768c6f717": {
 "budget": null,
 "cats": [
@@ -6034,6 +6327,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kochi.kochi.jp/soshiki/15/proposal.html"
+},
+"6b55a3b83b5b": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-23",
+"id": "6b55a3b83b5b",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「仲卸業者デジタル化促進事業」に係る公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000297028.html"
 },
 "6cff418dff96": {
 "budget": null,
@@ -6539,6 +6857,31 @@
 "track": true,
 "url": "https://www.city.koto.lg.jp/055201/documents/1danjyo-implementationguideline.pdf"
 },
+"73d5f7385d03": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "京都市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-23",
+"id": "73d5f7385d03",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和4年度ウッドチェンジ推進事業(うち優良木造・木質化建築物等の普及啓発)の企画・運営等に係る業務委託の公募型プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000298092.html"
+},
 "740a4d24d29a": {
 "budget": 331000000,
 "cats": [
@@ -7002,6 +7345,31 @@
 "track": false,
 "url": "https://www.city.nerima.tokyo.jp/jigyoshamuke/jigyosha/oshirase/madukuribosyu.html"
 },
+"7de5de13194e": {
+"budget": null,
+"cats": [
+"pr"
+],
+"city": "旭川市",
+"dated": true,
+"due": "2027-01-20",
+"entry": "2027-01-15",
+"excerpt": "| 旭川市 English | 簡体字 | 繁体字 | 한국어 | русский язык 配色 文字 サイト内検索 くらし イベント 観光 事業者向け 施設一覧 市政情報 ホーム > 事業者向け > 入札・契約 > 入札・契約情報 > 委託・賃貸借 > 情報発信元 経済総務課 最終更新日 2026年12月23日 ページID 085011 「旭川市地域脱炭素化促進事業検討」について、公募型プロポーザルにより受託候補者の選定を行います。 本業務は、本市におけるGXの取組を加速し、持続可能な都市として成長するため、産",
+"first": "2026-12-23",
+"id": "7de5de13194e",
+"issued": "2026-12-23",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "旭川市地域脱炭素化促進事業検討業務 公募型プロポーザル実施について",
+"org": "北海道旭川市",
+"pref": "北海道",
+"roster": true,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.asahikawa.hokkaido.jp/500/565/566/5681/d085011.html"
+},
 "7e2ff152eebf": {
 "budget": null,
 "cats": [
@@ -7101,6 +7469,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.chiyoda.lg.jp/koho/kuse/nyusatsu/proposal/20261210.html"
+},
+"7f1ae62bd370": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-23",
+"id": "7f1ae62bd370",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度中央区コミュニティ育成事業業務委託にかかる公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/chuo/0000691629.html"
 },
 "7fab64bd7688": {
 "budget": null,
@@ -10058,6 +10451,29 @@
 "track": true,
 "url": "https://www.city.meguro.tokyo.jp/documents/20619/tosyokanrfp-bosyuyoukou-2.pdf"
 },
+"b7eae8555905": {
+"budget": 48593020,
+"cats": [
+"other"
+],
+"city": "江東区",
+"due": "2027-01-20",
+"entry": "2027-01-14",
+"excerpt": "1 / 5江東区立日光高原学園管理委託公募型プロポーザル実施要領1 趣旨小学校及び義務教育学校の移動教室及び夏季施設において、江東区立高原学園条例第 1条に基づき江東区が設置する江東区立日光高原学園を利用している。 本事業は、本施設にかかる管理人業務、用務・清掃、設備保守・点検、賄い業務を実施するものである。 本業務を円滑に遂行するためには、教育現場特有の状況、留意点への理解、賄い業務を行ううえでのアレルギー対応等が必要になる。 その性質を踏まえ、指名競争入札ではなく、公募型プロポーザル方式により、事業者の有するノ",
+"first": "2026-12-23",
+"id": "b7eae8555905",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度江東区立日光高原学園管理委託業務のプロポーザル実施について",
+"org": "東京都江東区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-22",
+"track": true,
+"url": "https://www.city.koto.lg.jp/551100/documents/youryou_2026nikkou.pdf"
+},
 "b81e2073ad58": {
 "budget": 15798200,
 "cats": [
@@ -10444,6 +10860,52 @@
 "seen": "2026-12-11",
 "track": true,
 "url": "https://www.city.suginami.tokyo.jp/documents/30545/jixtusiyouryou.pdf"
+},
+"c11932972d17": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "敦賀市",
+"due": null,
+"entry": null,
+"excerpt": "敦賀市公告第63号敦賀市庁舎売店運営事業について、公募型プロポーザルを実施するので、次のとおり公告する。 令和8年12月22日敦賀市長 米 澤 光 治1 事業名敦賀市庁舎売店運営事業2 事業内容来庁者の利便性向上と市職員の福利厚生の一環として、市役所庁舎の一部について、地方自治法(昭和22年法律第67号)第238条の4第2項第4号に基づく行政財産の貸付を行い、敦賀市が定める条件の下、売店の設置及び質の高い安定的な運営を行う。 3 賃貸借物件の概要(1)所 在 敦賀市中央町2丁目1番1号 敦賀市役所庁舎1階の一部(2",
+"first": "2026-12-23",
+"id": "c11932972d17",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "敦賀市庁舎売店運営事業公募型プロポーザルの実施について",
+"org": "福井県敦賀市",
+"pref": "福井県",
+"roster": false,
+"seen": "2026-12-22",
+"track": false,
+"url": "https://www.city.tsuruga.lg.jp/uploaded/attachment/16742.pdf"
+},
+"c1805a3f1d63": {
+"budget": 70498340,
+"cats": [
+"other"
+],
+"city": "江東区",
+"due": "2027-01-22",
+"entry": "2027-01-15",
+"excerpt": "江東区自立相談支援事業等業務委託 プロポーザル実施要領1. 事業の趣旨・目的以下の各事業をさらに充実したものとするため、生活困窮者等への支援に精通し、継続的・安定的に事業を遂行できる事業者をプロポーザル方式により募集・選定する。 (1)自立相談支援事業・住居確保給付金事業・家計改善支援事業生活困窮者自立支援法(平成25年法律第105号。以下「法」という。)に基づき、生活困窮者の状態に応じた包括的かつ継続的な相談支援等を実施するとともに、地域における自立・就労・家計に関する支援等の体制を構築することにより、困窮状態か",
+"first": "2026-12-23",
+"id": "c1805a3f1d63",
+"issued": "2026-12-21",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "江東区自立相談支援事業等業務委託に係る公募型プロポーザルの実施について",
+"org": "東京都江東区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-22",
+"track": true,
+"url": "https://www.city.koto.lg.jp/250251/fukushi/sekatsu/documents/jissiyouryo.pdf"
 },
 "c18647e9cc5b": {
 "budget": 14000000,
@@ -10993,6 +11455,31 @@
 "track": true,
 "url": "https://www.city.iizuka.lg.jp/uploaded/attachment/18649.pdf"
 },
+"caafc44479a3": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-23",
+"id": "caafc44479a3",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度市民レクリエーションセンタースポーツ教室企画運営業務委託",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/keizaisenryaku/0000686858.html"
+},
 "cba1e2a66b3f": {
 "budget": null,
 "cats": [
@@ -11233,6 +11720,31 @@
 "track": true,
 "url": "https://www.city.toshima.lg.jp/documents/58622/koutuusenryakukaitei_bosyuuyoukou.pdf"
 },
+"cf1d09a5f04a": {
+"budget": 270000000,
+"cats": [
+"other"
+],
+"city": "横浜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "横浜市 日本語 English 简体中文 繁體中文 한국어 Deutsch Italiano Español Français Português Indonesia Nederlands Svenska ภาษาไทย िन्दी Tiếng Việt Melayu Русский Filipino عربي Український Català Ελληνικά Čeština Dansk Türkçe Norsk Magyar Suomi Български فارسی Język polski اردو न",
+"first": "2026-12-23",
+"id": "cf1d09a5f04a",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【公募型プロポーザル方式】令和9年度医療券発行事務等業務委託",
+"org": "神奈川県横浜市",
+"pref": "神奈川県",
+"roster": true,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/iryoken.html"
+},
 "d004187e6711": {
 "budget": 15921000,
 "cats": [
@@ -11280,6 +11792,56 @@
 "seen": "2026-12-15",
 "track": true,
 "url": "https://www.city.koto.lg.jp/060901/2018_proposal/documents/zisshiyouryou.pdf"
+},
+"d2483a8a1d5f": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "神戸市",
+"dated": true,
+"due": "2027-02-15",
+"entry": "2027-01-15",
+"excerpt": "神戸市:神戸市立鵯越斎場の飲食提供区画運営事業者の募集【事業者募集】 本文へスキップします。 神戸市 検索 問い合わせ Language メニュー キーワード検索 ページIDから探す 閉じる 自動翻訳(Machine-translated) Language 外国人住民の方へ(For foreign residents) 閉じる 閉じる ホーム > 事業者の方へ > 入札・事業者募集 > 事業者募集(委託業務など) > 神戸市立鵯越斎場の飲食提供区画運営事業者の募集【事業者募集】 神戸市立鵯越斎場の飲食提供区画運営",
+"first": "2026-12-23",
+"id": "d2483a8a1d5f",
+"issued": "2026-12-21",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "神戸市立鵯越斎場の飲食提供区画運営事業(1月15日(金曜)まで)",
+"org": "兵庫県神戸市",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kobe.lg.jp/a60186/hiyodorigoesaijo_202612bosyu.html"
+},
+"d2a46a2f7d5a": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市:あいりん日雇労働者等自立支援事業にかかる業務委託事業者の公募について 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検",
+"first": "2026-12-23",
+"id": "d2a46a2f7d5a",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "あいりん日雇労働者自立支援事業",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000692167.html"
 },
 "d30a30e73e3f": {
 "budget": null,
@@ -11954,6 +12516,31 @@
 "track": false,
 "url": "https://www.toyamah.johas.go.jp/wp-toyama/wp-content/uploads/2026/12/20261221-2.pdf"
 },
+"dfbfc76f2ca5": {
+"budget": 44000000,
+"cats": [
+"pr"
+],
+"city": "岐阜市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "|岐阜市公式ホームページ-Gifu city エンターキーを押すと、ナビゲーション部分をスキップし本文へ移動します。 Foreign language Afrikaans Albanian Amharic Arabic Armenian Assamese Aymara Azerbaijani Bambara Basque Belarusian Bengali Bhojpuri Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Tradit",
+"first": "2026-12-23",
+"id": "dfbfc76f2ca5",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "第70回オールスター競輪プロモーション業務委託事業者選定に係る公募型プロポーザルについて",
+"org": "岐阜県岐阜市",
+"pref": "岐阜県",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.gifu.lg.jp/business/nyuusatsu/1005619/1032726/1043000.html"
+},
 "e077d19589b6": {
 "budget": null,
 "cats": [
@@ -12357,6 +12944,31 @@
 "seen": "2026-11-17",
 "track": true,
 "url": "https://www.city.suginami.tokyo.jp/documents/30105/jissiyouryou.pdf"
+},
+"e59d8cd3ecec": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-23",
+"id": "e59d8cd3ecec",
+"issued": "2026-12-23",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "骨折予防対策事業業務委託(概算契約)について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-23",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/fukushi/0000693114.html"
 },
 "e65707426974": {
 "budget": null,
