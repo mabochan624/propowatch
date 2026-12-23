@@ -84,8 +84,8 @@ def _wd(y, mo, d):
 
 
 NOISE_RE = re.compile(r"プレゼン|ヒアリング|審査|質問|質疑|回答|通知|説明会|開始")
-GAP_RE = re.compile(r"プレゼン|ヒアリング|説明会|開始")
-GAP_WEAK_RE = re.compile(r"プレゼン|ヒアリング|説明会|開始|質問|質疑|審査")
+GAP_RE = re.compile(r"プレゼン|ヒアリング|説明会|開始|招請|求め|配布|交付|閲覧")
+GAP_WEAK_RE = re.compile(r"プレゼン|ヒアリング|説明会|開始|招請|求め|配布|交付|閲覧|質問|質疑|審査")
 
 
 def find_dates(s, base, nearest=False):
@@ -207,7 +207,7 @@ def extract(rec, back=3, nearest=False):
                     anchor = am.start()
                     break
         if anchor is None:  # 表の見出しが「日程｜内容」の順で、直後が日付
-            hm = re.search(r"(日程|日時|期日|年月日|月日)等?(内容|項目|事項|摘要)(?=(令和|R)?\d)", flat)
+            hm = re.search(r"(日程|日時|期日|年月日|月日)等?(\(予定\))?(内容|項目|事項|摘要)(?=(令和|R)?\d)", flat)
             if hm and find_dates(flat[hm.end(): hm.end() + 14], base, nearest):
                 anchor = hm.start()
         for cands in tiers:
