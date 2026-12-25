@@ -463,6 +463,32 @@
 "track": false,
 "url": "https://www.reconstruction.go.jp/files/user/2026/11/20261120_kohkoku.pdf"
 },
+"07f52154d5a2": {
+"budget": 17971000,
+"cats": [
+"training",
+"event"
+],
+"city": "浜松市",
+"dated": true,
+"due": "2027-02-05",
+"entry": "2027-01-15",
+"excerpt": "/浜松市 本文へスキップします。 サイト内検索へスキップします。 浜松市 お知らせ 防災 救急医療・消防 施設 ごみ Language 手続き くらし 子育て 教育 健康・医療 福祉 観光・魅力 イベント 創業・産業 ビジネス 市政 緊急情報 サイト内を検索 ホーム > 創業・産業・ビジネス > 発注情報(入札・契約) > 業務委託・賃貸借 > 一般競争入札・公募型プロポーザル情報(業務委託・賃貸借) > ここから本文です。 更新日:2026年12月25日 業務委託名 令和9年度浜松市男女共同参画推進講座開催等業務",
+"first": "2026-12-26",
+"id": "07f52154d5a2",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度浜松市男女共同参画推進講座開催等業務(公募型プロポーザル)",
+"org": "静岡県浜松市",
+"pref": "静岡県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.hamamatsu.shizuoka.jp/ud/bid/r9kouzakaisaitougyoumu.html"
+},
 "085ef1f06222": {
 "budget": null,
 "cats": [
@@ -1323,6 +1349,29 @@
 "track": true,
 "url": "https://betsukai.jp/resources/output/contents/file/release/6352/68340/bosyuyoukou.pdf"
 },
+"1699a5558f8b": {
+"budget": 24130000,
+"cats": [
+"pr"
+],
+"city": "越前市",
+"due": "2027-02-05",
+"entry": "2027-01-25",
+"excerpt": "「紫式部と国府資料館」施設管理委託に係る公募型プロポーザル実施要領令和8年12月越前市 産業観光部 にぎわい創出課1第1 募集概要1 実施の目的本業務を委託する事業者の選定にあたっては、時代の変化に対応し、入館者の満足度向上につながるよう、同じ目線に立った質の高い行政サービスを提供するとともに、業務の特性を理解した上で、実施可能なサービスを積極的に提案できる事業者で、業務遂行に最適な能力を有する者を企画提案方式により決定するものとする。 2 業務内容(1)業務場所 紫式部と国府資料館(越前市東千福町21番12号)(",
+"first": "2026-12-26",
+"id": "1699a5558f8b",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度「紫式部と国府資料館」施設管理委託に係る公募型プロポーザルの実施について",
+"org": "福井県越前市",
+"pref": "福井県",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.echizen.lg.jp/office/060/nigiwai/puropo_d/fil/youryou_1.pdf"
+},
 "16a352db1a5a": {
 "budget": 3700000,
 "cats": [
@@ -1786,6 +1835,29 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/konohana/0000615457.html"
 },
+"1cb2d525a786": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "伊予市",
+"due": null,
+"entry": null,
+"excerpt": "1伊予市都市総合文化施設「ウェルピア伊予」活用優先交渉権者選定に係る公募型プロポーザル募集要領令和8年12月1日1 趣旨伊予市都市総合文化施設「ウェルピア伊予」(以下「ウェルピア伊予」という。)は、スポーツ、保養、レジャー、飲食、宿泊など多様な機能を有する施設であるが、主要施設は建築後約45年が経過しており、一般的な施設の更新・改修時期を超過している状況にある。 市としては、必要な事業・機能を維持しつつ、将来を見据えた投資を行うことが重要であると認識しているが、施設の更新には多額の費用を要することが見込まれる。 こ",
+"first": "2026-12-26",
+"id": "1cb2d525a786",
+"issued": "2026-12-25",
+"jv": true,
+"kind": "result",
+"local": false,
+"name": "伊予市都市総合文化施設「ウェルピア伊予」活用優先交渉権者選定に係る公募型プロポーザルの実施について",
+"org": "愛媛県伊予市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-25",
+"track": false,
+"url": "https://www.city.iyo.lg.jp/toshiseibi/machizukuri/toshi/documents/boshuuyouryou2.pdf"
+},
 "1df4d07845b8": {
 "budget": null,
 "cats": [
@@ -2094,6 +2166,29 @@
 "track": true,
 "url": "https://www.city.soka.saitama.jp/cont/s2103/030/010/010/010/sakaechuugakkoupropokoukoku.pdf"
 },
+"21442b020d45": {
+"budget": 5687704,
+"cats": [
+"other"
+],
+"city": "江東区",
+"due": null,
+"entry": null,
+"excerpt": "1休日版両親学級事業業務委託プロポーザル実施要領1 事業の趣旨・目的パートナーとの育児、祖父母等も含めた家族・夫婦のあり方や子育てについて、夫婦でともに考え行動できるようになるための契機とする。 また、区の母子保健制度や保健相談所の事業紹介を行うとともに、出産予定日が近い夫婦同士の仲間づくりの場とする。 2 業務概要(1)業務名 休日版両親学級事業業務委託(2)業務内容 別紙1「企画提案仕様書」のとおり(3)委託上限額 5,687,704円(税込)※ 委託上限額については、予算成立後に変動する場合がある。 その場合",
+"first": "2026-12-26",
+"id": "21442b020d45",
+"issued": "2026-12-24",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "休日版両親学級事業委託に係る公募型プロポーザルの実施について",
+"org": "東京都江東区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.koto.lg.jp/231200/documents/jissiyouryou.pdf"
+},
 "2207d7ae5cdb": {
 "budget": 21000000,
 "cats": [
@@ -2141,6 +2236,56 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kyoto.lg.jp/sankan/page/0000338578.html"
+},
+"230afd470294": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "京都市",
+"dated": false,
+"due": "2027-02-24",
+"entry": null,
+"excerpt": "京都市: 共通メニューなどをスキップして本文へ English 한글 中文簡体 中文繁體 やさしい日本語 読み上げ ふりがな はずす 文字サイズ 標準 拡大 お問い合わせ 市役所へのアクセス 組織一覧 スマートフォン表示用の情報をスキップ English 한글 中文簡体 中文繁體 トップページ 暮らしの情報 観光・文化・産業 子育て・教育 健康・福祉 まちづくり 市政情報 スマートフォン表示用の情報をスキップ toggle navigation メニュー 閉じる トップページ 暮らしの情報 観光・文化・産業 子育て",
+"first": "2026-12-26",
+"id": "230afd470294",
+"issued": "2026-12-26",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「次期京都市伝統産業活性化推進計画(仮称)事前調査検討業務」プロポーザルの実施について",
+"org": "京都府京都市",
+"pref": "京都府",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kyoto.lg.jp/sankan/page/0000193980.html"
+},
+"2313eada61e0": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": "2027-02-05",
+"entry": "2027-01-25",
+"excerpt": "大阪市:令和9年度 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探",
+"first": "2026-12-26",
+"id": "2313eada61e0",
+"issued": "2026-12-26",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "「外国人児童生徒等への学習支援業務委託(外国につながる児童生徒の学習言語定着支援事業)」事業者募集について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/nishinari/0000694655.html"
 },
 "2394625baf5e": {
 "budget": 70770000,
@@ -2358,6 +2503,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kyoto.lg.jp/sankan/page/0000260639.html"
+},
+"26a334b60695": {
+"budget": 9525000,
+"cats": [
+"web"
+],
+"city": "静岡市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": ":静岡市公式ホームページ 本文へスキップします。 静岡市 検索 メニュー キーワード検索 SEARCH MENU キーワードから探す ページIDから探す 検索の方法 よく見られている情報 よく見られている情報 便利ガイド LIVING GUIDE もっと見る 寄せられた市政へのご意見・ご提案 施設案内 イベント情報 Foreign Language 文字サイズ・色合い変更 ふりがなON 閉じる お問い合わせ 緊急情報 防災・安全 くらし・手続き 子育て・教育 健康・医療・福祉 しごと・産業 観光・文化・スポーツ 市",
+"first": "2026-12-26",
+"id": "26a334b60695",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【募集要項(案)の公表】公募型プロポーザル「静岡市蒲原屋内遊び場整備運営事業」",
+"org": "静岡県静岡市",
+"pref": "静岡県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.shizuoka.lg.jp/s5783/s013084.html"
 },
 "27307dd7e444": {
 "budget": null,
@@ -2744,6 +2914,29 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/tennoji/0000694272.html"
+},
+"2aead03b28d6": {
+"budget": null,
+"cats": [
+"training"
+],
+"city": "港区",
+"due": "2027-01-21",
+"entry": null,
+"excerpt": "1港区立小・中学校スクールカウンセラー及びスクールソーシャルワーカー派遣事業候補者募集要項1 目的児童・生徒及び保護者が抱える課題に対応するため、知識及び経験を有するスクールカウンセラー(SC)及びスクールソーシャルワーカー(SSW)を区立小・中学校に配置し、相談支援や教職員への助言、関係機関との連携等を通じて、教育相談体制及び支援体制の充実を図る事業です。 事業を実施するためには、専門性を有する人材の確保・選定、研修、学校への適切な配置、欠員時の代替派遣、教育委員会及び学校との連携体制等を備えた事業者を選定する必",
+"first": "2026-12-26",
+"id": "2aead03b28d6",
+"issued": "2026-12-25",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "港区立小・中学校スクールカウンセラー及びスクールソーシャルワーカー派遣事業候補者をプロポーザル方式により募集します",
+"org": "東京都港区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.minato.tokyo.jp/documents/185401/boshuyoukou.pdf"
 },
 "2b002300d8db": {
 "budget": 2500000,
@@ -3446,6 +3639,31 @@
 "track": false,
 "url": "https://www.pa.ktr.mlit.go.jp/yokohamagicho/notice/kouji20261118.pdf"
 },
+"3668e341d7f6": {
+"budget": 20152000,
+"cats": [
+"event"
+],
+"city": "浜松市",
+"dated": true,
+"due": "2027-02-05",
+"entry": "2027-01-15",
+"excerpt": "/浜松市 本文へスキップします。 サイト内検索へスキップします。 浜松市 お知らせ 防災 救急医療・消防 施設 ごみ Language 手続き くらし 子育て 教育 健康・医療 福祉 観光・魅力 イベント 創業・産業 ビジネス 市政 緊急情報 サイト内を検索 ホーム > 創業・産業・ビジネス > 発注情報(入札・契約) > 業務委託・賃貸借 > 一般競争入札・公募型プロポーザル情報(業務委託・賃貸借) > ここから本文です。 更新日:2026年12月25日 業務委託名 令和9年度浜松市あいホール相談室等相談業務 業",
+"first": "2026-12-26",
+"id": "3668e341d7f6",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度浜松市あいホール相談室等相談業務(公募型プロポーザル)",
+"org": "静岡県浜松市",
+"pref": "静岡県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.hamamatsu.shizuoka.jp/ud/bid/r9aiho-rusoudansitutousoudangyoumu.html"
+},
 "36aa31211343": {
 "budget": 14000000,
 "cats": [
@@ -3665,6 +3883,29 @@
 "seen": "2026-11-05",
 "track": false,
 "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/kouji_taiikukanhoka_setsubi_sekkei.pdf"
+},
+"3981cac92c6b": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "伊予市",
+"due": "2026-12-25",
+"entry": null,
+"excerpt": "伊予市子育て支援センター「あおぞら」運営業務及び伊予市ファミリー・サポート・センター「マミ♡サポ」運営業務プロポーザル募集要領基 本 情 報件名伊予市子育て支援センター「あおぞら」運営業務及び伊予市ファミリー・サポート・センター「マミ♡サポ」運営業務公募型プロポーザル所管課 伊予市市民福祉部子育て支援課公告日参加表明提案書提出令和8年12月25日(金曜日)期限:令和9年1月15日(金曜日)まで期限:令和9年2月 4日(木曜日)まで問合せ先提出先愛媛県伊予市米湊820 伊予市市民福祉部子育て支援課TEL:089-98",
+"first": "2026-12-26",
+"id": "3981cac92c6b",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "伊予市子育て支援センター「あおぞら」運営業務及び伊予市ファミリー・サポート・センター「マミ♡サポ」運営業務プロポーザルの実施について",
+"org": "愛媛県伊予市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.iyo.lg.jp/kosodateshien/documents/aomamipuropoboshuuyouryou.pdf"
 },
 "3a25c6ffd66a": {
 "budget": null,
@@ -4914,6 +5155,29 @@
 "track": true,
 "url": "https://www.city.edogawa.tokyo.jp/documents/73814/jisshiyoryo.pdf"
 },
+"4e8287a6466c": {
+"budget": null,
+"cats": [
+"ai"
+],
+"city": "港区",
+"due": null,
+"entry": null,
+"excerpt": "keywords: boshuyokoauthor: 港区ctime: 2026/12/24 19:45:15mtime: 2026/12/24 19:45:15soft_label: Microsoft: Print To PDFtitle: boshuyokosoftware: 港区keywords: boshuyokosubject: boshuyoko - 1 -仕 様 書1 件名日本語適応指導支援等業務委託2 履行期間令和9年4月1日から令和10年3月31日まで3 履行場所(1)日本語適応指導別紙1のとお",
+"first": "2026-12-26",
+"id": "4e8287a6466c",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "日本語適応指導支援等業務委託事業候補者をプロポーザル方式により募集します",
+"org": "東京都港区",
+"pref": "東京都",
+"roster": false,
+"seen": "2026-12-25",
+"track": false,
+"url": "https://www.city.minato.tokyo.jp/documents/185429/boshuyoko.pdf"
+},
 "4f239d158630": {
 "budget": null,
 "cats": [
@@ -5182,6 +5446,55 @@
 "seen": "2026-11-05",
 "track": false,
 "url": "https://www.pref.chiba.lg.jp/shoji/nyuu-kei/buppin-itaku/sennmonjidour8.html"
+},
+"5263c1425b0d": {
+"budget": 1595000,
+"cats": [
+"training",
+"event"
+],
+"city": "仙台市",
+"due": null,
+"entry": null,
+"excerpt": "農業分野における企業誘致推進セミナー開催業務 企画提案募集要領農業分野における企業誘致推進セミナー開催業務(以下「本業務」という。)の委託に当たり、公募型プロポーザル方式により、最も優れた提案及び能力を有し、最も適格と判断される事業者を選定するために必要な事項を定めるものである。 第1 募集事項1 委託業務名 農業分野における企業誘致推進セミナー開催業務2 事業目的 県内市町村の農業分野における企業誘致の機運醸成及び受入体制整備への着手3 業務内容(1)業務内容 別紙1「農業分野における企業誘致推進セミナー開催業務",
+"first": "2026-12-26",
+"id": "5263c1425b0d",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "農業分野における企業誘致推進セミナー開催業務の企画提案について(募集終了)",
+"org": "宮城県仙台市",
+"pref": "宮城県",
+"roster": false,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.pref.miyagi.jp/documents/66888/01_guidelines.pdf"
+},
+"528c3801f817": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-26",
+"id": "528c3801f817",
+"issued": "2026-12-26",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "大阪市プレミアム付食事券2027事業業務委託",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/keizaisenryaku/0000695314.html"
 },
 "52cdaae80b7d": {
 "budget": null,
@@ -6290,6 +6603,29 @@
 "track": true,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/nishiyodogawa/0000614853.html"
 },
+"5fd9b710f94a": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "姫路市",
+"due": null,
+"entry": null,
+"excerpt": "入札公告次のとおり一般競争入札に付します。 令和8年12月25日経理責任者 独立行政法人国立病院機構姫路医療センター院長 河村 哲治◎調達機関番号597 ◎所在地番号28○第09310号(No.09310)1 調達内容(1) 品目分類番号 75(2) 調達件名 清掃業務委託一式(3) 調達案件の仕様等 入札説明書及び仕様書による(4) 履行期間 令和9年4月1日から令和12年3月31日まで(5) 履行場所 独立行政法人国立病院機構姫路医療センター(6) 入札方法 落札者の決定は、一般競争入札(総合評価落札方式)をも",
+"first": "2026-12-26",
+"id": "5fd9b710f94a",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "2026122501.pdf",
+"org": "独立行政法人国立病院機構姫路医療センター",
+"pref": "兵庫県",
+"roster": false,
+"seen": "2026-12-25",
+"track": false,
+"url": "https://himeji.hosp.go.jp/files/img/pages/chotatu/2026122501.pdf"
+},
 "6062fb76af06": {
 "budget": null,
 "cats": [
@@ -6657,6 +6993,32 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/suminoe/0000694946.html"
 },
+"63cde4c0bb8f": {
+"budget": null,
+"cats": [
+"pr",
+"design"
+],
+"city": "岡山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "| 岡山市 共通メニューなどをスキップして本文へ 文字サイズ 標準 拡大 音声読み上げ・ふりがな Languages English 中文简体 中文繁體 한국어 Português Español Français Italiano Deutsch Việt Nam Bahasa Indonesia Tagalog ไทย नेपाली 検索 記事ID検索 半角数字10桁以内で入力してください。 検索 ホーム くらしの情報 観光 イベント 事業者情報 市政情報 防災情報 防災情報 Language English ",
+"first": "2026-12-26",
+"id": "63cde4c0bb8f",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "広報紙「市民のひろばおかやま」特集記事及びインタビュー記事企画・編集業務委託に係る企画競争の実施について(予告)",
+"org": "岡山県岡山市",
+"pref": "岡山県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.okayama.jp/jigyosha/0000024145.html"
+},
 "642768c6f717": {
 "budget": null,
 "cats": [
@@ -6750,6 +7112,29 @@
 "seen": "2026-11-04",
 "track": true,
 "url": "https://betsukai.jp/resources/output/contents/file/release/7283/81464/boshu.pdf"
+},
+"65077e4eb1be": {
+"budget": 20185000,
+"cats": [
+"other"
+],
+"city": "豊島区",
+"due": "2027-02-22",
+"entry": null,
+"excerpt": "豊島区住宅白書改訂支援業務プロポーザル募集要項1 目的本募集要項は、豊島区住宅白書改訂支援業務を委託する事業者を公募型プロポーザル方式により選定するため、必要な手続き、参加資格、審査方法等を定めるものである。 本要項に基づき、次のとおり企画提案書を募集する。 2 業務内容(1)業務名称豊島区住宅白書改訂支援業務(2)業務目的豊島区住宅白書改定支援業務仕様書「2 目的」のとおりとする。 (3)業務内容本業務は、国の住生活基本計画が令和8年に、東京都住宅マスタープランが令和9年にそれぞれ改定されることを踏まえ、令和10",
+"first": "2026-12-26",
+"id": "65077e4eb1be",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "豊島区住宅白書改訂支援業務プロポーザルを実施します",
+"org": "東京都豊島区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.toshima.lg.jp/documents/58746/youkou.pdf"
 },
 "653f13eb0723": {
 "budget": 16958891,
@@ -6872,6 +7257,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kyoto.lg.jp/sankan/page/0000324466.html"
+},
+"66c1fb3de191": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "岡山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "| 岡山市 共通メニューなどをスキップして本文へ 文字サイズ 標準 拡大 音声読み上げ・ふりがな Languages English 中文简体 中文繁體 한국어 Português Español Français Italiano Deutsch Việt Nam Bahasa Indonesia Tagalog ไทย नेपाली 検索 記事ID検索 半角数字10桁以内で入力してください。 検索 ホーム くらしの情報 観光 イベント 事業者情報 市政情報 防災情報 防災情報 Language English ",
+"first": "2026-12-26",
+"id": "66c1fb3de191",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度岡山市政テレビ制作等に関する業務委託に係る企画競争の実施について(予告)",
+"org": "岡山県岡山市",
+"pref": "岡山県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.okayama.jp/jigyosha/0000077530.html"
 },
 "66ca9fc7aab7": {
 "budget": null,
@@ -7016,6 +7426,57 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.kumamoto.jp/kiji00374141/index.html"
+},
+"689599318a4d": {
+"budget": null,
+"cats": [
+"web"
+],
+"city": "郡山市",
+"dated": true,
+"due": "2027-01-29",
+"entry": null,
+"excerpt": "- 郡山市公式ウェブサイト ページの先頭です。 メニューを飛ばして本文へ さがす メニュー 閉じる 閲覧補助 閉じる 閲覧補助 このウェブサイトの使い方 サイトマップ 音声読み上げ <外部リンク> 文字サイズ 標準 拡大 背景色変更 白 黒 青 さがす 閉じる さがす サイト内検索 Googleカスタム検索 検索対象 すべて ページ PDF ページID検索 ページIDとは 分類でさがす 組織でさがす カレンダーでさがす よくある質問でさがす 注目ワード ユニバーサルデザイン ベビーファースト ワクチン 職員募集 市",
+"first": "2026-12-26",
+"id": "689599318a4d",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "令和9年度郡山市子どもの学習・生活支援事業業務委託の公募型プロポーザルの実施について",
+"org": "福島県郡山市",
+"pref": "福島県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.koriyama.lg.jp/site/keiyakuportal/168588.html"
+},
+"691a0cacf5e6": {
+"budget": 10030000,
+"cats": [
+"system",
+"pr"
+],
+"city": "浜松市",
+"dated": true,
+"due": "2027-02-03",
+"entry": "2027-01-15",
+"excerpt": "/浜松市 本文へスキップします。 サイト内検索へスキップします。 浜松市 お知らせ 防災 救急医療・消防 施設 ごみ Language 手続き くらし 子育て 教育 健康・医療 福祉 観光・魅力 イベント 創業・産業 ビジネス 市政 緊急情報 サイト内を検索 ホーム > 創業・産業・ビジネス > 発注情報(入札・契約) > 業務委託・賃貸借 > 一般競争入札・公募型プロポーザル情報(業務委託・賃貸借) > ここから本文です。 更新日:2026年12月25日 業務委託名 デジタルプロモーション業務 業務委託の場所 浜",
+"first": "2026-12-26",
+"id": "691a0cacf5e6",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "デジタルプロモーション業務(公募型プロポーザル)",
+"org": "静岡県浜松市",
+"pref": "静岡県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.hamamatsu.shizuoka.jp/kanko/bid/2027degital.html"
 },
 "699e7e20ad7d": {
 "budget": 7200000,
@@ -8136,6 +8597,31 @@
 "track": false,
 "url": "https://www.city.kitakyushu.lg.jp/files/001242744.pdf"
 },
+"79bc7cf2ef4c": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "岡山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "| 岡山市 共通メニューなどをスキップして本文へ 文字サイズ 標準 拡大 音声読み上げ・ふりがな Languages English 中文简体 中文繁體 한국어 Português Español Français Italiano Deutsch Việt Nam Bahasa Indonesia Tagalog ไทย नेपाली 検索 記事ID検索 半角数字10桁以内で入力してください。 検索 ホーム くらしの情報 観光 イベント 事業者情報 市政情報 防災情報 防災情報 Language English ",
+"first": "2026-12-26",
+"id": "79bc7cf2ef4c",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "岡山市就職サポート事業等委託に係る企画競争の実施について(予告)",
+"org": "岡山県岡山市",
+"pref": "岡山県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.okayama.jp/jigyosha/0000086180.html"
+},
 "79caa496ca4b": {
 "budget": null,
 "cats": [
@@ -8207,6 +8693,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/nishinari/0000694904.html"
+},
+"7b356799b3ab": {
+"budget": 45342000,
+"cats": [
+"ai"
+],
+"city": "川崎市",
+"dated": true,
+"due": "2027-01-27",
+"entry": "2027-01-22",
+"excerpt": "川崎市 : 共通メニューなどをスキップして本文へ トップ 検索 Language 閉じる Machine Translation English 中文簡体 中文繁體 한글 Português Español Filipino Tiếng Việt やさしい 日本語 元に戻す がいこくじんのかたへ 閉じる よくある質問 FAQ AIチャットボット 外部リンク オンライン手続 ほか 閉じる オンライン手続 かわさき ネットdeスマート ふれあいネット 公共施設利用予約 外部リンク 粗大ごみ受付 外部リンク 閉じる メニ",
+"first": "2026-12-26",
+"id": "7b356799b3ab",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "川崎市社会的養護自立支援拠点事業業務委託に関する公募型プロポーザルの実施について",
+"org": "神奈川県川崎市",
+"pref": "神奈川県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kawasaki.jp/templates/proposal/450/0000192633.html"
 },
 "7cd34028a021": {
 "budget": null,
@@ -8452,6 +8963,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/chuo/0000691629.html"
 },
+"7f5a2833e65d": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "岡山市",
+"dated": false,
+"due": null,
+"entry": null,
+"excerpt": "| 岡山市 共通メニューなどをスキップして本文へ 文字サイズ 標準 拡大 音声読み上げ・ふりがな Languages English 中文简体 中文繁體 한국어 Português Español Français Italiano Deutsch Việt Nam Bahasa Indonesia Tagalog ไทย नेपाली 検索 記事ID検索 半角数字10桁以内で入力してください。 検索 ホーム くらしの情報 観光 イベント 事業者情報 市政情報 防災情報 防災情報 Language English ",
+"first": "2026-12-26",
+"id": "7f5a2833e65d",
+"issued": "2026-12-26",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "岡山市居住支援事業等委託(単価契約)への参加者の有無を確認する公募の実施について(予告)",
+"org": "岡山県岡山市",
+"pref": "岡山県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.okayama.jp/jigyosha/0000066595.html"
+},
 "7fab64bd7688": {
 "budget": null,
 "cats": [
@@ -8573,6 +9109,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/420070.html"
+},
+"81e2d0dfca47": {
+"budget": 2200000,
+"cats": [
+"event"
+],
+"city": "八戸市",
+"dated": true,
+"due": null,
+"entry": "2027-01-19",
+"excerpt": "/八戸市 本文へ 組織から探す 施設を探す 文字サイズ 背景色変更 language English 한국어 中文(簡体字) 中文(繁体字) 日本語 音声読み上げ 暮らし・手続き 健康・福祉 子育て・学校 文化・スポーツ 事業者向け 施設案内 行政情報 メインメニュー 暮らし・手続き 健康・福祉 子育て・学校 文化・スポーツ 事業者向け 施設案内 行政情報 観光・イベント情報 移住情報 探す 組織から探す 施設を探す アクセシビリティ 音声読み上げ 文字サイズ 背景色変更 PCサイトを表示 メニューを閉じる 現在の",
+"first": "2026-12-26",
+"id": "81e2d0dfca47",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "【募集】みちのく潮風トレイル・八戸十和田トレイルフォーラム開催業務委託に係る公募型プロポーザルの実施",
+"org": "青森県八戸市",
+"pref": "青森県",
+"roster": true,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.hachinohe.aomori.jp/jigyoshamuke/nyusatsu_keiyaku/kobojoho/27259.html"
 },
 "825e83ef518f": {
 "budget": null,
@@ -9715,6 +10276,30 @@
 "track": false,
 "url": "https://www.city.sasebo.lg.jp/zaimu/shikei/r8_lease_back_etc.html"
 },
+"92edc96884be": {
+"budget": 32156000,
+"cats": [
+"pr",
+"design"
+],
+"city": "大船渡市",
+"due": "2027-02-05",
+"entry": "2027-01-18",
+"excerpt": "令和9年度大船渡市広報紙デザイン・レイアウト編集及び印刷製本等業務 企画提案募集要領令和8年12月大船渡市 企画政策部 デジタル戦略課- 1 -「令和9年度大船渡市広報紙デザイン・レイアウト編集及び印刷製本等業務」企画提案募集要領この企画提案募集要領は、大船渡市(以下「本市」という。)が実施する「令和9年度大船渡市広報紙デザイン・レイアウト編集及び印刷製本等業務」(以下「本業務」という。)に係る契約候補者の選定に関し、契約する事業者(以下「受託者」という。)に要求する業務の仕様等を明らかにし、企画提案に参加する者の",
+"first": "2026-12-26",
+"id": "92edc96884be",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "「令和9年度大船渡市広報紙デザイン・レイアウト編集及び印刷製本等業務」の公募型プロポーザルの実施について",
+"org": "岩手県大船渡市",
+"pref": "岩手県",
+"roster": false,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000007253_00/%E4%BC%81%E7%94%BB%E6%8F%90%E6%A1%88%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98_.pdf"
+},
 "93ce694a9dfa": {
 "budget": 3729000,
 "cats": [
@@ -9954,6 +10539,29 @@
 "track": true,
 "url": "https://www.city.shiga-konan.lg.jp/material/files/group/6/1_Youryou.pdf"
 },
+"96d3a0da0053": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "松山市",
+"due": "2027-01-29",
+"entry": "2027-01-22",
+"excerpt": "募集要領1.件 名 松山市滞納整理システム構築業務委託(債務負担行為)2.概要及び目的本委託は「地方公共団体情報システムの標準化に関する法律」に基づき、「松山市滞納整理システム」の再構築を行い、ガバメントクラウド上で稼働する標準準拠システムを導入するものである。 国が示す地方公共団体情報システム標準化基本方針や非機能要件の標準仕様書等に基づき本市が求める期限までに標準準拠システムの稼働及び安定運用を行い、効率的・効果的な債権管理・回収を実現することを目的とする。 3.業務内容 仕様書のとおり4.履行期間 契約締結日",
+"first": "2026-12-26",
+"id": "96d3a0da0053",
+"issued": "2026-12-25",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "松山市滞納整理システム構築業務委託(債務負担行為)(公募型プロポーザル方式)(納付推進課)",
+"org": "愛媛県松山市",
+"pref": "愛媛県",
+"roster": false,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tainousisutemurfp.files/bosyuuyouryou.pdf"
+},
 "9717dd57ed7a": {
 "budget": 10494000000,
 "cats": [
@@ -10096,6 +10704,31 @@
 "seen": "2026-11-10",
 "track": true,
 "url": "https://www.city.setagaya.lg.jp/documents/36264/koukokubun.pdf"
+},
+"9a8d1d59e575": {
+"budget": 4800000,
+"cats": [
+"pr"
+],
+"city": "浜松市",
+"dated": true,
+"due": "2027-02-03",
+"entry": "2027-01-15",
+"excerpt": "/浜松市 本文へスキップします。 サイト内検索へスキップします。 浜松市 お知らせ 防災 救急医療・消防 施設 ごみ Language 手続き くらし 子育て 教育 健康・医療 福祉 観光・魅力 イベント 創業・産業 ビジネス 市政 緊急情報 サイト内を検索 ホーム > 創業・産業・ビジネス > 発注情報(入札・契約) > 業務委託・賃貸借 > 一般競争入札・公募型プロポーザル情報(業務委託・賃貸借) > ここから本文です。 更新日:2026年12月25日 業務委託名 SNS発信業務 業務委託の場所 浜松市ほか 業",
+"first": "2026-12-26",
+"id": "9a8d1d59e575",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "SNS発信業務(公募型プロポーザル)",
+"org": "静岡県浜松市",
+"pref": "静岡県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.hamamatsu.shizuoka.jp/kanko/sns/keiyaku.html"
 },
 "9b32ab0637c8": {
 "budget": null,
@@ -10361,6 +10994,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/green/desk.html"
+},
+"9e7b95a227ac": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "熊本市",
+"dated": true,
+"due": "2027-02-10",
+"entry": "2027-01-18",
+"excerpt": "﻿ 【公募型企画提案(コンペ)方式】熊本競輪場選手宿舎及び選手管理棟給食業務委託(単価契約)について / 熊本市公式サイト ヘッダーをスキップ オープニングへ 閲覧支援 Language さがす 緊急情報 自動で開かない 緊急情報 一覧へ | 防災サイト ハザードマップ 避難場所 避難情報 避難所情報 配備体制状況 Language Language English 中文(简体字) 中文(繁體字) 한국어 日本語 やさしい日本語 元に戻す 閲覧支援 文字サイズを変更する 背景色を変更する 音声読み上げ 読み上げる ",
+"first": "2026-12-26",
+"id": "9e7b95a227ac",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "緊急情報【公募型企画提案(コンペ)方式】熊本競輪場選手宿舎及び選手管理棟給食業務委託(単価契約)について",
+"org": "熊本県熊本市",
+"pref": "熊本県",
+"roster": true,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kumamoto.jp/kiji00374321/index.html"
 },
 "9e84c5a0df49": {
 "budget": 8241200,
@@ -11098,6 +11756,29 @@
 "track": true,
 "url": "https://www.city.arakawa.tokyo.jp/a004/keiyaku/kuhoukuhoujr.html"
 },
+"aadca8d26ddf": {
+"budget": 111804000,
+"cats": [
+"pr"
+],
+"city": "沖縄市",
+"due": "2027-01-29",
+"entry": "2027-01-29",
+"excerpt": "1沖縄こどもの国フィッシャーマンズエリア整備工事に係る公募型プロポーザル実施要領1.工事概要(1)目 的:沖縄こどもの国の中央広場を挟んだ南側池エリアでは、スプラッシュパークやプロジェクションマッピング等を展開し、レクリエーションの充実や観光誘客に取り組んでいる。 一方で、北側池エリア(以下、フィッシャーマンズエリア:「FD エリア」)では、老朽化したデッキや舗装、また環境演出サイン等の不足によりFDエリアの有効活用に至っていないため、来園者の安全性、快適性等の向上を図り、中央広場及び南北の池エリアの一体活用による",
+"first": "2026-12-26",
+"id": "aadca8d26ddf",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "沖縄こどもの国フィッシャーマンズエリア整備工事に係る公募型プロポーザル(簡易型)について",
+"org": "沖縄県沖縄市",
+"pref": "沖縄県",
+"roster": false,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.okinawa.okinawa.jp/documents/25038/jissiyouryou01.pdf"
+},
 "aaf139c8164a": {
 "budget": null,
 "cats": [
@@ -11216,6 +11897,29 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/higashisumiyoshi/0000666512.html"
+},
+"b0312415fbc7": {
+"budget": 12000000,
+"cats": [
+"event"
+],
+"city": "下関市",
+"due": "2027-01-21",
+"entry": "2027-01-04",
+"excerpt": "プロポーザル公告公募型プロポーザル方式により、春季イベント実施業務に伴う受託候補者を選定するので、下記のとおり公告する。 令和8年(2026年)12月25日下関市ボートレース事業管理者ボートレース企業局長 和田 英一記1 業務の名称春季イベント実施業務2 業務内容及び参加申請方法等別添の「春季イベント実施業務プロポーザル実施要領」のとおり3 本業務に関する事務の担当部局下関市ボートレース企業局 ボートレース事業課 広報戦略グループ〒752-8511 山口県下関市長府松小田東町1番1号電話:083-246-1161F",
+"first": "2026-12-26",
+"id": "b0312415fbc7",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "春季イベント実施業務業務に係るプロポーザルの実施について",
+"org": "山口県下関市",
+"pref": "山口県",
+"roster": true,
+"seen": "2026-12-25",
+"track": false,
+"url": "https://www.city.shimonoseki.lg.jp/uploaded/life/167920_666151_misc.pdf"
 },
 "b0efdb99a53e": {
 "budget": 4960000,
@@ -11914,6 +12618,31 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kita/0000694803.html"
+},
+"b8d9fa14195b": {
+"budget": 165600000,
+"cats": [
+"system"
+],
+"city": "熊本市",
+"dated": true,
+"due": "2027-01-26",
+"entry": "2027-01-14",
+"excerpt": "﻿ 【公募型プロポーザル】熊本市観光案内業務 / 熊本市公式サイト ヘッダーをスキップ オープニングへ 閲覧支援 Language さがす 緊急情報 自動で開かない 緊急情報 一覧へ | 防災サイト ハザードマップ 避難場所 避難情報 避難所情報 配備体制状況 Language Language English 中文(简体字) 中文(繁體字) 한국어 日本語 やさしい日本語 元に戻す 閲覧支援 文字サイズを変更する 背景色を変更する 音声読み上げ 読み上げる やさしい日本語 適用する 元に戻す MENU TOP よ",
+"first": "2026-12-26",
+"id": "b8d9fa14195b",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "緊急情報【公募型プロポーザル】熊本市観光案内業務",
+"org": "熊本県熊本市",
+"pref": "熊本県",
+"roster": true,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.kumamoto.jp/kiji00374206/index.html"
 },
 "b98c3ebd9ddc": {
 "budget": 2700000,
@@ -12624,6 +13353,31 @@
 "track": false,
 "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/kokuji_kougakukeiD2_kenchiku.pdf"
 },
+"c38ae3e9feef": {
+"budget": null,
+"cats": [
+"system"
+],
+"city": "熊本市",
+"dated": true,
+"due": "2027-02-15",
+"entry": "2027-01-14",
+"excerpt": "﻿ 熊本市ファミリー・サポート・センター事業に係る公募型プロポーザル審査の実施について / 熊本市公式サイト ヘッダーをスキップ オープニングへ 閲覧支援 Language さがす 緊急情報 自動で開かない 緊急情報 一覧へ | 防災サイト ハザードマップ 避難場所 避難情報 避難所情報 配備体制状況 Language Language English 中文(简体字) 中文(繁體字) 한국어 日本語 やさしい日本語 元に戻す 閲覧支援 文字サイズを変更する 背景色を変更する 音声読み上げ 読み上げる やさしい日本語",
+"first": "2026-12-26",
+"id": "c38ae3e9feef",
+"issued": "2026-12-22",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "緊急情報熊本市ファミリー・サポート・センター事業に係る公募型プロポーザル審査の実施について",
+"org": "熊本県熊本市",
+"pref": "熊本県",
+"roster": true,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.kumamoto.jp/kiji00374342/index.html"
+},
 "c3beced553ee": {
 "budget": 39612100,
 "cats": [
@@ -13052,6 +13806,29 @@
 "track": false,
 "url": "https://www.town.toin.lg.jp/material/files/group/1/shimin_koukoku.pdf"
 },
+"ca3ac803be1a": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "あわら市",
+"due": null,
+"entry": null,
+"excerpt": "あわら市障害者相談支援事業業務仕様書1 委託業務名令和9年度あわら市障害者相談支援事業委託業務2 業務目的本仕様書は、障害者の日常生活及び社会生活を総合的に支援するための 法律(以下「法」という。) 第 77 条第1項第3号に規定する事業等(以下「 障害者相談支援事業」という。)の業務に関して、 あわら市相談支援事業実施要綱に定めるもののほか、事業の業務に関して必要な事項を定める。 3 委託期間令和9年4月1日から 令和10年3月31日までとする。 4 担当圏域本業務を行う担当圏域は、あわら市内とする。 ただし、当",
+"first": "2026-12-26",
+"id": "ca3ac803be1a",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "令和9年度あわら市障害者相談支援事業委託業務における公募型プロポーザルの実施について",
+"org": "福井県あわら市",
+"pref": "福井県",
+"roster": false,
+"seen": "2026-12-25",
+"track": false,
+"url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0106/p015793_d/fil/1-3.pdf"
+},
 "ca65e01c1759": {
 "budget": null,
 "cats": [
@@ -13293,6 +14070,29 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kodomo/0000692258.html"
 },
+"ccf704214393": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "北九州市",
+"due": null,
+"entry": null,
+"excerpt": "",
+"first": "2026-12-26",
+"id": "ccf704214393",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【令和9年2月1日(月曜日)締切】(仮称)スプリングパークinメディアドーム開催運営業務(公募型プロポーザル)",
+"org": "福岡県北九州市",
+"pref": "福岡県",
+"roster": false,
+"seen": "2026-12-25",
+"track": false,
+"url": "https://www.city.kitakyushu.lg.jp/files/001244132.pdf"
+},
 "cd2e99edd305": {
 "budget": null,
 "cats": [
@@ -13487,6 +14287,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/iryoken.html"
+},
+"cf4e34876ece": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": "2027-02-19",
+"entry": "2027-01-18",
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-26",
+"id": "cf4e34876ece",
+"issued": "2026-12-26",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "道頓堀川水辺空間利用に関するマーケット・サウンディング調査及び管理運営事業者公募資料作成等支援業務委託",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/kensetsu/0000695370.html"
 },
 "cf9bd8ecb1c7": {
 "budget": null,
@@ -13688,6 +14513,29 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/nishinari/0000694139.html"
 },
+"d30b6a09df22": {
+"budget": 893125580,
+"cats": [
+"other"
+],
+"city": "世田谷区",
+"due": "2027-02-03",
+"entry": "2027-01-13",
+"excerpt": "1公募型プロポーザルに係る手続き開始のお知らせ次のとおり提案書の提出を求めます。 令和8年12月25日世田谷区1 業務概要(1)件名世田谷区ファミリー・アテンダント事業および世田谷区バースデーサポート事業に係る業務委託(単価契約)(2)業務内容詳細は、実施要領兼説明書別紙1「業務内容説明書(予定仕様書)」のとおり。 (ア)世田谷区ファミリー・アテンダント事業子育て世帯への定期的な家庭訪問等により、子育て世帯の抱える日常的な困りごとや悩みの早期把握及び児童館やおでかけひろばへのつなぎを始めとする地域の子育て支援情報や",
+"first": "2026-12-26",
+"id": "d30b6a09df22",
+"issued": "2026-12-25",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "「世田谷区ファミリー・アテンダント事業および世田谷区バースデーサポート事業に係る業務委託(単価契約)」公募型プロポーザルの実施について",
+"org": "東京都世田谷区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.setagaya.lg.jp/documents/37268/koukokubun.pdf"
+},
 "d32a921ef043": {
 "budget": null,
 "cats": [
@@ -13756,6 +14604,31 @@
 "seen": "2026-12-01",
 "track": false,
 "url": "https://www.city.iyo.lg.jp/toshiseibi/machizukuri/toshi/documents/boshuuyouryou_2.pdf"
+},
+"d4662e706afe": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "大阪市",
+"dated": false,
+"due": null,
+"entry": "2027-02-01",
+"excerpt": "大阪市: 共通メニューなどをスキップして本文へ Language ふりがな はずす 読み上げ 文字サイズ 拡大 標準 背景色 標準 青 黄 黒 くらし イベント・観光 産業・ビジネス 市政 メニュー 閉じる サイト・ナビ くらし イベント・観光 産業・ビジネス 市政 大阪市トップページ 支援機能 Language ふりがな 読み上げ 背景色 標準 青 黄 黒 閉じる 検索 検索ヘルプ よくある質問 選んで探す 組織から探す 区役所 局・室 検索 検索ヘルプ 他の探し方 よくある質問 選んで探す 組織から探す 閉じる",
+"first": "2026-12-26",
+"id": "d4662e706afe",
+"issued": "2026-12-26",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "令和9年度「ひらの青春生活応援事業」業務委託にかかる公募型プロポーザルの実施について",
+"org": "大阪府大阪市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/hirano/0000695405.html"
 },
 "d4d5a84cbab2": {
 "budget": null,
@@ -13997,6 +14870,29 @@
 "seen": "2026-11-24",
 "track": false,
 "url": "https://www.city.kashiwa.lg.jp/documents/47178/bosyu.pdf"
+},
+"d6916fb93b99": {
+"budget": null,
+"cats": [
+"other"
+],
+"city": "港区",
+"due": "2027-01-21",
+"entry": null,
+"excerpt": "1港区立幼稚園・学校介助員及びスペシャルニーズアシスタント人材派遣事業候補者募集要項1 目的支援を必要とする幼児・児童・生徒への対応が多様化する中で、幼稚園、学校介助員及び小・中学校スペシャルニーズアシスタントの配置は必要不可欠なものです。 したがって、本事業を円滑に実施することで、支援を必要とする幼児・児童・生徒が適切な介助及び学習支援を受けられるようになり、教育・保育の質の向上と安定的な支援体制の確保につながります。 幼児・児童・生徒の状況や特性を把握し、介助及び学習支援の十分な質の確保と安定的な実施を保障する",
+"first": "2026-12-26",
+"id": "d6916fb93b99",
+"issued": "2026-12-25",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "港区立幼稚園・学校介助員及びスペシャルニーズアシスタント人材派遣事業候補者をプロポーザル方式により募集します",
+"org": "東京都港区",
+"pref": "東京都",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.minato.tokyo.jp/documents/185400/20261223145732.pdf"
 },
 "d7730eb112a9": {
 "budget": 7500000,
@@ -14311,6 +15207,31 @@
 "src": "crawl",
 "track": true,
 "url": "https://www.city.kyoto.lg.jp/sankan/page/0000346964.html"
+},
+"dd5de40abf6d": {
+"budget": 5600000,
+"cats": [
+"system"
+],
+"city": "豊中市",
+"dated": true,
+"due": "2027-01-27",
+"entry": "2027-01-22",
+"excerpt": "豊中市 このページの本文へ移動 Language 音声読み上げ/文字拡大 検索 閉じる キーワード・ページ番号検索 キーワードから探す 半角数字9桁を入力してください キーワード検索 ページ番号検索 検索について よく検索されるキーワード マイナ保険証 粗大ごみ コンビニ交付 給付金 パスポート ごみの分別 保険料 来庁予約 戸籍に記載される予定のフリガナ 手続きを探す イベントを探す よくある質問 相談の窓口 市民の声 豊中市総合コールセンター 〔TEL〕06-6858-5050 閉じる 緊急・災害 くらし・手続",
+"first": "2026-12-26",
+"id": "dd5de40abf6d",
+"issued": "2026-12-25",
+"jv": true,
+"kind": "open",
+"local": false,
+"name": "若者による企画立案・実践事業(#ユースモ)支援業務運営事業者選定にかかる公募型プロポーザルの実施について",
+"org": "大阪府豊中市",
+"pref": "大阪府",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.toyonaka.osaka.jp/jigyosya/proposal/jisshichu/youthumo.html"
 },
 "dd88b1628e68": {
 "budget": 1692535000,
@@ -15783,6 +16704,31 @@
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/port/0000680483.html"
 },
+"f305f6d9c0dc": {
+"budget": null,
+"cats": [
+"event"
+],
+"city": "岡山市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "| 岡山市 共通メニューなどをスキップして本文へ 文字サイズ 標準 拡大 音声読み上げ・ふりがな Languages English 中文简体 中文繁體 한국어 Português Español Français Italiano Deutsch Việt Nam Bahasa Indonesia Tagalog ไทย नेपाली 検索 記事ID検索 半角数字10桁以内で入力してください。 検索 ホーム くらしの情報 観光 イベント 事業者情報 市政情報 防災情報 防災情報 Language English ",
+"first": "2026-12-26",
+"id": "f305f6d9c0dc",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "岡山市家計改善支援事業委託への参加者の有無を確認する公募の実施について(予告)",
+"org": "岡山県岡山市",
+"pref": "岡山県",
+"roster": false,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": false,
+"url": "https://www.city.okayama.jp/jigyosha/0000033653.html"
+},
 "f3124130e0df": {
 "budget": 70498340,
 "cats": [
@@ -15928,6 +16874,29 @@
 "src": "crawl",
 "track": false,
 "url": "https://www.city.osaka.lg.jp/templates/proposal_hattyuuannkenn/nishi/0000693496.html"
+},
+"f42c2cb5e622": {
+"budget": 165600000,
+"cats": [
+"other"
+],
+"city": "熊本市",
+"due": "2027-01-26",
+"entry": "2027-01-14",
+"excerpt": "観政発第000257号令和8年12月25日公募型プロポーザル方式による手続きを実施するため、次のとおり公告する。 熊本市長 大 西 一 史1 業務概要(1) 業務委託名熊本市観光案内業務委託(2) 目的及び概要本市に訪れる観光客が安心・安全な観光を楽しめるよう、観光案内所において公平・中立な立場で、旅行者ニーズに沿った有益で質の高い観光情報やサービスの提供等を行うことにより、観光客の利便性及び満足度の向上に寄与するとともにリピーターの増加を図り、訪れる人に優しい滞在環境の構築に資することを目的とする。 (3) 履行",
+"first": "2026-12-26",
+"id": "f42c2cb5e622",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【公募型プロポーザル】熊本市観光案内業務",
+"org": "熊本県熊本市",
+"pref": "熊本県",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.kumamoto.jp/kiji00374206/3_74206_529480_up_theeh5lp.pdf"
 },
 "f4787fa06eb6": {
 "budget": null,
@@ -16095,6 +17064,29 @@
 "seen": "2026-11-04",
 "track": true,
 "url": "https://betsukai.jp/resources/output/contents/file/release/7499/84886/bosyuuyoukou.pdf"
+},
+"f82040274da9": {
+"budget": 49216000,
+"cats": [
+"research"
+],
+"city": "日南市",
+"due": "2027-02-24",
+"entry": "2027-01-22",
+"excerpt": "1日南市雨水管理総合計画策定等業務委託に係る公募型プロポーザル実施要領1 目的下水道法は、平成27年の改正により段階的な雨水整備を推進するための「雨水管理総合計画」制度が創設され、さらに令和3年の流域治水関連法改正により、気候変動を踏まえた目標降雨や段階的な対策を「下水道事業計画」へ反映させることが義務付けられています。 本市では、これらの法改正に対応して、雨水出水浸水想定区域の指定を踏まえ、公共下水道事業計画区域を対象とした内水浸水想定区域図の作成および雨水管理方針の策定を完了しています。 一方で、近年の気候変動",
+"first": "2026-12-26",
+"id": "f82040274da9",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": true,
+"name": "日南市雨水管理総合計画策定等業務委託プロポーザル",
+"org": "宮崎県日南市",
+"pref": "宮崎県",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.nichinan.lg.jp/material/files/group/100/jissiyouryou.pdf"
 },
 "f85737e09ef5": {
 "budget": 1700000,
@@ -16288,6 +17280,29 @@
 "track": false,
 "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/R9CPkennsyuu.html"
 },
+"fb54a885d8f7": {
+"budget": 15000000,
+"cats": [
+"other"
+],
+"city": "熊本市",
+"due": null,
+"entry": "2027-01-15",
+"excerpt": "1防計発第 85号令和8 年 12 月 24 日公募型プロポーザル方式による手続きを実施するため、次のとおり公告する。 熊本市長 大 西 一 史1 業務概要(1) 業務委託名令和9年度(2027年度)「熊本地震の日」周知啓発等業務委託(2) 目的及び概要平成28年熊本地震から10年が経過し、震災の記憶の風化が懸念される中、令和8年熊本地震が発生した。 令和5年度から実施している「熊本地震の日」周知啓発事業では、市民の防災意識の向上に取り組んできたが、令和8年熊本地震において、家庭備蓄や情報収集、避難判断などの具体的",
+"first": "2026-12-26",
+"id": "fb54a885d8f7",
+"issued": "2026-12-25",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "【基本仕様書変更】【公募型プロポーザル】令和9年度(2027年度)「熊本地震の日」周知啓発等業務委託について",
+"org": "熊本県熊本市",
+"pref": "熊本県",
+"roster": true,
+"seen": "2026-12-25",
+"track": true,
+"url": "https://www.city.kumamoto.jp/kiji00374386/3_74386_up_17ebnchh.pdf"
+},
 "fbb1f8a5fd8d": {
 "budget": null,
 "cats": [
@@ -16454,6 +17469,31 @@
 "seen": "2026-12-16",
 "track": true,
 "url": "https://www.u-tokyo.ac.jp/content/400302913.pdf"
+},
+"fd14f07af787": {
+"budget": null,
+"cats": [
+"research"
+],
+"city": "前橋市",
+"dated": true,
+"due": null,
+"entry": null,
+"excerpt": "/前橋市 スマートフォン版を表示 本文へ 文字サイズ 背景色 組織から探す Select Language bahasa Indonesia සිංහල தமிழ் Español Tagalog नेपाली Tiếng Việt Português English 한국 中文(简体字) 中文(繁体字) Français українська 日本語 キーワード検索 暮らし・手続き 健康・福祉 子育て・教育 文化・スポーツ・観光 産業・ビジネス 行政情報 Select Language bahasa Indone",
+"first": "2026-12-26",
+"id": "fd14f07af787",
+"issued": "2026-12-24",
+"jv": false,
+"kind": "open",
+"local": false,
+"name": "次期前橋市環境基本計画策定支援業務委託に係る公募型プロポーザルの実施について",
+"org": "群馬県前橋市",
+"pref": "群馬県",
+"roster": true,
+"seen": "2026-12-26",
+"src": "crawl",
+"track": true,
+"url": "https://www.city.maebashi.gunma.jp/sangyo_business/9/2/52250.html"
 },
 "fd4ac1121cea": {
 "budget": 9900000,
